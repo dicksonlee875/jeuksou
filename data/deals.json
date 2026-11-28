@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-28",
  "categories": [
   "Flights",
   "Hotels",
@@ -12,7 +12,7 @@
  "sites": {
   "trip": {
    "name": "Trip.com",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Most codes are tied to a payment card or region and are first come, first served. Hong Kong amounts are in HK$. Paste the code on the payment page.",
    "color": [
     "#2f6bff",
@@ -29,7 +29,7 @@
   },
   "sbc": {
    "name": "Sicily by Car",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "No open public promo right now. Every valid code is for a group, and the counter asks for proof at pickup. Without it they charge full price or can refuse the car. You need a credit card in the driver's name. A Black Friday code usually appears in late November.",
    "color": [
     "#d97706",
@@ -42,7 +42,7 @@
   },
   "europcar": {
    "name": "Europcar",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Current discounts are built-in offers: book through the offer page, no code to type. The two Italy offers can't be stacked, so compare both for your dates. You need a credit card in the main driver's name.",
    "color": [
     "#16a34a",
@@ -55,7 +55,7 @@
   },
   "klook": {
    "name": "Klook",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Hong Kong codes are listed in HK$ and most have a minimum spend and a quota, so popular ones run out early. Many need a specific card or wallet (Mastercard, UnionPay, PayMe, AlipayHK, Octopus). Enter the code on the payment page; one code per order.",
    "color": [
     "#ff7a1a",
@@ -71,7 +71,7 @@
   },
   "hotelscom": {
    "name": "Hotels.com",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "The 8% codes work on the Hong Kong site with a card issued in Hong Kong. One room per booking, and not with \"Pay at hotel\". Some codes only work through the bank's own Hotels.com link.",
    "color": [
     "#e0314b",
@@ -84,7 +84,7 @@
   },
   "expedia": {
    "name": "Expedia",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Bank codes work only on the bank's own Expedia Hong Kong page (for example expedia.com.hk/amex), for prepaid hotel-only bookings. Packages and pay-at-hotel rates don't qualify. Type the code in \"Enter voucher code\" at payment.",
    "color": [
     "#1f3a8a",
@@ -99,7 +99,7 @@
   },
   "agoda": {
    "name": "Agoda",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Most Agoda savings are claim-link deals and card pages, not codes. Codes take a percentage off the room rate only (not taxes), and the real saving is often smaller than the headline.",
    "color": [
     "#7c3aed",
@@ -138,7 +138,7 @@
   },
   "kiwi": {
    "name": "Kiwi.com",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Kiwi.com codes on coupon sites are mostly old. One code per booking. Check the price drops before you pay.",
    "color": [
     "#00a69c",
@@ -164,7 +164,7 @@
   },
   "avis": {
    "name": "Avis",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Avis uses AWD numbers (company or club rates) and coupon codes. Public savings come from the free Avis Preferred programme and offers on the Avis deals page. Only use an AWD number you're entitled to; the counter can check.",
    "color": [
     "#dc2626",
@@ -177,7 +177,7 @@
   },
   "hertz": {
    "name": "Hertz",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Hertz discounts use a CDP code (from an employer, club or card) plus an optional PC promotional code. Using a CDP you're not entitled to can get the rental repriced at the counter.",
    "color": [
     "#facc15",
@@ -191,7 +191,7 @@
   },
   "sixt": {
    "name": "Sixt",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Sixt has few public rental codes. Most shared codes are for its chauffeur and ride service. Check the Sixt offers page for your country.",
    "color": [
     "#f97316",
@@ -204,7 +204,7 @@
   },
   "rentalcars": {
    "name": "Rentalcars.com",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Rentalcars.com rarely accepts codes. Coupon-site codes were last seen working in 2022. Card and airline partner links are the reliable way to get a discount.",
    "color": [
     "#2563eb",
@@ -217,7 +217,7 @@
   },
   "discovercars": {
    "name": "Discover Cars",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "One code per booking, not combined with other promotions, and usually not on prepaid partner packages from Hertz or Europcar.",
    "color": [
     "#0ea5e9",
@@ -230,7 +230,7 @@
   },
   "iherb": {
    "name": "iHerb",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "One code per order. HK codes need a Hong Kong delivery address and often an account limit. Codes take money off the product total, not shipping.",
    "color": [
     "#4caf50",
@@ -243,7 +243,7 @@
   },
   "hktvmall": {
    "name": "HKTVmall",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Most codes are for specific categories (beauty, baby, appliances) and only count spend on those items. VIP members get 5% on Wednesdays and Citi HKTVmall cardholders 5% on Thursdays, with codes shown in the app.",
    "color": [
     "#00a0e9",
@@ -256,7 +256,7 @@
   },
   "taobao": {
    "name": "Taobao",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Codes are in RMB (¥) and first come, first served, especially during Double 11 (20 Oct to 13 Nov 2026). Payment method matters: AlipayHK and PayMe have their own codes, and a normal HK credit card adds about 5% in fees.",
    "color": [
     "#ff5000",
@@ -269,7 +269,7 @@
   },
   "zalora": {
    "name": "Zalora",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "One code per order. Free delivery from HK$299. New members get a first-order discount after signing up to the newsletter.",
    "color": [
     "#2b2b33",
@@ -282,7 +282,7 @@
   },
   "dyson": {
    "name": "Dyson",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Codes work on selected products only on the Dyson Hong Kong online store.",
    "color": [
     "#6d28d9",
@@ -295,7 +295,7 @@
   },
   "watsons": {
    "name": "Watsons",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Watsons online codes are often free gifts with a minimum spend, not money off.",
    "color": [
     "#00a3a1",
@@ -308,7 +308,7 @@
   },
   "pns": {
    "name": "PARKnSHOP",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Online store codes. Some only work with click & collect.",
    "color": [
     "#e11d48",
@@ -321,7 +321,7 @@
   },
   "charleskeith": {
    "name": "Charles & Keith",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "First-purchase code on the Hong Kong online store.",
    "color": [
     "#a16207",
@@ -334,7 +334,7 @@
   },
   "crocs": {
    "name": "Crocs",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "New member code on the Hong Kong online store.",
    "color": [
     "#65a30d",
@@ -347,7 +347,7 @@
   },
   "foodpanda": {
    "name": "foodpanda",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Enter the code at checkout in the app. New-user codes work on your first order only. Card and wallet codes have a limited quota each month. pandapro members get free delivery from HK$120 at many restaurants.",
    "color": [
     "#ff2b85",
@@ -374,7 +374,7 @@
   },
   "airalo": {
    "name": "Airalo",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Travel eSIM. One code per purchase; new-account codes only work on a fresh account.",
    "color": [
     "#0f766e",
@@ -387,7 +387,7 @@
   },
   "trainline": {
    "name": "Trainline",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Trainline rarely has public codes. The referral discount attaches to your email, so there is no code to type.",
    "color": [
     "#01c3a7",
@@ -400,7 +400,7 @@
   },
   "moretickets": {
    "name": "MoreTickets",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Concert and show tickets for Hong Kong and Macau.",
    "color": [
     "#9333ea",
@@ -413,7 +413,7 @@
   },
   "airbnb": {
    "name": "Airbnb",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Airbnb rarely has public promo codes. Savings come from weekly and monthly stay discounts set by hosts, and Airbnb gift cards sometimes sold below face value. Coupon-site codes are often referral credits for new accounts.",
    "note_zh": "Airbnb 很少有公開優惠碼。省錢方法主要是房東設定的每週及每月長住折扣，以及偶爾低於面值出售的 Airbnb 禮品卡。優惠網站上的優惠碼多是新帳戶的推薦獎賞。",
    "color": [
@@ -426,7 +426,7 @@
   },
   "marriott": {
    "name": "Marriott Bonvoy",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Book on marriott.com while signed in to the free Marriott Bonvoy programme to get member rates, usually a few percent below the public rate. Promo and corporate codes go in the \"Special rates\" box; only use a corporate code you're entitled to.",
    "note_zh": "登入免費的 Marriott Bonvoy 會員後在 marriott.com 預訂，可享會員價，通常比公開價低幾個百分點。推廣碼及公司碼在「特別房價」一欄輸入；只使用你有資格的公司碼。",
    "color": [
@@ -439,7 +439,7 @@
   },
   "hilton": {
    "name": "Hilton",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Hilton Honors is free to join and members get a discounted member rate when booking direct on hilton.com or the app. Promotion codes go in \"Special rates\" at search.",
    "note_zh": "Hilton Honors 免費加入，會員在 hilton.com 或 App 直接預訂可享會員折扣價。推廣碼在搜尋時的「特別房價」輸入。",
    "color": [
@@ -465,7 +465,7 @@
   },
   "cathay": {
    "name": "Cathay Pacific",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Cathay promo codes are usually tied to a card (HSBC, Mastercard, PayPal) or a region's website, and go in the promo code box on the booking page. Check the Offers page for your country; Asia Miles members also get member-only fares.",
    "note_zh": "國泰優惠碼通常與信用卡（滙豐、Mastercard、PayPal）或某地區網站掛鈎，在預訂頁的優惠碼欄輸入。查看你所在地區的優惠頁；亞洲萬里通會員亦有會員專享票價。",
    "color": [
@@ -478,7 +478,7 @@
   },
   "hkexpress": {
    "name": "HK Express",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "HK Express runs flash fare sales and payment partner offers (AlipayHK, bank cards) more often than public codes. Promo codes go in the box on the first booking step. Bags and seats cost extra, so compare the total.",
    "note_zh": "HK Express 較常推出閃購機票及付款夥伴優惠（AlipayHK、銀行卡），公開優惠碼較少。優惠碼在預訂第一步輸入。行李及選位另外收費，比較總價。",
    "color": [
@@ -504,7 +504,7 @@
   },
   "kayak": {
    "name": "Kayak",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Kayak is a price comparison site, so its codes are rare. Use its price alerts and then apply the seller's codes when you book.",
    "note_zh": "Kayak 是比價網站，優惠碼很少。使用價格提示，預訂時改用賣家的優惠碼。",
    "color": [
@@ -517,7 +517,7 @@
   },
   "singapore": {
    "name": "Singapore Airlines",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Singapore Airlines promo codes are mostly bank or card offers tied to one country's website. KrisFlyer members get occasional member fares.",
    "note_zh": "新加坡航空的優惠碼多是綁定某國網站的銀行或信用卡優惠。KrisFlyer 會員不時有會員票價。",
    "color": [
@@ -556,7 +556,7 @@
   },
   "alamo": {
    "name": "Alamo",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Alamo shows its discounts as built-in deals by country; coupon codes are uncommon. Alamo Insiders (free) gives a small discount in many countries.",
    "note_zh": "Alamo 的折扣多以各國內置優惠顯示，優惠券碼不常見。免費的 Alamo Insiders 在多國可享少量折扣。",
    "color": [
@@ -582,7 +582,7 @@
   },
   "omio": {
    "name": "Omio",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Omio sells trains, buses and flights in Europe. Codes are mostly for new users in the app.",
    "note_zh": "Omio 售賣歐洲火車、巴士及機票。優惠碼多是 App 新用戶專用。",
    "color": [
@@ -621,7 +621,7 @@
   },
   "prioritypass": {
    "name": "Priority Pass",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Airport lounge membership. Many HK credit cards include free Priority Pass visits, which usually beats any code.",
    "note_zh": "機場貴賓室會籍。很多香港信用卡已包免費 Priority Pass 使用次數，通常比任何優惠碼更划算。",
    "color": [
@@ -661,7 +661,7 @@
   },
   "amazon": {
    "name": "Amazon",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Amazon.com and Amazon.co.uk ship many items to Hong Kong. Codes are product-specific (clip the coupon on the product page). Prime free shipping to HK depends on the store and order size.",
    "note_zh": "Amazon.com 及 Amazon.co.uk 很多貨品可寄香港。優惠碼多是個別產品專用（在產品頁點選優惠券）。Prime 免運費到香港視乎網站及訂單金額。",
    "color": [
@@ -675,7 +675,7 @@
   },
   "aliexpress": {
    "name": "AliExpress",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Codes are store coupons or platform codes with a minimum spend, and they peak during 11.11 and other big sales. One platform code per order.",
    "note_zh": "優惠碼分店舖優惠券及平台碼，都有最低消費，在 11.11 等大型購物節最多。每張訂單限用一個平台碼。",
    "color": [
@@ -688,7 +688,7 @@
   },
   "temu": {
    "name": "Temu",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "New-user bundles and percentage codes are common. Check the final price after shipping and the return conditions.",
    "note_zh": "常有新用戶優惠包及百分比折扣碼。留意運費後的最終價格及退貨條件。",
    "color": [
@@ -701,7 +701,7 @@
   },
   "shein": {
    "name": "Shein",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Codes are tiered by spend (e.g. a bigger discount over a higher total). One code per order.",
    "note_zh": "優惠碼按消費金額分級（消費越多折扣越大）。每張訂單限用一個。",
    "color": [
@@ -714,7 +714,7 @@
   },
   "farfetch": {
    "name": "Farfetch",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Luxury fashion from boutiques worldwide, ships to HK. App first-order codes are the most common; sale items are often excluded.",
    "note_zh": "來自全球精品店的奢侈時裝，可寄香港。最常見的是 App 首單優惠碼；減價貨品通常不適用。",
    "color": [
@@ -727,7 +727,7 @@
   },
   "asos": {
    "name": "ASOS",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "ASOS ships to Hong Kong. Codes appear around sales and student discounts (via UNiDAYS). One code per order.",
    "note_zh": "ASOS 可寄香港。優惠碼多在減價期出現，學生可經 UNiDAYS 享折扣。每張訂單限用一個。",
    "color": [
@@ -740,7 +740,7 @@
   },
   "selfridges": {
    "name": "Selfridges",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "London department store with international delivery to Hong Kong. Public codes are rare; savings come from seasonal sales and Selfridges Plus delivery.",
    "note_zh": "倫敦百貨公司，提供寄往香港的國際送貨。公開優惠碼很少，省錢主要靠季節性減價及 Selfridges Plus 送貨服務。",
    "color": [
@@ -768,7 +768,7 @@
   },
   "uber": {
    "name": "Uber",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Uber works in Hong Kong and most countries. Promo codes go in Wallet → Promotions in the app before you ride. New-rider codes only work on a new account.",
    "note_zh": "Uber 在香港及大部分國家都可使用。乘車前在 App「錢包 → 優惠」輸入優惠碼。新乘客優惠碼只適用於新帳戶。",
    "color": [
@@ -846,7 +846,7 @@
   },
   "doordash": {
    "name": "DoorDash",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Food delivery in the US, Canada and Australia. First-order codes and DashPass trials are common.",
    "note_zh": "美國、加拿大及澳洲的外賣平台。常有首單優惠碼及 DashPass 試用。",
    "color": [
@@ -872,7 +872,7 @@
   },
   "kkday": {
    "name": "KKday",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Tours, tickets and transport across Asia. Codes are often tied to a card (HSBC, Citi) or a region's site and go in the payment step.",
    "note_zh": "亞洲的旅遊團、門票及交通。優惠碼通常與信用卡（滙豐、Citi）或地區網站掛鈎，在付款步驟輸入。",
    "color": [
@@ -886,7 +886,7 @@
   },
   "getyourguide": {
    "name": "GetYourGuide",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Tours and attractions worldwide. App first-booking codes are the most common; free cancellation on most activities.",
    "note_zh": "全球旅遊團及景點。最常見的是 App 首次預訂優惠碼；大部分活動可免費取消。",
    "color": [
@@ -899,7 +899,7 @@
   },
   "viator": {
    "name": "Viator",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Tripadvisor's tours and activities site. Codes are occasional and mostly for app bookings.",
    "note_zh": "Tripadvisor 旗下的旅遊團及活動網站。優惠碼不常有，多是 App 預訂專用。",
    "color": [
@@ -925,7 +925,7 @@
   },
   "ticketmaster": {
    "name": "Ticketmaster",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Concert and event tickets worldwide. Presale codes come from artist sign-ups and card issuers, not public coupon sites.",
    "note_zh": "全球演唱會及活動門票。預售碼來自歌手登記及信用卡發卡機構，而非優惠網站。",
    "color": [
@@ -938,7 +938,7 @@
   },
   "tiqets": {
    "name": "Tiqets",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Museum and attraction tickets with instant mobile entry. App and newsletter codes are the usual source.",
    "note_zh": "博物館及景點門票，手機即時入場。優惠碼多來自 App 及電子報。",
    "color": [
@@ -951,7 +951,7 @@
   },
   "headout": {
    "name": "Headout",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Shows, attractions and tours in major cities. First-booking codes are common in the app.",
    "note_zh": "大城市的表演、景點及旅遊團。App 常有首次預訂優惠碼。",
    "color": [
@@ -1003,7 +1003,7 @@
   },
   "priceline": {
    "name": "Priceline",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US booking site for hotels, flights and cars. Express Deals hide the hotel name until you book for a lower price; codes are occasional.",
    "note_zh": "美國的酒店、機票及租車預訂網站。Express Deals 預訂前不顯示酒店名稱但價格較低；優惠碼不常有。",
    "color": [
@@ -1017,7 +1017,7 @@
   },
   "hyatt": {
    "name": "Hyatt",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "World of Hyatt members (free) get member rates when booking direct. Promo and corporate codes go in the Special Rates box.",
    "note_zh": "免費加入 World of Hyatt 會員，直接預訂可享會員價。推廣碼及公司碼在「特別房價」欄輸入。",
    "color": [
@@ -1030,7 +1030,7 @@
   },
   "vrbo": {
    "name": "Vrbo",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Holiday homes, mostly in the US and Europe (part of Expedia). Discounts are set by owners for longer stays; codes are rare.",
    "note_zh": "度假屋，主要在美國及歐洲（屬 Expedia 集團）。長住折扣由屋主設定；優惠碼很少。",
    "color": [
@@ -1043,7 +1043,7 @@
   },
   "emirates": {
    "name": "Emirates",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Emirates promo codes are mostly bank and card offers on one country's website. Skywards members get occasional member fares.",
    "note_zh": "阿聯酋航空的優惠碼多是某國網站的銀行或信用卡優惠。Skywards 會員不時有會員票價。",
    "color": [
@@ -1056,7 +1056,7 @@
   },
   "qatar": {
    "name": "Qatar Airways",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Qatar Airways runs regular fare sales and student discounts (Student Club). Promo codes go in the booking box on the first page.",
    "note_zh": "卡塔爾航空定期有機票優惠及學生折扣（Student Club）。優惠碼在首頁預訂欄輸入。",
    "color": [
@@ -1082,7 +1082,7 @@
   },
   "easyjet": {
    "name": "easyJet",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Budget airline across Europe. Flight codes are rare; easyJet holidays has codes more often. Bags and seats cost extra.",
    "note_zh": "歐洲廉航。機票優惠碼很少，easyJet holidays 套票較常有。行李及選位另外收費。",
    "color": [
@@ -1213,7 +1213,7 @@
   },
   "turo": {
    "name": "Turo",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Rent cars from private owners in the US, UK and other countries. First-trip credits are referral-based; check the insurance level.",
    "note_zh": "在美國、英國等地向私人車主租車。首程優惠多是推薦獎賞；留意保險級別。",
    "color": [
@@ -1239,7 +1239,7 @@
   },
   "amtrak": {
    "name": "Amtrak",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US trains. Saver fares, Share Fares for groups and the USA Rail Pass are the main ways to save; codes appear in seasonal sales.",
    "note_zh": "美國火車。Saver 票價、團體 Share Fares 及 USA Rail Pass 是主要省錢方法；季節性減價時會有優惠碼。",
    "color": [
@@ -1252,7 +1252,7 @@
   },
   "ebay": {
    "name": "eBay",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "eBay runs sitewide codes a few times a month (often with a cap and minimum spend). Many sellers ship to HK; check import charges.",
    "note_zh": "eBay 每月有數次全站優惠碼（通常有上限及最低消費）。很多賣家寄香港；留意進口費用。",
    "color": [
@@ -1291,7 +1291,7 @@
   },
   "next": {
    "name": "Next",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "UK fashion and homeware that ships to Hong Kong. Codes are rare outside the big seasonal sales.",
    "note_zh": "可寄香港的英國時裝及家品店。除大型季節性減價外，很少有優惠碼。",
    "color": [
@@ -1304,7 +1304,7 @@
   },
   "boots": {
    "name": "Boots",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "UK pharmacy and beauty. Advantage Card points and 3-for-2 offers beat most codes. Some items ship internationally.",
    "note_zh": "英國藥房及美容店。Advantage Card 積分及「買三付二」通常比優惠碼更划算。部分貨品可寄海外。",
    "color": [
@@ -1317,7 +1317,7 @@
   },
   "walmart": {
    "name": "Walmart",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US retailer. Codes are rare; Walmart+ gives free delivery, and Rollbacks are its built-in price cuts. Ships within the US.",
    "note_zh": "美國零售商。優惠碼很少；Walmart+ 可免運費，Rollback 是內置減價。只送美國。",
    "color": [
@@ -1331,7 +1331,7 @@
   },
   "target": {
    "name": "Target",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US retailer. Target Circle (free) gives app coupons and a birthday reward. Ships within the US.",
    "note_zh": "美國零售商。免費 Target Circle 有 App 優惠券及生日獎賞。只送美國。",
    "color": [
@@ -1344,7 +1344,7 @@
   },
   "bestbuy": {
    "name": "Best Buy",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US electronics store. Codes are rare; open-box items and member deals (My Best Buy) save more.",
    "note_zh": "美國電器店。優惠碼很少；開箱貨品及會員優惠（My Best Buy）更省。",
    "color": [
@@ -1358,7 +1358,7 @@
   },
   "macys": {
    "name": "Macy's",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US department store with frequent sitewide codes during sales. Check the exclusions list; some brands never take codes.",
    "note_zh": "經常在減價期推出全站優惠碼的美國百貨公司。留意不適用清單，部分品牌從不接受優惠碼。",
    "color": [
@@ -1423,7 +1423,7 @@
   },
   "justeat": {
    "name": "Just Eat",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Food delivery in the UK and Europe. Codes go in the basket; many are restaurant-specific.",
    "note_zh": "英國及歐洲的外賣平台。在購物車輸入優惠碼，很多只限指定餐廳。",
    "color": [
@@ -1489,7 +1489,7 @@
   },
   "grubhub": {
    "name": "Grubhub",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US food delivery. Codes go in checkout; Grubhub+ gives free delivery and is free for Amazon Prime members in the US.",
    "note_zh": "美國外賣平台。在結帳時輸入優惠碼；Grubhub+ 可免運費，美國 Amazon Prime 會員免費使用。",
    "color": [
@@ -1502,7 +1502,7 @@
   },
   "instacart": {
    "name": "Instacart",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US and Canada grocery delivery. First-order codes and Instacart+ trials are common.",
    "note_zh": "美國及加拿大的雜貨送遞平台。常有首單優惠碼及 Instacart+ 試用。",
    "color": [
@@ -1542,7 +1542,7 @@
   },
   "stubhub": {
    "name": "StubHub",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Resale marketplace for concert, sports and theatre tickets. Codes are rare; compare the total price with fees.",
    "note_zh": "演唱會、體育及劇場門票轉售平台。優惠碼很少；比較連手續費的總價。",
    "color": [
@@ -1594,7 +1594,7 @@
   },
   "seatgeek": {
    "name": "SeatGeek",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "US ticket marketplace. First-purchase codes appear for new accounts; Deal Score shows good-value seats.",
    "note_zh": "美國門票平台。新帳戶有首次購買優惠碼；Deal Score 顯示性價比高的座位。",
    "color": [
@@ -1633,7 +1633,7 @@
   },
   "lufthansa": {
    "name": "Lufthansa",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Germany's flag carrier, part of Star Alliance. Codes are rare; Miles & More members and student fares get the best prices. Light fares have no checked bag.",
    "note_zh": "德國漢莎航空，星空聯盟成員。優惠碼很少；Miles & More 會員及學生票價最划算。Light 票價不包寄艙行李。",
    "color": [
@@ -1699,7 +1699,7 @@
   },
   "flixbus": {
    "name": "FlixBus",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Low-cost coaches across Europe and the US. Vouchers come from newsletters and refunds; book early for the lowest fares.",
    "note_zh": "歐洲及美國的低價長途巴士。優惠券多來自電子報及退款；提早預訂最便宜。",
    "color": [
@@ -2003,7 +2003,7 @@
   },
   "oliveyoung": {
    "name": "Olive Young",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Korea's top beauty store. The Global site ships to Hong Kong and has first-order codes; stores in Seoul give tax refunds on the spot.",
    "note_zh": "韓國最大的美容店。Global 網站可寄香港並有首單優惠碼；首爾門市可即場退稅。",
    "color": [
@@ -2043,7 +2043,7 @@
   },
   "yesstyle": {
    "name": "YesStyle",
-   "checked": "2026-11-25",
+   "checked": "2026-11-28",
    "note": "Hong Kong-based shop for Korean and Japanese beauty and fashion, shipping worldwide. Reward codes and tiered spend discounts are common.",
    "note_zh": "香港公司經營的韓日美容及時裝網店，全球送貨。常有獎賞碼及分級消費折扣。",
    "color": [
@@ -2962,7 +2962,7 @@
    "title_zh": "美國生日優惠碼",
    "desc_zh": "9 折，最低消費 US$200。",
    "cond_zh": "最後確認於 2025 年 12 月，大概已失效。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "europcar",
@@ -3038,7 +3038,7 @@
    "title_zh": "Mastercard 全球酒店",
    "desc_zh": "全球酒店 78 折，最多減 HK$549。",
    "cond_zh": "最低消費 US$250，以 Mastercard 付款。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -3058,7 +3058,7 @@
    "title_zh": "Mastercard 全球酒店・較低級別",
    "desc_zh": "全球酒店 9 折，最多減 HK$157。",
    "cond_zh": "最低消費 US$150，以 Mastercard 付款。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -3079,7 +3079,7 @@
    "title_zh": "Mastercard・Klook 全站",
    "desc_zh": "MCWORLD10OFF：滿 US$350 減 10%，最多 US$35。MCWORLD5OFF：滿 US$250 減 5%，最多 US$12。",
    "cond_zh": "以 Mastercard 付款。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -3158,7 +3158,7 @@
    "title_zh": "銀行卡酒店現金折扣",
    "desc_zh": "全球酒店減 HK$100。",
    "cond_zh": "SCB26HT100：渣打信用卡，最低 HK$1,000。SCBCX26HT100：渣打國泰 Mastercard，最低 HK$900。ALP25HT100：AlipayHK，最低 HK$1,000。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -3179,7 +3179,7 @@
    "title_zh": "十月酒店現金折扣（星展、PayMe）",
    "desc_zh": "全球酒店減 HK$100。",
    "cond_zh": "最低消費 HK$1,000。DBS26HT100 用星展 Mastercard，PM26HT100D 用 PayMe。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -3321,7 +3321,7 @@
    "title_zh": "泰國全部產品",
    "desc_zh": "9 折，最多減 HK$80。",
    "cond_zh": "最低消費 HK$700。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -3421,7 +3421,7 @@
    "title_zh": "任何香港 Visa 或 Mastercard",
    "desc_zh": "香港網站酒店 92 折。",
    "cond_zh": "VISA8 用香港或澳門發出的 Visa（2026 年 12 月 31 日前預訂）。MCHK8 用香港或澳門發出的 Mastercard（2027 年 1 月 31 日前預訂）。2027 年 6 月 30 日前入住。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hotelscom",
@@ -3448,7 +3448,7 @@
    "title_zh": "香港銀行卡優惠碼",
    "desc_zh": "香港網站酒店 92 折。",
    "cond_zh": "按你的信用卡選用優惠碼：滙豐、Citi、中銀香港、恒生、渣打、星展、AEON、美國運通香港。2027 年 6 月 30 日前入住。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hotelscom",
@@ -3563,7 +3563,7 @@
    "title_zh": "新用戶優惠碼",
    "desc_zh": "首次預訂全單 88 折，可與現有折扣疊加。",
    "cond_zh": "Agoda 新用戶。2026 年 10 月 12 日至 31 日預訂，2027 年 10 月 31 日前入住。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "agoda",
@@ -3633,7 +3633,7 @@
    "title_zh": "全球優惠碼",
    "desc_zh": "AGODADEAL8：滿 US$120 最多減 8%（上限 US$50）。AGODADEAL5：最多減 5%（上限 US$40）。DISCOVER：最多減 7%（上限 US$150）。",
    "cond_zh": "實際通常只省 1–3%。領取後 3 至 7 日內使用。2026 年 6 月列出。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "booking",
@@ -3704,7 +3704,7 @@
    "title_zh": "優惠網站優惠碼",
    "desc_zh": "KIWIELPAIS20：8 折。XFK5ZNIUIY：最多 95 折。20KIWIFLY2024：滿 £279 減 £20。",
    "cond_zh": "DealHack 指過去 30 日 9 個 Kiwi.com 優惠碼中只有 1 個有效，但沒有說是哪個。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "opodo",
@@ -3823,7 +3823,7 @@
    "title_zh": "Sixt 專車 / 司機服務優惠碼",
    "desc_zh": "88 折。",
    "cond_zh": "據 DealHack，約 2026 年 10 月 25 日在 sixt.com 實際購物車有效，但被描述為專車服務優惠碼，租車未必適用。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "rentalcars",
@@ -3866,7 +3866,7 @@
    "title_zh": "優惠網站舊優惠碼",
    "desc_zh": "標示 85 至 96 折。",
    "cond_zh": "最後一次在實際購物車有效是 2022 年 6 月。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "discovercars",
@@ -3886,7 +3886,7 @@
    "title_zh": "指定品牌優惠碼",
    "desc_zh": "指定品牌 8 折。",
    "cond_zh": "最後測試於 2026 年 4 月。不適用於 Discover Cars Choice 價格或 Hertz/Europcar 預付套票。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "iherb",
@@ -3926,7 +3926,7 @@
    "title_zh": "香港 75 折優惠碼",
    "desc_zh": "75 折。",
    "cond_zh": "最低消費 US$50。香港帳戶。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "iherb",
@@ -3946,7 +3946,7 @@
    "title_zh": "WhatsApp 優惠碼",
    "desc_zh": "75 折。",
    "cond_zh": "所有用戶適用，直至另行通知。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "iherb",
@@ -3988,7 +3988,7 @@
    "title_zh": "新客戶首單",
    "desc_zh": "減 HK$50。",
    "cond_zh": "最低消費 HK$200。只限新客戶首次訂單。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hktvmall",
@@ -4109,7 +4109,7 @@
    "title_zh": "雙 11 全民優惠碼",
    "desc_zh": "滿 ¥88 減 ¥8，滿 ¥120 減 ¥10，滿 ¥159 減 ¥19，滿 ¥199 減 ¥19，滿 ¥299 減 ¥29。",
    "cond_zh": "香港新舊用戶適用。雙 11 期間（2026 年 10 月 20 日至 11 月 13 日）先到先得。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "taobao",
@@ -4171,7 +4171,7 @@
    "title_zh": "PayMe 優惠碼",
    "desc_zh": "滿 ¥188 減 ¥18，滿 ¥288 減 ¥28。",
    "cond_zh": "以 PayMe 付款。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "taobao",
@@ -4224,7 +4224,7 @@
    "title_zh": "Dyson 網店",
    "desc_zh": "滿 HK$3,000 減 HK$200，或滿 HK$6,000 減 HK$500。",
    "cond_zh": "只限指定 Dyson 產品。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "watsons",
@@ -4266,7 +4266,7 @@
    "title_zh": "網購首單",
    "desc_zh": "減 HK$20。",
    "cond_zh": "最低消費 HK$100。首次網購並選擇店舖自取。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "charleskeith",
@@ -4286,7 +4286,7 @@
    "title_zh": "首次購物",
    "desc_zh": "9 折。",
    "cond_zh": "香港網店首次購物。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "crocs",
@@ -4306,7 +4306,7 @@
    "title_zh": "新會員",
    "desc_zh": "9 折。",
    "cond_zh": "只限新會員。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "moretickets",
@@ -4326,7 +4326,7 @@
    "title_zh": "演唱會門票",
    "desc_zh": "減 HK$108。",
    "cond_zh": "港澳演唱會門票最低消費 HK$2,000。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "foodpanda",
@@ -4405,7 +4405,7 @@
    "title_zh": "信用卡及電子錢包優惠碼",
    "desc_zh": "PAYMEOCT：用 PayMe 滿 HK$180 減 HK$30。SCB100 及 HSBC100：用該銀行信用卡滿 HK$300 減 HK$50。",
    "cond_zh": "每月限量，先到先得。",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "foodpanda",
@@ -4727,7 +4727,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -4748,7 +4748,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -4853,7 +4853,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -4874,7 +4874,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -4895,7 +4895,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -4916,7 +4916,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -4937,7 +4937,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -4958,7 +4958,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5021,7 +5021,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5042,7 +5042,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5126,7 +5126,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5168,7 +5168,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5189,7 +5189,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5252,7 +5252,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5273,7 +5273,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5294,7 +5294,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5315,7 +5315,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5329,10 +5329,10 @@
    "kind": "code",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -5357,7 +5357,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5399,7 +5399,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5420,7 +5420,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5462,7 +5462,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-07"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5546,7 +5546,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5588,7 +5588,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5609,7 +5609,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5630,7 +5630,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5672,7 +5672,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5693,7 +5693,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -5882,7 +5882,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6030,7 +6030,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6051,7 +6051,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6072,7 +6072,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6093,7 +6093,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6114,7 +6114,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6135,7 +6135,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6156,7 +6156,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6366,7 +6366,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6429,7 +6429,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6450,7 +6450,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -6514,7 +6514,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6535,7 +6535,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6556,7 +6556,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6577,7 +6577,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6787,7 +6787,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6977,7 +6977,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -6998,7 +6998,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7124,7 +7124,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7208,7 +7208,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7229,7 +7229,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7271,7 +7271,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7292,7 +7292,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7313,7 +7313,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7334,7 +7334,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7355,7 +7355,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7544,7 +7544,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7565,7 +7565,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7712,7 +7712,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -7733,7 +7733,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hotelscom",
@@ -7754,7 +7754,7 @@
    "src": "https://www.travelclassroom.net/eng/hotelscom-coupon.html",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -7797,7 +7797,7 @@
    "src": "https://dealhack.com/coupons/kiwicom",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "sixt",
@@ -7862,7 +7862,7 @@
    "src": "https://dealhack.com/coupons/expedia",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -7986,7 +7986,7 @@
    "src": "https://dealhack.com/coupons/airbnb",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8008,7 +8008,7 @@
    "src": "https://dealhack.com/coupons/airbnb",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "airbnb",
@@ -8029,7 +8029,7 @@
    "src": "https://dealhack.com/coupons/airbnb",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "marriott",
@@ -8050,7 +8050,7 @@
    "src": "https://dealhack.com/coupons/marriott",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8137,7 +8137,7 @@
    "src": "https://dealhack.com/coupons/alamo",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "omio",
@@ -8158,7 +8158,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8180,7 +8180,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8202,7 +8202,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8224,7 +8224,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-10-28",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8268,7 +8268,7 @@
    "src": "https://dealhack.com/coupons/selfridges",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8290,7 +8290,7 @@
    "src": "https://dealhack.com/coupons/uber",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8334,7 +8334,7 @@
    "src": "https://dealhack.com/coupons/getyourguide",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8356,7 +8356,7 @@
    "src": "https://dealhack.com/coupons/getyourguide",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8378,7 +8378,7 @@
    "src": "https://dealhack.com/coupons/getyourguide",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "getyourguide",
@@ -8399,7 +8399,7 @@
    "src": "https://dealhack.com/coupons/getyourguide",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "viator",
@@ -8441,7 +8441,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8485,7 +8485,7 @@
    "src": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-travel-special/travel-offers/",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hkexpress",
@@ -8506,7 +8506,7 @@
    "src": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-travel-special/travel-offers/",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "europcar",
@@ -8527,7 +8527,7 @@
    "src": "https://dealhack.com/coupons/europcar",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "aliexpress",
@@ -8574,7 +8574,7 @@
    "src": "https://dealhack.com/coupons/farfetch",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8619,7 +8619,7 @@
    "src": "https://dealhack.com/coupons/getyourguide",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "tiqets",
@@ -8640,7 +8640,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hyatt",
@@ -8683,7 +8683,7 @@
    "src": "https://dealhack.com/coupons/vrbo",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "vrbo",
@@ -8704,7 +8704,7 @@
    "src": "https://dealhack.com/coupons/vrbo",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "vrbo",
@@ -8718,10 +8718,10 @@
    "title_zh": "Redeem This VRBO Coupon Code to Get $200 Off Any Order",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/vrbo",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -8746,7 +8746,7 @@
    "src": "https://dealhack.com/coupons/emirates",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "emirates",
@@ -8767,7 +8767,7 @@
    "src": "https://dealhack.com/coupons/emirates",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "easyjet",
@@ -8834,7 +8834,7 @@
    "src": "https://dealhack.com/coupons/amtrak",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -8903,7 +8903,7 @@
    "src": "https://dealhack.com/coupons/best-buy",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "justeat",
@@ -8946,7 +8946,7 @@
    "src": "https://dealhack.com/coupons/grubhub",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9035,7 +9035,7 @@
    "src": "https://dealhack.com/coupons/stubhub",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "stubhub",
@@ -9056,7 +9056,7 @@
    "src": "https://dealhack.com/coupons/stubhub",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "seatgeek",
@@ -9077,7 +9077,7 @@
    "src": "https://dealhack.com/coupons/seatgeek",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9099,7 +9099,7 @@
    "src": "https://dealhack.com/coupons/seatgeek",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9142,7 +9142,7 @@
    "src": "https://dealhack.com/coupons/kiwicom",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9185,7 +9185,7 @@
    "src": "https://dealhack.com/coupons/kiwicom",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "europcar",
@@ -9206,7 +9206,7 @@
    "src": "https://dealhack.com/coupons/europcar",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9228,7 +9228,7 @@
    "src": "https://dealhack.com/coupons/europcar",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9271,7 +9271,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9314,7 +9314,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -9335,7 +9335,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -9356,7 +9356,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -9377,7 +9377,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9399,7 +9399,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -9420,7 +9420,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9464,7 +9464,7 @@
    "src": "https://dealhack.com/coupons/expedia",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "expedia",
@@ -9485,7 +9485,7 @@
    "src": "https://dealhack.com/coupons/expedia",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "expedia",
@@ -9506,7 +9506,7 @@
    "src": "https://dealhack.com/coupons/expedia",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "marriott",
@@ -9571,7 +9571,7 @@
    "src": "https://dealhack.com/coupons/marriott",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-01",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9593,7 +9593,7 @@
    "src": "https://dealhack.com/coupons/hilton",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9615,7 +9615,7 @@
    "src": "https://dealhack.com/coupons/hilton",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9637,7 +9637,7 @@
    "src": "https://dealhack.com/coupons/hilton",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "cathay",
@@ -9658,7 +9658,7 @@
    "src": "https://dealhack.com/coupons/cathay-pacific",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9680,7 +9680,7 @@
    "src": "https://dealhack.com/coupons/kayak",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "singapore",
@@ -9701,7 +9701,7 @@
    "src": "https://dealhack.com/coupons/singapore-airlines",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9738,10 +9738,10 @@
    "title_zh": "",
    "desc": "Get 15% off activities in Singapore when paying with Visa and using this code.",
    "desc_zh": "Get 15% off activities in Singapore when paying with Visa and using this code.",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/singapore-airlines",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -9766,7 +9766,7 @@
    "src": "https://dealhack.com/coupons/singapore-airlines",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "singapore",
@@ -9780,10 +9780,10 @@
    "title_zh": "",
    "desc": "Apply this promo code at booking to enjoy USD 50 off the net fare per round-trip Economy Class ticket on Singapore Airlines flights from Vietnam to the USA, Europe, Australia, and New Zealand, valid f",
    "desc_zh": "Apply this promo code at booking to enjoy USD 50 off the net fare per round-trip Economy Class ticket on Singapore Airlines flights from Vietnam to the USA, Europe, Australia, and New Zealand, valid f",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/singapore-airlines",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -9808,7 +9808,7 @@
    "src": "https://dealhack.com/coupons/alamo",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "omio",
@@ -9829,7 +9829,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9852,7 +9852,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9874,7 +9874,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9896,7 +9896,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -9982,7 +9982,7 @@
    "src": "https://dealhack.com/coupons/priority-pass",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "prioritypass",
@@ -10003,7 +10003,7 @@
    "src": "https://dealhack.com/coupons/priority-pass",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "prioritypass",
@@ -10024,7 +10024,7 @@
    "src": "https://dealhack.com/coupons/priority-pass",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10298,10 +10298,10 @@
    "title_zh": "",
    "desc": "CZNEW30",
    "desc_zh": "CZNEW30",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -10327,7 +10327,7 @@
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-13",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10349,7 +10349,7 @@
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "temu",
@@ -10370,7 +10370,7 @@
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "temu",
@@ -10391,7 +10391,7 @@
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "shein",
@@ -10412,7 +10412,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10588,7 +10588,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10610,7 +10610,7 @@
    "src": "https://dealhack.com/coupons/farfetch",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10632,7 +10632,7 @@
    "src": "https://dealhack.com/coupons/farfetch",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10676,7 +10676,7 @@
    "src": "https://dealhack.com/coupons/selfridges",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "doordash",
@@ -10690,10 +10690,10 @@
    "title_zh": "",
    "desc": "20OFF7E",
    "desc_zh": "20OFF7E",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -10719,7 +10719,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-22",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10778,10 +10778,10 @@
    "title_zh": "COSTCO20",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -10807,7 +10807,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10829,7 +10829,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10851,7 +10851,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10873,7 +10873,7 @@
    "src": "https://dealhack.com/coupons/viator",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10895,7 +10895,7 @@
    "src": "https://dealhack.com/coupons/viator",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-04",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10917,7 +10917,7 @@
    "src": "https://dealhack.com/coupons/viator",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10939,7 +10939,7 @@
    "src": "https://dealhack.com/coupons/ticketmaster",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10961,7 +10961,7 @@
    "src": "https://dealhack.com/coupons/ticketmaster",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -10983,7 +10983,7 @@
    "src": "https://dealhack.com/coupons/ticketmaster",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "ticketmaster",
@@ -11004,7 +11004,7 @@
    "src": "https://dealhack.com/coupons/ticketmaster",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "ticketmaster",
@@ -11025,7 +11025,7 @@
    "src": "https://dealhack.com/coupons/ticketmaster",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "tiqets",
@@ -11046,7 +11046,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11090,7 +11090,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11112,7 +11112,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11134,7 +11134,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11156,7 +11156,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11178,7 +11178,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "headout",
@@ -11199,7 +11199,7 @@
    "src": "https://dealhack.com/coupons/headout",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hkexpress",
@@ -11220,7 +11220,7 @@
    "src": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-travel-special/travel-offers/",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11264,7 +11264,7 @@
    "src": "https://dealhack.com/coupons/priceline",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11286,7 +11286,7 @@
    "src": "https://dealhack.com/coupons/priceline",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "priceline",
@@ -11350,7 +11350,7 @@
    "src": "https://dealhack.com/coupons/emirates",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "emirates",
@@ -11371,7 +11371,7 @@
    "src": "https://dealhack.com/coupons/emirates",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "emirates",
@@ -11392,7 +11392,7 @@
    "src": "https://dealhack.com/coupons/emirates",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11414,7 +11414,7 @@
    "src": "https://dealhack.com/coupons/qatar-airways",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11436,7 +11436,7 @@
    "src": "https://dealhack.com/coupons/qatar-airways",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11458,7 +11458,7 @@
    "src": "https://dealhack.com/coupons/qatar-airways",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11480,7 +11480,7 @@
    "src": "https://dealhack.com/coupons/qatar-airways",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11524,7 +11524,7 @@
    "src": "https://dealhack.com/coupons/easyjet",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11546,7 +11546,7 @@
    "src": "https://dealhack.com/coupons/turo",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11561,10 +11561,10 @@
    "title_zh": "9X47BR8YA",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/turo",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -11590,7 +11590,7 @@
    "src": "https://dealhack.com/coupons/turo",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "turo",
@@ -11670,10 +11670,10 @@
    "title_zh": "",
    "desc": "Use the code to save $25 on eligible eBay purchases. Terms and expiration were not stated by the source.",
    "desc_zh": "Use the code to save $25 on eligible eBay purchases. Terms and expiration were not stated by the source.",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -11757,10 +11757,10 @@
    "title_zh": "NEWSTYLE15",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -11808,7 +11808,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11830,7 +11830,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11845,10 +11845,10 @@
    "title_zh": "",
    "desc": "New Boots Online Doctor customers can save £30 on the Weight Loss Treatment Service with code BOOTS30. An online clinician consultation is required, charges apply, and the offer excludes boots.com pro",
    "desc_zh": "New Boots Online Doctor customers can save £30 on the Weight Loss Treatment Service with code BOOTS30. An online clinician consultation is required, charges apply, and the offer excludes boots.com pro",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -11866,10 +11866,10 @@
    "title_zh": "",
    "desc": "Apply code POLLEN20 to save 20% on the Boots Hay Fever Treatment Service. Check the service terms for eligibility details, as full terms are not stated.",
    "desc_zh": "Apply code POLLEN20 to save 20% on the Boots Hay Fever Treatment Service. Check the service terms for eligibility details, as full terms are not stated.",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -11938,7 +11938,7 @@
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11960,7 +11960,7 @@
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -11997,10 +11997,10 @@
    "title_zh": "",
    "desc": "FAST30",
    "desc_zh": "FAST30",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -12048,7 +12048,7 @@
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12070,7 +12070,7 @@
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12136,7 +12136,7 @@
    "src": "https://dealhack.com/coupons/target",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12158,7 +12158,7 @@
    "src": "https://dealhack.com/coupons/target",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12180,7 +12180,7 @@
    "src": "https://dealhack.com/coupons/target",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12224,7 +12224,7 @@
    "src": "https://dealhack.com/coupons/target",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12326,10 +12326,10 @@
    "title_zh": "ZNKVRGWVNNN6",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/macys",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -12377,7 +12377,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12487,7 +12487,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12546,10 +12546,10 @@
    "title_zh": "",
    "desc": "FH838D",
    "desc_zh": "FH838D",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -12685,7 +12685,7 @@
    "src": "https://dealhack.com/coupons/instacart",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12722,10 +12722,10 @@
    "title_zh": "MLINGERFELTHALL11537",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/instacart",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -12773,7 +12773,7 @@
    "src": "https://dealhack.com/coupons/stubhub",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "stubhub",
@@ -12794,7 +12794,7 @@
    "src": "https://dealhack.com/coupons/stubhub",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "stubhub",
@@ -12815,7 +12815,7 @@
    "src": "https://dealhack.com/coupons/stubhub",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "stubhub",
@@ -12878,7 +12878,7 @@
    "src": "https://dealhack.com/coupons/stubhub",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "seatgeek",
@@ -12899,7 +12899,7 @@
    "src": "https://dealhack.com/coupons/seatgeek",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "seatgeek",
@@ -12942,7 +12942,7 @@
    "src": "https://dealhack.com/coupons/seatgeek",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -12964,7 +12964,7 @@
    "src": "https://dealhack.com/coupons/seatgeek",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-16"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hotelscom",
@@ -12985,7 +12985,7 @@
    "src": "https://dealhack.com/coupons/ca.hotels.com",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13007,7 +13007,7 @@
    "src": "https://dealhack.com/coupons/ca.hotels.com",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13029,7 +13029,7 @@
    "src": "https://dealhack.com/coupons/ca.hotels.com",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13051,7 +13051,7 @@
    "src": "https://dealhack.com/coupons/ca.hotels.com",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13139,7 +13139,7 @@
    "src": "https://dealhack.com/coupons/lufthansa",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13161,7 +13161,7 @@
    "src": "https://dealhack.com/coupons/lufthansa",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "lufthansa",
@@ -13182,7 +13182,7 @@
    "src": "https://dealhack.com/coupons/lufthansa",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "lufthansa",
@@ -13203,7 +13203,7 @@
    "src": "https://dealhack.com/coupons/lufthansa",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13246,7 +13246,7 @@
    "src": "https://dealhack.com/coupons/lufthansa",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "flixbus",
@@ -13290,7 +13290,7 @@
    "src": "https://dealhack.com/coupons/flixbus",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-22",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13398,7 +13398,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13441,7 +13441,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "oliveyoung",
@@ -13462,7 +13462,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "oliveyoung",
@@ -13483,7 +13483,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "oliveyoung",
@@ -13504,7 +13504,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "oliveyoung",
@@ -13525,7 +13525,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "yesstyle",
@@ -13572,7 +13572,7 @@
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13638,7 +13638,7 @@
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13660,7 +13660,7 @@
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13676,10 +13676,10 @@
    "title_zh": "shoppers tried it at checkout",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-10-27",
@@ -13727,7 +13727,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-10-28",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -13898,7 +13898,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -13919,7 +13919,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -13940,7 +13940,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14003,7 +14003,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14066,7 +14066,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14194,7 +14194,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14215,7 +14215,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14236,7 +14236,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14257,7 +14257,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14278,7 +14278,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14299,7 +14299,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14320,7 +14320,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14614,7 +14614,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14635,7 +14635,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14677,7 +14677,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14740,7 +14740,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14761,7 +14761,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14782,7 +14782,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14803,7 +14803,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14824,7 +14824,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14845,7 +14845,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14866,7 +14866,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14887,7 +14887,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14908,7 +14908,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -14992,7 +14992,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15035,7 +15035,7 @@
    "src": "https://dealhack.com/coupons/airbnb",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15211,7 +15211,7 @@
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15255,7 +15255,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15270,10 +15270,10 @@
    "title_zh": "USHT1027ZS02",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-10-31",
@@ -15292,10 +15292,10 @@
    "title_zh": "USHT0916ZS02FLGP",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-10-31",
@@ -15365,7 +15365,7 @@
    "src": "https://dealhack.com/coupons/farfetch",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15390,7 +15390,7 @@
    "src": "https://dealhack.com/coupons/uber",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15412,7 +15412,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15434,7 +15434,7 @@
    "src": "https://dealhack.com/coupons/viator",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15456,7 +15456,7 @@
    "src": "https://dealhack.com/coupons/hyatt",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15478,7 +15478,7 @@
    "src": "https://dealhack.com/coupons/hyatt",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "emirates",
@@ -15521,7 +15521,7 @@
    "src": "https://dealhack.com/coupons/turo",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15587,7 +15587,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15675,7 +15675,7 @@
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15844,10 +15844,10 @@
    "title_zh": "TREAT2026",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/seatgeek",
    "found": "auto",
    "firstSeen": "2026-10-31",
@@ -15916,7 +15916,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -15995,10 +15995,10 @@
    "title_zh": "【杭州特色活動及酒店】滿 HKD 300 享 7折優惠（最高可減 HKD 200）",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
@@ -16023,7 +16023,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16234,7 +16234,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16255,7 +16255,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16318,7 +16318,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16339,7 +16339,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16374,10 +16374,10 @@
    "title_zh": "【韓國樂園】買一送一",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
@@ -16402,7 +16402,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16423,7 +16423,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16445,7 +16445,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16466,7 +16466,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -16488,7 +16488,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16509,7 +16509,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16530,7 +16530,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16551,7 +16551,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16572,7 +16572,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16593,7 +16593,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16614,7 +16614,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16635,7 +16635,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16656,7 +16656,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16677,7 +16677,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16698,7 +16698,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16719,7 +16719,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16740,7 +16740,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16761,7 +16761,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16782,7 +16782,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16803,7 +16803,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16824,7 +16824,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16845,7 +16845,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16908,7 +16908,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16929,7 +16929,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16950,7 +16950,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16971,7 +16971,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -16992,7 +16992,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -17013,7 +17013,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "aliexpress",
@@ -17142,7 +17142,7 @@
    "src": "https://dealhack.com/coupons/qatar-airways",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17164,7 +17164,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17317,7 +17317,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "oliveyoung",
@@ -17486,7 +17486,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "airalo",
@@ -17529,7 +17529,7 @@
    "src": "https://www.vitepromo.com/en/hightech-numerique/code-promo-airalo",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "airalo",
@@ -17550,7 +17550,7 @@
    "src": "https://www.vitepromo.com/en/hightech-numerique/code-promo-airalo",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17572,7 +17572,7 @@
    "src": "https://www.vitepromo.com/en/hightech-numerique/code-promo-airalo",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17594,7 +17594,7 @@
    "src": "https://www.vitepromo.com/en/hightech-numerique/code-promo-airalo",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17616,7 +17616,7 @@
    "src": "https://dealhack.com/coupons/marriott",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17638,7 +17638,7 @@
    "src": "https://dealhack.com/coupons/marriott",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17682,7 +17682,7 @@
    "src": "https://dealhack.com/coupons/kayak",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "omio",
@@ -17703,7 +17703,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17807,10 +17807,10 @@
    "title_zh": "",
    "desc": "ITD1160",
    "desc_zh": "ITD1160",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -17851,10 +17851,10 @@
    "title_zh": "shoppers tried it at checkout",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -17895,10 +17895,10 @@
    "title_zh": "",
    "desc": "Take Apprentice styles (W080161 & W080162) for $60 at Wolverine with this coupon code.",
    "desc_zh": "Take Apprentice styles (W080161 & W080162) for $60 at Wolverine with this coupon code.",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -17923,7 +17923,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-19",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -17960,10 +17960,10 @@
    "title_zh": "12CA261018C15",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -18011,7 +18011,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18183,7 +18183,7 @@
    "src": "https://dealhack.com/coupons/easyjet",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18242,10 +18242,10 @@
    "title_zh": "",
    "desc": "STAR20",
    "desc_zh": "STAR20",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -18286,10 +18286,10 @@
    "title_zh": "BEAUTY23",
    "desc": "",
    "desc_zh": "",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -18337,7 +18337,7 @@
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18352,10 +18352,10 @@
    "title_zh": "",
    "desc": "▸",
    "desc_zh": "▸",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/macys",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -18418,10 +18418,10 @@
    "title_zh": "",
    "desc": "Apply the code TRYGLAM20 to take 20% off eligible Glamnetic items. Bundles and some accessories may be excluded.",
    "desc_zh": "Apply the code TRYGLAM20 to take 20% off eligible Glamnetic items. Bundles and some accessories may be excluded.",
-   "cond": "",
-   "cond_zh": "",
+   "cond": "No source has listed this code since 2026-11-04.",
+   "cond_zh": "自 2026-11-04 起再沒有來源列出這個優惠碼。",
    "expires": null,
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-11-04",
@@ -18615,7 +18615,7 @@
    "src": "https://www.hk01.com/食玩買/921513/iherb-屈臣氏-dyson網店折扣2026-10月優惠-hk01獨家優惠碼",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18637,7 +18637,7 @@
    "src": "https://www.hk01.com/食玩買/921513/iherb-屈臣氏-dyson網店折扣2026-10月優惠-hk01獨家優惠碼",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "crocs",
@@ -18658,7 +18658,7 @@
    "src": "https://www.hk01.com/食玩買/921513/iherb-屈臣氏-dyson網店折扣2026-10月優惠-hk01獨家優惠碼",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "crocs",
@@ -18679,7 +18679,7 @@
    "src": "https://www.hk01.com/食玩買/921513/iherb-屈臣氏-dyson網店折扣2026-10月優惠-hk01獨家優惠碼",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "cathay",
@@ -18700,7 +18700,7 @@
    "src": "https://dealhack.com/coupons/cathay-pacific",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18722,7 +18722,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-19",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18766,7 +18766,7 @@
    "src": "https://dealhack.com/coupons/amazon",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18876,7 +18876,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-10",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -18985,7 +18985,7 @@
    "src": "https://dealhack.com/coupons/viator",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -19007,7 +19007,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -19051,7 +19051,7 @@
    "src": "https://dealhack.com/coupons/priceline",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -19095,7 +19095,7 @@
    "src": "https://dealhack.com/coupons/easyjet",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-10"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "ebay",
@@ -19336,7 +19336,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -19358,7 +19358,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-10",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -19445,7 +19445,7 @@
    "src": "https://dealhack.com/coupons/lufthansa",
    "found": "auto",
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -20519,7 +20519,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -20650,7 +20650,7 @@
    "src": "https://dealhack.com/coupons/viator",
    "found": "auto",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -20672,7 +20672,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-22",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -20912,7 +20912,7 @@
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -21018,7 +21018,7 @@
    "src": "https://dealhack.com/coupons/europcar",
    "found": "auto",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "iherb",
@@ -21342,7 +21342,7 @@
    "src": "https://dealhack.com/coupons/tiqets",
    "found": "auto",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -21430,7 +21430,7 @@
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -21452,7 +21452,7 @@
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-16",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -21776,7 +21776,7 @@
    "src": "https://dealhack.com/coupons/europcar",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -21797,7 +21797,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -21818,7 +21818,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -21839,7 +21839,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -21860,7 +21860,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "avis",
@@ -21881,7 +21881,7 @@
    "src": "https://dealhack.com/coupons/avis",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22052,7 +22052,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22096,7 +22096,7 @@
    "src": "https://dealhack.com/coupons/viator",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22140,7 +22140,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22249,7 +22249,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22271,7 +22271,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22293,7 +22293,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22358,7 +22358,7 @@
    "src": "https://dealhack.com/coupons/flixbus",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "oliveyoung",
@@ -22379,7 +22379,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22401,7 +22401,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22508,7 +22508,7 @@
    "src": "https://www.vitepromo.com/en/hightech-numerique/code-promo-airalo",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22526,11 +22526,11 @@
    "cond": "",
    "cond_zh": "",
    "expires": "2026-11-26",
-   "status": "unconfirmed",
+   "status": "expired",
    "src": "https://www.hk01.com/食玩買/921513/iherb-屈臣氏-dyson網店折扣2026-10月優惠-hk01獨家優惠碼",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22552,7 +22552,7 @@
    "src": "https://dealhack.com/coupons/cathay-pacific",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22794,7 +22794,7 @@
    "src": "https://dealhack.com/coupons/temu",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22838,7 +22838,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-19",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22967,7 +22967,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -22989,7 +22989,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23121,7 +23121,7 @@
    "src": "https://dealhack.com/coupons/target",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23143,7 +23143,7 @@
    "src": "https://dealhack.com/coupons/target",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "macys",
@@ -23209,7 +23209,7 @@
    "src": "https://dealhack.com/coupons/instacart",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "instacart",
@@ -23251,7 +23251,7 @@
    "src": "https://dealhack.com/coupons/instacart",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "seatgeek",
@@ -23336,7 +23336,7 @@
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23379,7 +23379,7 @@
    "src": "https://dealhack.com/coupons/kiwicom",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23401,7 +23401,7 @@
    "src": "https://www.moneyhk101.com/hktvmall-promo-code/",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "hktvmall",
@@ -23422,7 +23422,7 @@
    "src": "https://www.moneyhk101.com/hktvmall-promo-code/",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23444,7 +23444,7 @@
    "src": "https://www.moneyhk101.com/hktvmall-promo-code/",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23466,7 +23466,7 @@
    "src": "https://www.hk01.com/食玩買/921513/iherb-屈臣氏-dyson網店折扣2026-10月優惠-hk01獨家優惠碼",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23488,7 +23488,7 @@
    "src": "https://www.hk01.com/食玩買/921513/iherb-屈臣氏-dyson網店折扣2026-10月優惠-hk01獨家優惠碼",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23510,7 +23510,7 @@
    "src": "https://dealhack.com/coupons/cathay-pacific",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "aliexpress",
@@ -23531,7 +23531,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23553,7 +23553,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23575,7 +23575,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23624,7 +23624,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23756,7 +23756,7 @@
    "src": "https://dealhack.com/coupons/selfridges",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23778,7 +23778,7 @@
    "src": "https://dealhack.com/coupons/uber",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "emirates",
@@ -23820,7 +23820,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -23863,7 +23863,7 @@
    "src": "https://dealhack.com/coupons/next",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "boots",
@@ -23884,7 +23884,7 @@
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "boots",
@@ -23927,7 +23927,7 @@
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24059,7 +24059,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24081,7 +24081,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24103,7 +24103,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24146,7 +24146,7 @@
    "src": "https://dealhack.com/coupons/flixbus",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24168,7 +24168,7 @@
    "src": "https://dealhack.com/coupons/flixbus",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24190,7 +24190,7 @@
    "src": "https://dealhack.com/coupons/olive-young",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "yesstyle",
@@ -24233,7 +24233,7 @@
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24249,12 +24249,12 @@
    "desc_zh": "",
    "cond": "",
    "cond_zh": "",
-   "expires": null,
+   "expires": "2026-11-30",
    "status": "unconfirmed",
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24275,7 +24275,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24296,7 +24296,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24317,7 +24317,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24338,7 +24338,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24380,7 +24380,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24401,7 +24401,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24422,7 +24422,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24443,7 +24443,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24464,7 +24464,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24485,7 +24485,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24506,7 +24506,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24527,7 +24527,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24548,7 +24548,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24569,7 +24569,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24590,7 +24590,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24611,7 +24611,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "klook",
@@ -24632,7 +24632,7 @@
    "src": "https://www.travelclassroom.net/2016/12/klook.html",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "kiwi",
@@ -24653,7 +24653,7 @@
    "src": "https://dealhack.com/coupons/kiwicom",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "kiwi",
@@ -24718,7 +24718,7 @@
    "src": "https://dealhack.com/coupons/singapore-airlines",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24740,7 +24740,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "omio",
@@ -24761,7 +24761,7 @@
    "src": "https://dealhack.com/coupons/omio",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "omio",
@@ -24804,7 +24804,7 @@
    "src": "https://dealhack.com/coupons/amazon",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "aliexpress",
@@ -24869,7 +24869,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24891,7 +24891,7 @@
    "src": "https://dealhack.com/coupons/aliexpress",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24913,7 +24913,7 @@
    "src": "https://dealhack.com/coupons/shein",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -24979,7 +24979,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25023,7 +25023,7 @@
    "src": "https://dealhack.com/coupons/doordash",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25045,7 +25045,7 @@
    "src": "https://dealhack.com/coupons/qatar-airways",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25067,7 +25067,7 @@
    "src": "https://dealhack.com/coupons/easyjet",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25089,7 +25089,7 @@
    "src": "https://dealhack.com/coupons/turo",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "ebay",
@@ -25110,7 +25110,7 @@
    "src": "https://dealhack.com/coupons/ebay",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25132,7 +25132,7 @@
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "boots",
@@ -25153,7 +25153,7 @@
    "src": "https://dealhack.com/coupons/boots",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "walmart",
@@ -25174,7 +25174,7 @@
    "src": "https://dealhack.com/coupons/walmart",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25196,7 +25196,7 @@
    "src": "https://dealhack.com/coupons/macys",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25218,7 +25218,7 @@
    "src": "https://dealhack.com/coupons/macys",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25240,7 +25240,7 @@
    "src": "https://dealhack.com/coupons/macys",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25262,7 +25262,7 @@
    "src": "https://dealhack.com/coupons/macys",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25306,7 +25306,7 @@
    "src": "https://dealhack.com/coupons/just-eat",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25328,7 +25328,7 @@
    "src": "https://dealhack.com/coupons/grubhub",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25350,7 +25350,7 @@
    "src": "https://dealhack.com/coupons/grubhub",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25372,7 +25372,7 @@
    "src": "https://dealhack.com/coupons/grubhub",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "instacart",
@@ -25393,7 +25393,7 @@
    "src": "https://dealhack.com/coupons/instacart",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25415,7 +25415,7 @@
    "src": "https://dealhack.com/coupons/stubhub",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-11-28"
   },
   {
    "site": "yesstyle",
@@ -25436,7 +25436,7 @@
    "src": "https://dealhack.com/coupons/yesstyle",
    "found": "auto",
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-11-25",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   },
   {
@@ -25481,6 +25481,940 @@
    "found": "auto",
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-11-25",
+   "big_zh": "新"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "New",
+   "codes": [
+    "JPBFNOV25"
+   ],
+   "kind": "code",
+   "title": "2026年11月27日12:00至29日23:59",
+   "title_zh": "2026年11月27日12:00至29日23:59",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": "2026-11-27",
+   "status": "expired",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "1+1",
+   "codes": [
+    "JPLEGO1129B1G1"
+   ],
+   "kind": "code",
+   "title": "【日本樂高樂園門票】買一送一",
+   "title_zh": "【日本樂高樂園門票】買一送一",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "New",
+   "codes": [
+    "JPHTB112950"
+   ],
+   "kind": "code",
+   "title": "【長崎豪斯登堡門票】半價 折扣",
+   "title_zh": "【長崎豪斯登堡門票】半價 折扣",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "New",
+   "codes": [
+    "JPSKTR112950"
+   ],
+   "kind": "code",
+   "title": "【東京SKYTREE晴空塔門票】半價 折扣",
+   "title_zh": "【東京SKYTREE晴空塔門票】半價 折扣",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "1+1",
+   "codes": [
+    "HKJPTLKT1129"
+   ],
+   "kind": "code",
+   "title": "【京都teamLab Biovortex門票】買一送一",
+   "title_zh": "【京都teamLab Biovortex門票】買一送一",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "1+1",
+   "codes": [
+    "JPHPSB1G11129"
+   ],
+   "kind": "code",
+   "title": "【東京哈利波特製片廠之旅門票】買一送一",
+   "title_zh": "【東京哈利波特製片廠之旅門票】買一送一",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "New",
+   "codes": [
+    "HKSZC112950"
+   ],
+   "kind": "code",
+   "title": "【鈴鹿賽道樂園入場門票】半價 折扣",
+   "title_zh": "【鈴鹿賽道樂園入場門票】半價 折扣",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "1+1",
+   "codes": [
+    "JPSLB1G11129"
+   ],
+   "kind": "code",
+   "title": "【Skyliner京成電鐵車票】買一送一",
+   "title_zh": "【Skyliner京成電鐵車票】買一送一",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "1+1",
+   "codes": [
+    "JPTS241129"
+   ],
+   "kind": "code",
+   "title": "【東京地鐵一日券】買一送一",
+   "title_zh": "【東京地鐵一日券】買一送一",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "1+1",
+   "codes": [
+    "JPOSSY5O1129"
+   ],
+   "kind": "code",
+   "title": "【大阪地鐵乘車券】買一送一",
+   "title_zh": "【大阪地鐵乘車券】買一送一",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "klook",
+   "cat": "Activities",
+   "big": "New",
+   "codes": [
+    "JPNKR501129"
+   ],
+   "kind": "code",
+   "title": "【南海電鐵特急 Rapi:t 車票】半價 折扣",
+   "title_zh": "【南海電鐵特急 Rapi:t 車票】半價 折扣",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://www.travelclassroom.net/2016/12/klook.html",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "kiwi",
+   "cat": "Flights",
+   "big": "New",
+   "codes": [
+    "26BFEUR"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "26BFEUR",
+   "desc_zh": "26BFEUR",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/kiwicom",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "kiwi",
+   "cat": "Flights",
+   "big": "New",
+   "codes": [
+    "30KIWIHOTSUMMER"
+   ],
+   "kind": "code",
+   "title": "30KIWIHOTSUMMER",
+   "title_zh": "30KIWIHOTSUMMER",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/kiwicom",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "sixt",
+   "cat": "Car rental",
+   "big": "10%",
+   "codes": [
+    "B2P-MASTERCARDSME-US"
+   ],
+   "kind": "code",
+   "title": "Apply this discount code to save 10% on worldwide car rentals at Sixt.",
+   "title_zh": "Apply this discount code to save 10% on worldwide car rentals at Sixt.",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/sixt",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "omio",
+   "cat": "Travel extras",
+   "big": "New",
+   "codes": [
+    "OMIOBF26"
+   ],
+   "kind": "code",
+   "title": "OMIOBF26",
+   "title_zh": "OMIOBF26",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/omio",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "omio",
+   "cat": "Travel extras",
+   "big": "30%",
+   "codes": [
+    "BLACKFRIDAY26"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "Save 30% on FrecciaDAYS and Super Economy fares on selected Frecciarossa routes with this discount code.",
+   "desc_zh": "Save 30% on FrecciaDAYS and Super Economy fares on selected Frecciarossa routes with this discount code.",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/omio",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "aliexpress",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "ESBF06"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "ESBF06",
+   "desc_zh": "ESBF06",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/aliexpress",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "aliexpress",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "ITBF40"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "ITBF40",
+   "desc_zh": "ITBF40",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/aliexpress",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "aliexpress",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "CABF55"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "CABF55",
+   "desc_zh": "CABF55",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/aliexpress",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "aliexpress",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "NWEBF03"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "NWEBF03",
+   "desc_zh": "NWEBF03",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/aliexpress",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "uber",
+   "cat": "Food & rides",
+   "big": "New",
+   "codes": [
+    "EATER14NUK"
+   ],
+   "kind": "code",
+   "title": "code check worked",
+   "title_zh": "code check worked",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/uber",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "doordash",
+   "cat": "Food & rides",
+   "big": "New",
+   "codes": [
+    "COKE4OFF"
+   ],
+   "kind": "code",
+   "title": "COKE4OFF",
+   "title_zh": "COKE4OFF",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/doordash",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "ticketmaster",
+   "cat": "Activities",
+   "big": "20%",
+   "codes": [
+    "HOLIDAY20"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "Save 20% on select seats and performances of The Wizard of Oz at the Sphere with this promo code.",
+   "desc_zh": "Save 20% on select seats and performances of The Wizard of Oz at the Sphere with this promo code.",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/ticketmaster",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "tiqets",
+   "cat": "Activities",
+   "big": "New",
+   "codes": [
+    "AONTIQETS10"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "This one rests on only a few checks so far, so it can move a long way as more carts report back.",
+   "desc_zh": "This one rests on only a few checks so far, so it can move a long way as more carts report back.",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/tiqets",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "ebay",
+   "cat": "Shopping",
+   "big": "50%",
+   "codes": [
+    "EXTRA50SALE"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "Save 50% on select Adidas apparel and footwear at eBay when you use this coupon code.",
+   "desc_zh": "Save 50% on select Adidas apparel and footwear at eBay when you use this coupon code.",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/ebay",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "boots",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "UNQ530"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "UNQ530",
+   "desc_zh": "UNQ530",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/boots",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "boots",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "SPRING20"
+   ],
+   "kind": "code",
+   "title": "SPRING20",
+   "title_zh": "SPRING20",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/boots",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "target",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "EXTRA10"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "EXTRA10",
+   "desc_zh": "EXTRA10",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/target",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "Z8RV8P8W8G76"
+   ],
+   "kind": "code",
+   "title": "Z8RV8P8W8G76",
+   "title_zh": "Z8RV8P8W8G76",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "ZRYB9MD5VVG5"
+   ],
+   "kind": "code",
+   "title": "ZRYB9MD5VVG5",
+   "title_zh": "ZRYB9MD5VVG5",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "Z58H5QRRLWD6"
+   ],
+   "kind": "code",
+   "title": "Z58H5QRRLWD6",
+   "title_zh": "Z58H5QRRLWD6",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "ZKTKKQV5PYW5"
+   ],
+   "kind": "code",
+   "title": "ZKTKKQV5PYW5",
+   "title_zh": "ZKTKKQV5PYW5",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "Z3LRZSYJBX76"
+   ],
+   "kind": "code",
+   "title": "Z3LRZSYJBX76",
+   "title_zh": "Z3LRZSYJBX76",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "Z2TPG7XRJWH3"
+   ],
+   "kind": "code",
+   "title": "Z2TPG7XRJWH3",
+   "title_zh": "Z2TPG7XRJWH3",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "ZCQ7ZBQKMQS3"
+   ],
+   "kind": "code",
+   "title": "ZCQ7ZBQKMQS3",
+   "title_zh": "ZCQ7ZBQKMQS3",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "ZMBW93VNW7G6"
+   ],
+   "kind": "code",
+   "title": "ZMBW93VNW7G6",
+   "title_zh": "ZMBW93VNW7G6",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "macys",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "ZCPB5X7K2865"
+   ],
+   "kind": "code",
+   "title": "ZCPB5X7K2865",
+   "title_zh": "ZCPB5X7K2865",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/macys",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "justeat",
+   "cat": "Food & rides",
+   "big": "New",
+   "codes": [
+    "BF10OFF"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "BF10OFF",
+   "desc_zh": "BF10OFF",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/just-eat",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "instacart",
+   "cat": "Food & rides",
+   "big": "$30",
+   "codes": [
+    "SAVE30"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "Save $30 on your first online pickup or delivery order of $75 or more with code SAVE30. One use per household; exclusions apply.",
+   "desc_zh": "Save $30 on your first online pickup or delivery order of $75 or more with code SAVE30. One use per household; exclusions apply.",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/instacart",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "flixbus",
+   "cat": "Travel extras",
+   "big": "20%",
+   "codes": [
+    "GONOW6"
+   ],
+   "kind": "code",
+   "title": "Apply this coupon code to save 20% on India destinations at FlixBus.",
+   "title_zh": "Apply this coupon code to save 20% on India destinations at FlixBus.",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/flixbus",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "site": "yesstyle",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "YESBF26"
+   ],
+   "kind": "code",
+   "title": "",
+   "title_zh": "",
+   "desc": "YESBF26",
+   "desc_zh": "YESBF26",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/yesstyle",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "yesstyle",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "MILKYDEW10"
+   ],
+   "kind": "code",
+   "title": "MILKYDEW10",
+   "title_zh": "MILKYDEW10",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/yesstyle",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
+   "big_zh": "新"
+  },
+  {
+   "site": "yesstyle",
+   "cat": "Shopping",
+   "big": "New",
+   "codes": [
+    "BBALLA27"
+   ],
+   "kind": "code",
+   "title": "BBALLA27",
+   "title_zh": "BBALLA27",
+   "desc": "",
+   "desc_zh": "",
+   "cond": "",
+   "cond_zh": "",
+   "expires": null,
+   "status": "unconfirmed",
+   "src": "https://dealhack.com/coupons/yesstyle",
+   "found": "auto",
+   "firstSeen": "2026-11-28",
+   "lastSeen": "2026-11-28",
    "big_zh": "新"
   }
  ],
