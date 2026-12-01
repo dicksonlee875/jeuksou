@@ -76,7 +76,11 @@ button, input, select { font: inherit; color: inherit; }
 .logo .mark { width: 40px; height: 40px; border-radius: 11px; flex: none; }
 .logo b { display: block; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
 .logo span { display: block; font: 700 12px var(--hk); color: var(--muted); letter-spacing: .08em; }
-.region-btn { display: inline-flex; align-items: center; gap: 7px; height: 42px; padding: 0 12px 0 13px; border: 0; border-radius: 999px; background: var(--panel); color: var(--ink); font-size: 14.5px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 2px rgba(14,17,22,.08); }
+.hdr-r { display: flex; gap: 8px; }
+.ib { width: 44px; height: 44px; border: 0; border-radius: 999px; background: var(--panel); color: var(--ink); display: grid; place-items: center; box-shadow: 0 1px 2px rgba(14,17,22,.08); flex: none; cursor: pointer; }
+.ib svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ib[aria-expanded="true"] { background: var(--ink); color: var(--bg); }
+.region-btn { display: inline-flex; align-items: center; gap: 7px; height: 44px; white-space: nowrap; padding: 0 12px 0 13px; border: 0; border-radius: 999px; background: var(--panel); color: var(--ink); font-size: 14.5px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 2px rgba(14,17,22,.08); }
 .region-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .region-btn .chev-d { width: 15px; height: 15px; stroke-width: 2.6; color: var(--muted); }
 
@@ -96,32 +100,48 @@ button, input, select { font: inherit; color: inherit; }
 @keyframes up { from { transform: translate(-50%, 100%); } }
 @keyframes fadein { from { opacity: 0; } }
 
-/* ---------- best right now ---------- */
-.hero { margin-top: 16px; background: #2b59ff; color: #fff; border-radius: 20px; padding: 16px 18px 18px; display: grid; gap: 10px; }
-.hero-top { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 700; opacity: .92; }
+/* ---------- welcome line, best right now ---------- */
+.hello { margin: 18px 2px 0; font-size: 22px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; }
+.hero { margin-top: 14px; background: #2b59ff; color: #fff; border-radius: 20px; padding: 16px 18px 18px; display: grid; gap: 12px; }
+.hero-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; }
+.hero-top .chk { font-weight: 600; white-space: nowrap; }
+.hero-mid { display: grid; gap: 4px; }
 .hero-big { font-size: clamp(36px, 10vw, 44px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
-.hero-row { display: flex; gap: 8px; }
-.hero-code { flex: 1; min-width: 0; height: 46px; border-radius: 12px; background: rgba(255,255,255,.18); display: flex; align-items: center; padding: 0 14px; font: 600 15px var(--mono); letter-spacing: .06em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.hero-copy { height: 46px; padding: 0 20px; border: 0; border-radius: 12px; background: #fff; color: #2b59ff; font-weight: 800; font-size: 14.5px; cursor: pointer; }
+.hero-what { font-size: 15px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hero-row { display: flex; align-items: center; height: 48px; border-radius: 12px; background: rgba(8,18,74,.34); padding: 0 8px 0 14px; }
+.hero-code { flex: 1; min-width: 0; font: 600 15px var(--mono); letter-spacing: .06em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hero-copy { height: 48px; min-width: 64px; padding: 0 6px 0 12px; border: 0; background: transparent; color: #fff; font-weight: 800; font-size: 14.5px; text-align: right; flex: none; cursor: pointer; }
 
 :root[data-theme="dark"] .lang button[aria-pressed="true"] { background: #454c5c; }
 
-/* ---------- search, region, categories ---------- */
-.tools { margin-top: 16px; display: grid; gap: 12px; }
-.field { position: relative; min-width: 0; }
-.field input { width: 100%; height: 50px; padding: 0 14px 0 44px; border: 1px solid transparent; border-radius: 14px; background: var(--panel); transition: border-color .15s, box-shadow .15s; }
+/* ---------- search field (opened by the round button) ---------- */
+.searchbar { margin-top: 14px; display: flex; gap: 8px; }
+.field { position: relative; flex: 1; min-width: 0; }
+.field input { width: 100%; height: 48px; padding: 0 14px 0 44px; border: 1px solid transparent; border-radius: 999px; background: var(--panel); font-size: 16px; transition: border-color .15s, box-shadow .15s; }
 .field input::placeholder { color: var(--muted); }
+.field input::-webkit-search-cancel-button { display: none; }
 .field input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--info-bg); }
-.field .ico { position: absolute; left: 15px; top: 16px; width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
-.tabs-wrap { overflow-x: auto; margin: 0 -16px; padding: 0 16px; scrollbar-width: none; border-bottom: 1px solid var(--line); }
-.tabs-wrap::-webkit-scrollbar { display: none; }
-.tabs { display: flex; gap: 20px; width: max-content; }
-.tab { border: 0; background: transparent; padding: 10px 0 12px; font-size: 14.5px; font-weight: 600; color: var(--muted); cursor: pointer; white-space: nowrap; }
-.tab .n { margin-left: 4px; font-size: 12.5px; font-variant-numeric: tabular-nums; }
-.tab[aria-pressed="true"] { color: var(--ink); font-weight: 800; box-shadow: inset 0 -2.5px 0 var(--accent); }
-.sub-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); font-weight: 600; }
-.toggle { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
-.toggle input { accent-color: var(--accent); width: 16px; height: 16px; }
+.field .ico { position: absolute; left: 16px; top: 15px; width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.searchbar .ib { width: 48px; height: 48px; }
+
+/* ---------- rounded switches with an ink thumb ---------- */
+.filters { margin-top: 22px; display: grid; gap: 10px; }
+.seg { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; background: var(--well); border-radius: 999px; padding: 4px; }
+.seg button { position: relative; height: 38px; padding: 0 6px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: 14.5px; font-weight: 800; white-space: nowrap; display: flex; align-items: center; justify-content: center; gap: 6px; line-height: 1; cursor: pointer; }
+.seg button::before { content: ""; position: absolute; inset: -4px 0; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg button:disabled { opacity: .5; cursor: default; }
+.seg .n { font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.seg .dot { width: 8px; height: 8px; border-radius: 50%; background: #2fd28a; flex: none; }
+.segscroll { overflow-x: auto; padding: 4px; background: var(--well); border-radius: 999px; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 86%, transparent); mask-image: linear-gradient(90deg, #000 86%, transparent); }
+.segscroll::-webkit-scrollbar { display: none; }
+.segscroll .seg { display: inline-flex; width: max-content; padding: 0 44px 0 0; background: transparent; }
+.segscroll .seg button { padding: 0 14px; }
+.tg { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 56px; padding: 8px 14px 8px 16px; border: 0; border-radius: 999px; background: var(--panel-2); color: var(--ink); text-align: left; font-size: 15px; font-weight: 700; cursor: pointer; }
+.tg .tr { position: relative; width: 50px; height: 30px; border-radius: 999px; background: var(--well); flex: none; transition: background .2s; box-shadow: inset 0 0 0 1px var(--line); }
+.tg .tr::after { content: ""; position: absolute; left: 3px; top: 3px; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); transition: transform .2s; }
+.tg[aria-pressed="true"] .tr { background: var(--accent); box-shadow: none; }
+.tg[aria-pressed="true"] .tr::after { transform: translateX(20px); background: #fff; }
 .sec-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 26px 2px 10px; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
 .sec-h:first-child { margin-top: 0; }
 .sec-h span { font-size: 12.5px; font-weight: 700; color: var(--muted); letter-spacing: 0; }
@@ -130,21 +150,82 @@ button, input, select { font: inherit; color: inherit; }
 
 /* ---------- wallet stack (the colourful cards) ---------- */
 .stack { margin-top: 16px; display: flex; flex-direction: column; }
+.stack > .sec-h:first-child { margin-top: 10px; }
 .wcard { position: relative; border-radius: 20px; margin-top: -26px; box-shadow: var(--card-shadow); overflow: hidden; transition: margin .25s ease; }
 .wcard:first-child { margin-top: 0; }
-.wcard.open { margin-top: 14px; margin-bottom: 14px; }
-.wcard:first-child.open { margin-top: 0; }
-.wcard-h { width: 100%; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; padding: 18px 18px 34px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: start; }
+.wcard.open { margin-top: 14px; margin-bottom: 14px; background-size: 100% 110px !important; background-repeat: no-repeat !important; background-color: var(--panel) !important; }
+.wcard:first-child.open, .sec-h + .wcard.open { margin-top: 0; }
+.wcard.open + .wcard { margin-top: 0; }
+.wcard-h { width: 100%; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; padding: 18px 18px 34px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: baseline; }
 .wcard.open .wcard-h, .wcard:last-child .wcard-h { padding-bottom: 18px; }
-.wcard-name { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
-.wcard-rank { font: 600 13px var(--mono); opacity: .75; margin-right: 8px; font-variant-numeric: tabular-nums; }
-.wcard-cats { font-size: 13px; opacity: .85; grid-column: 1; }
-.wcard-right { grid-row: 1 / span 2; grid-column: 2; text-align: right; }
-.wcard-best { font-size: 24px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; font-variant-numeric: tabular-nums; }
-.wcard-count { font-size: 12.5px; font-weight: 700; opacity: .85; }
-.wcard-body { background: var(--panel); color: var(--ink); padding: 6px 12px 12px; display: grid; gap: 10px; }
-.site-tip { font-size: 13.5px; color: var(--ink-2); background: var(--panel-2); border-radius: 12px; padding: 11px 13px; }
-.site-tip b { color: var(--ink); }
+.wcard-name { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wcard-best { font-size: 24px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wcard-best.word { font-size: 17px; letter-spacing: -0.01em; line-height: 1.4; }
+.wcard-sub { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wcard-cnt { font-size: 12.5px; font-weight: 700; text-align: right; white-space: nowrap; }
+.wcard-body { background: var(--panel); color: var(--ink); padding: 4px 12px 12px; display: grid; gap: 12px; }
+
+/* ---------- open card: link, switch, one short row per code ---------- */
+.ico { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.go { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 0 4px; }
+.go a { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 6px; min-height: 44px; min-width: 0; color: var(--accent); font-weight: 700; font-size: 14.5px; text-decoration: none; }
+.go a small { color: var(--muted); font-weight: 600; font-size: 13px; }
+.go .share { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; color: var(--ink-2); font-size: 14px; font-weight: 700; background: none; border: 0; min-height: 44px; min-width: 44px; padding: 0 2px; cursor: pointer; white-space: nowrap; }
+.wcard-body .seg button { height: 40px; }
+.wcard-body .seg button::before { inset: -2px 0; }
+.list { background: var(--panel-2); border-radius: 16px; overflow: hidden; }
+.rw { display: grid; grid-template-columns: 78px minmax(0, 1fr) 86px; align-items: center; gap: 2px 10px; padding: 12px 10px 12px 14px; }
+.rw + .rw, .xp + .rw { border-top: 1px solid var(--line); }
+.rw.rx { border-top: 0; padding-top: 0; }
+.rw .v { grid-row: 1 / span 2; align-self: start; padding-top: 2px; font-size: 20px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.rw .v.m { font-size: 16px; letter-spacing: -0.02em; line-height: 1.25; }
+.rw .v.s { font-size: 14px; letter-spacing: -0.01em; line-height: 1.3; }
+.list.ready .rw .v { color: var(--ok); }
+.rw .mid { min-width: 0; }
+.rw .mono { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font: 600 14px/1.35 var(--mono); letter-spacing: .04em; overflow-wrap: anywhere; }
+.rw .mono > span { min-width: 0; }
+@media (min-width: 400px) { .rw .mono { font-size: 15px; } }
+.rw .plus { position: relative; flex: none; padding: 1px 7px; border: 0; border-radius: 999px; background: var(--well); color: var(--ink-2); font: 800 12px/1.5 var(--font); letter-spacing: 0; vertical-align: 1px; cursor: pointer; }
+.rw .plus::before { content: ""; position: absolute; inset: -12px -10px; }
+.rw .plus[aria-expanded="true"] { background: var(--ink); color: var(--bg); }
+.rw .sub { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); line-height: 1.35; margin-top: 2px; }
+.rw .sub.t { color: var(--ink-2); font-weight: 700; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.rw .mid b.t { display: block; font-size: 14.5px; font-weight: 800; line-height: 1.3; }
+.rw .cn { grid-column: 2 / -1; display: flex; flex-wrap: wrap; column-gap: 10px; margin-top: 0; }
+.rw .cn .d { flex-basis: 100%; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.rw .cn .who { color: var(--info); font-weight: 800; }
+.rw .cn .st { color: var(--ink-2); font-weight: 800; }
+.rw .cn a { position: relative; color: var(--accent); font-weight: 800; text-decoration: none; }
+.rw .cn a::before { content: ""; position: absolute; inset: -13px -6px; }
+.cpb { display: inline-flex; align-items: center; justify-content: center; gap: 4px; width: 86px; height: 44px; padding: 0 4px; border: 1.5px solid var(--accent); border-radius: 12px; background: transparent; color: var(--accent); font-size: 14px; font-weight: 800; white-space: nowrap; cursor: pointer; text-decoration: none; }
+.cpb .ico { width: 16px; height: 16px; }
+.cpb.done { border-color: var(--ok); color: var(--ok); }
+
+.rw.on { background: var(--panel); box-shadow: inset 3px 0 0 var(--ok); }
+.xp { background: var(--panel); padding: 0 10px 12px 14px; display: grid; gap: 10px; box-shadow: inset 3px 0 0 var(--ok); }
+.xp .m { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.xp .m b { color: var(--ok); font-weight: 800; text-align: right; }
+.xp .m b.none { color: var(--muted); font-weight: 600; }
+.vote { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.vote button { min-height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink-2); font-size: 14px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 0 8px; white-space: nowrap; }
+.vote button .ico { width: 16px; height: 16px; }
+.vote button.yes[aria-pressed="true"] { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
+.vote button.no[aria-pressed="true"] { background: var(--bad-bg); color: var(--bad); border-color: var(--bad); }
+.list.card .rw .v { color: var(--ink); }
+.untbox { display: grid; gap: 4px; }
+.list.unt, .list.dead { background: transparent; border: 1.5px dashed var(--line); }
+.unt .rw .v, .list.dead .rw .v { color: var(--muted); }
+.unt .rw .mono { color: var(--ink-2); }
+.unt .cpb { border-color: var(--line); color: var(--ink-2); }
+.unt .cpb.done { border-color: var(--ok); color: var(--ok); }
+.cpb.lnk, .unt .cpb.lnk { border-color: transparent; color: var(--accent); }
+.list.dead .mono { color: var(--muted); text-decoration: line-through; }
+.more { display: block; width: 100%; min-height: 44px; border: 0; background: none; color: var(--accent); font-size: 14.5px; font-weight: 700; cursor: pointer; }
+.how summary { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 4px; color: var(--muted); font-size: 13.5px; font-weight: 700; cursor: pointer; list-style: none; width: max-content; max-width: 100%; }
+.how summary::-webkit-details-marker { display: none; }
+.how summary .ico { width: 15px; height: 15px; transition: transform .2s; }
+.how[open] summary .ico { transform: rotate(90deg); }
+.how p { margin: 0 4px 4px; font-size: 13.5px; color: var(--ink-2); }
 
 /* ---------- deal rows ---------- */
 .deal { background: var(--panel-2); border-radius: 14px; padding: 14px; display: grid; gap: 8px; }
@@ -152,7 +233,7 @@ button, input, select { font: inherit; color: inherit; }
 .deal-big { font-size: 26px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
 .deal-title { font-weight: 700; font-size: 15px; grid-column: 1; }
 .tags { grid-row: 1 / span 2; grid-column: 2; display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
-.tag { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.tag { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
 .t-active { background: var(--ok-bg); color: var(--ok); }
 .t-restricted { background: var(--info-bg); color: var(--info); }
 .t-unconfirmed, .t-soon { background: var(--warn-bg); color: var(--warn); }
@@ -164,7 +245,7 @@ button, input, select { font: inherit; color: inherit; }
 .code { display: inline-flex; align-items: center; gap: 10px; font: 600 15px var(--mono); letter-spacing: .05em; padding: 7px 7px 7px 13px; border-radius: 10px; border: 1px solid var(--line); background: var(--code-bg); color: var(--ink); cursor: pointer; transition: border-color .15s, transform .05s; }
 .code:hover { border-color: var(--accent); }
 .code:active { transform: scale(.98); }
-.code .cp { font: 700 11.5px var(--font); letter-spacing: 0; background: var(--ink); color: var(--bg); padding: 3px 9px; border-radius: 6px; }
+.code .cp { font: 700 12px var(--font); letter-spacing: 0; background: var(--ink); color: var(--bg); padding: 3px 9px; border-radius: 6px; }
 .code.done .cp { background: var(--ok); color: #fff; }
 .dead .code { color: var(--muted); text-decoration: line-through; cursor: default; }
 .dead .code .cp { display: none; }
@@ -295,13 +376,14 @@ button.row { cursor: pointer; }
 .toast.out { animation: fade .2s ease-in forwards; }
 @keyframes slide { from { opacity: 0; transform: translateY(10px); } }
 @keyframes fade { to { opacity: 0; transform: translateY(10px); } }
-@media (prefers-reduced-motion: reduce) { .toast, .toast.out, .sheet, .sheet-bg { animation: none; } .wcard, .switch span, .switch span::after { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .toast, .toast.out, .sheet, .sheet-bg { animation: none; } .wcard, .switch span, .switch span::after, .tg .tr, .tg .tr::after, .how summary .ico { transition: none; } }
 
 @media (min-width: 720px) {
   .app { padding-top: 32px; }
   .wcard-h { padding: 20px 22px 36px; }
   .wcard-name { font-size: 21px; }
-  .wcard-body { padding: 8px 16px 16px; }
+  .wcard-body { padding: 6px 16px 16px; }
+  .rw { grid-template-columns: 96px minmax(0, 1fr) 86px; }
 }
 html[lang^="zh"] body { font-family: var(--font), var(--hk); }
 html[lang="zh-Hans"] body { font-family: var(--font), "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; }
@@ -311,19 +393,23 @@ html[lang="zh-Hans"] body { font-family: var(--font), "Noto Sans SC", "PingFang 
 <div class="app">
   <header class="hdr">
     <div class="logo"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d97ff"/><stop offset=".55" stop-color="#3a5bf0"/><stop offset="1" stop-color="#2337b8"/></linearGradient></defs><rect width="100" height="100" fill="#121218"/><g transform="translate(5 5) scale(.9)"><rect x="18" y="20" width="64" height="40" rx="8" fill="#ff7a1a"/><rect x="18" y="32" width="64" height="40" rx="8" fill="#e0314b"/><rect x="18" y="44" width="64" height="40" rx="8" fill="url(#lg)"/><text x="32" y="74" font-family="Noto Sans HK, sans-serif" font-weight="900" font-size="22" fill="#fff">著</text><rect x="58" y="62" width="16" height="6" rx="3" fill="#fff" fill-opacity=".85"/></g></svg><div><b>Jeuksou</b><span>著數碼</span></div></div>
-    <button class="region-btn" id="regionBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span id="regionName"></span><svg class="chev-d" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <div class="hdr-r"><button class="ib" id="searchBtn" aria-expanded="false" aria-controls="searchbar" data-al="searchOpen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="region-btn" id="regionBtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span id="regionName"></span><svg class="chev-d" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
   </header>
 
   <!-- ===== WALLET ===== -->
   <section id="view-wallet">
-    <div class="hero" id="hero" hidden></div>
-    <div class="tools">
+    <div class="searchbar" id="searchbar" hidden>
       <div class="field">
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" autocomplete="off" data-ph="search">
+        <input id="q" type="search" autocomplete="off" enterkeyhint="search" data-ph="search" data-al="searchOpen">
       </div>
-      <div class="tabs-wrap"><div class="tabs" id="cats"></div></div>
-      <div class="sub-row"><span id="site-line"></span><label class="toggle" for="showDead"><input type="checkbox" id="showDead"> <span data-t="showDead"></span></label></div>
+      <button class="ib" id="searchClose" data-al="searchClose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <h1 class="hello" id="hello"></h1>
+    <section class="hero" id="hero" hidden></section>
+    <div class="filters" id="filters">
+      <div class="seg" id="modes" role="group" data-al="modeL"></div>
+      <div class="segscroll"><div class="seg" id="cats" role="group" data-al="catL"></div></div>
     </div>
     <div class="stack" id="stack"></div>
   </section>
@@ -370,6 +456,11 @@ html[lang="zh-Hans"] body { font-family: var(--font), "Noto Sans SC", "PingFang 
           <span class="ri" style="background:#3b3f4a"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span>
           <span class="rl" data-t="dark"></span>
           <span class="switch"><input type="checkbox" id="darkMode" role="switch"><span></span></span>
+        </label>
+        <label class="row" for="showDead">
+          <span class="ri" style="background:#8a5a2b"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span class="rl" data-t="showDead"></span>
+          <span class="switch"><input type="checkbox" id="showDead" role="switch"><span></span></span>
         </label>
       </div>
       <div class="group">
@@ -426,16 +517,22 @@ const SITES = DATA.sites, CATS = DATA.categories, DEALS = DATA.deals;
 /* ---------- Words in three languages ---------- */
 const T = {
   en: {
-    search: "Search sites, codes, banks, cards", showDead: "Show expired", wallet: "Wallet", saved: "Saved",
+    search: "Search sites, codes, cards", searchOpen: "Search", searchClose: "Close search", showDead: "Show expired", wallet: "Wallet", saved: "Saved",
+    hello: (r, n) => r === "world" ? "Codes that work worldwide." : r === "all" ? "Every site, every code." : `Codes that work in ${r === "uk" || r === "us" ? "the " : ""}${n}.`,
+    modeL: "Show", catL: "Category", ready: "Ready", cardOnly: "Card only", untested: "Untested", tryIt: "Worth a try",
+    nReady: n => `${n} ready`, nCard: n => `${n} card only`, nTry: n => `${n} to try`,
+    checked: d => `Checked ${d}`, goTo: n => `Go to ${n}`, share: "Share", linkT: "Link copied",
+    workedFor: n => `Worked for ${n}`, noVotes: "No votes yet",
+    showUnt: n => `Show ${n} untested ${n === 1 ? "code" : "codes"}`, moreN: n => `Show ${n} more`, moreCodes: n => `${n} more ${n === 1 ? "code" : "codes"}`,
+    minSpend: s => `${s} min`, upTo: s => `Up to ${s}`, howS: "How it works", openOffer: "Open", claim: "Claim first",
+    noReady: "No ready codes here yet.", noUnt: "Nothing to try here.",
     savedP: "Codes you marked as worked, and good deals ending soon.",
     all: "All", live: "live codes", sites: "sites", soon: "ending soon",
-    siteLine: n => `${n} ${n === 1 ? "site" : "sites"} · tap a card to open`,
     regions: { world: "Worldwide", hk: "Hong Kong", jp: "Japan", kr: "Korea", tw: "Taiwan", sg: "Singapore", uk: "UK", eu: "Europe", us: "US", all: "All sites" },
-    regionLine: (r, n) => `Top sites in ${r} · ${n} ${n === 1 ? "site" : "sites"}`, top: n => `Top ${n}`,
     nothing: q => `Nothing matches${q ? ` "${q}"` : ""}. Try another word or category.`,
-    how: "How it works:", noLive: "No live codes right now.", deadH: "Expired or skip",
+    deadH: "Expired",
     code: n => `${n} ${n === 1 ? "code" : "codes"}`,
-    status: { active: "Ready to use", restricted: "Card / members only", unconfirmed: "Unconfirmed", expired: "Expired", avoid: "Skip" },
+    status: { active: "Ready", restricted: "Card only", unconfirmed: "Untested", expired: "Expired", avoid: "Skip" },
     noCode: "No code needed", auto: "Auto-found", foundOn: d => `Found ${d}`, endsToday: "Ends today", daysLeft: n => `${n} ${n === 1 ? "day" : "days"} left`,
     copy: "Copy", copied: "Copied", copiedT: c => `Copied ${c}`, selectT: "Code selected. Press Ctrl+C or Cmd+C to copy.",
     open: "Open offer ↗", until: d => `Until ${d}`, ended: d => `Ended ${d}`, noEnd: "No end date", source: "Source",
@@ -461,25 +558,32 @@ const T = {
     ],
     privacyBody: [
       ["No account, no tracking", "Jeuksou has no sign-up and doesn't collect your name, email or payment details. It has no ads and no analytics."],
-      ["What stays on your phone", "Your language, dark mode setting, region, and the codes you mark Worked or Didn't work are saved only in this browser's local storage. Clearing your browser data removes them."],
+      ["What stays on your phone", "Your language, dark mode setting, region, and the codes you mark Worked or Didn't work are saved in this browser's local storage. Clearing your browser data removes them."],
+      ["Worked / Didn't work votes", "When you tap Worked or Didn't work, that tap is sent to Jeuksou so everyone can see how many people a code worked for. It is stored with the code, the date and a scrambled value made from your IP address, so one device counts once a day. Your name is never asked for."],
       ["Hosting and fonts", "The app is hosted on Cloudflare Pages and loads fonts from Google Fonts. Like any website, these services receive your IP address and browser details when the page loads, under their own privacy policies."],
       ["Links to other sites", "When you open an offer, that site's own privacy policy applies."],
       ["Questions", "Questions about this statement can be raised on the project's GitHub page: github.com/dicksonlee875/jeuksou."],
     ],
     noYet: "No codes found yet. Jeuksou checks again every 3 days.",
-    cats: { "Hotels": "Hotel booking", "Shopping": "Worldwide shopping" }, locale: "en-GB",
+    cats: {}, locale: "en-GB",
   },
   hant: /*HANT*/{
-    search: "搜尋網站、優惠碼、銀行、信用卡", showDead: "顯示已過期", wallet: "錢包", saved: "已儲存",
+    search: "搜尋網站、優惠碼、信用卡", searchOpen: "搜尋", searchClose: "關閉搜尋", showDead: "顯示已過期", wallet: "錢包", saved: "已儲存",
+    hello: (r, n) => r === "world" ? "全球用得到的優惠碼。" : r === "all" ? "所有網站，所有優惠碼。" : `在${n}用得到的優惠碼。`,
+    modeL: "顯示", catL: "類別", ready: "即用", cardOnly: "限指定卡", untested: "未測試", tryIt: "值得一試",
+    nReady: n => `${n} 個即用`, nCard: n => `${n} 個限指定卡`, nTry: n => `${n} 個可試`,
+    checked: d => `${d}已查`, goTo: n => `前往 ${n}`, share: "分享", linkT: "已複製連結",
+    workedFor: n => `${n} 人有效`, noVotes: "未有人回報",
+    showUnt: n => `顯示 ${n} 個未測試優惠碼`, moreN: n => `再顯示 ${n} 個`, moreCodes: n => `另外 ${n} 個優惠碼`,
+    minSpend: s => `滿 ${s}`, upTo: s => `最多減 ${s}`, howS: "使用方法", openOffer: "打開", claim: "先領取",
+    noReady: "這裡暫時未有即用優惠碼。", noUnt: "這裡暫時沒有可試的優惠碼。",
     savedP: "你標記為有效的優惠碼，以及快將結束的優惠。",
     all: "全部", live: "個有效優惠碼", sites: "個網站", soon: "個快將結束",
-    siteLine: n => `${n} 個網站 · 點擊卡片打開`,
     regions: { world: "全球", hk: "香港", jp: "日本", kr: "韓國", tw: "台灣", sg: "新加坡", uk: "英國", eu: "歐洲", us: "美國", all: "所有網站" },
-    regionLine: (r, n) => `${r}熱門網站 · ${n} 個`, top: n => `首 ${n} 位`,
     nothing: q => `找不到${q ? `「${q}」` : "相符的結果"}。試試其他字詞或類別。`,
-    how: "使用方法：", noLive: "現時沒有有效優惠碼。", noYet: "暫時未找到優惠碼，著數碼每 3 日會再檢查。", deadH: "已過期或不建議",
+    noYet: "暫時未找到優惠碼，著數碼每 3 日會再檢查。", deadH: "已過期",
     code: n => `${n} 個優惠碼`,
-    status: { active: "即用", restricted: "限指定卡 / 會員", unconfirmed: "未確認", expired: "已過期", avoid: "不建議" },
+    status: { active: "即用", restricted: "限指定卡", unconfirmed: "未測試", expired: "已過期", avoid: "不建議" },
     noCode: "毋須優惠碼", auto: "自動找到", foundOn: d => `${d} 找到`, endsToday: "今日結束", daysLeft: n => `尚餘 ${n} 日`,
     copy: "複製", copied: "已複製", copiedT: c => `已複製 ${c}`, selectT: "已選取優惠碼，按 Ctrl+C 或 Cmd+C 複製。",
     open: "打開優惠 ↗", until: d => `至 ${d}`, ended: d => `已於 ${d} 結束`, noEnd: "沒有結束日期", source: "來源",
@@ -489,7 +593,7 @@ const T = {
     settings: "設定", language: "語言", dark: "深色模式", terms: "條款及細則", privacy: "私隱聲明", version: "版本",
     setNote: d => `優惠碼最後更新於 ${d}。著數碼每 3 日檢查一次公開優惠頁面。`,
     regionL: "地區", regionPick: "選擇地區", regGroups: ["亞洲", "歐美"], nSites: n => `${n} 個網站`,
-    best: "現時最抵", ends: d => `${d} 結束`,
+    best: "現時最抵", ends: d => `${d}截止`,
     perks: "禮遇", goPerk: "前往優惠", perksP: "揀選你銀包裡的信用卡，看看有甚麼禮遇。", segCards: "信用卡", segHotels: "酒店", segAirlines: "航空",
     progP: { hotel: "揀選酒店會籍，並排比較每個級別的禮遇，以及與信用卡和航空公司的連繫。", airline: "並排比較國泰及各航空聯盟每個級別的禮遇，以及哪個航空公司級別可以獲得。" },
     tierGets: n => `${n} 的禮遇`, linksH: "連繫", linkKind: { status: "取得會籍", move: "轉換積分", match: "會籍配對" }, nTiers: n => `${n} 個級別`, visit: n => `前往 ${n}`, tierCol: "級別", yes: "有", no: "沒有", getStatus: "取得會籍", moveOut: "積分可轉至", moveIn: "可轉入的積分", toCol: "夥伴", fromCol: "來自", rateCol: "比率 · 60,000 積分", bothWays: "可雙向", placeH: "你的卡在哪裡發行？", placeL: "發卡地區", mapH: "所需航空公司級別", airlineCol: "航空公司", nPerks: n => `${n} 項禮遇`,
@@ -505,7 +609,8 @@ const T = {
     ],
     privacyBody: [
       ["毋須帳戶，不作追蹤", "著數碼毋須登記，不會收集你的姓名、電郵或付款資料，亦沒有廣告及分析工具。"],
-      ["只儲存在你的手機", "你的語言、深色模式、地區設定，以及你標記為「有效」或「無效」的優惠碼，只儲存在此瀏覽器的本機儲存空間。清除瀏覽器資料即會刪除。"],
+      ["只儲存在你的手機", "你的語言、深色模式、地區設定，以及你標記為「有效」或「無效」的優惠碼，儲存在此瀏覽器的本機儲存空間。清除瀏覽器資料即會刪除。"],
+      ["「有效」及「無效」回報", "你按「有效」或「無效」時，該次回報會傳送到著數碼，讓所有人看到有多少人成功使用優惠碼。儲存的只有優惠碼、日期，以及由你的 IP 地址打亂而成的數值，令每部裝置每日只計算一次。我們不會詢問你的姓名。"],
       ["寄存及字型", "本應用程式寄存於 Cloudflare Pages，並從 Google Fonts 載入字型。與任何網站一樣，這些服務在載入頁面時會收到你的 IP 地址及瀏覽器資料，並受其私隱政策約束。"],
       ["其他網站連結", "打開優惠後，該網站的私隱政策適用。"],
       ["查詢", "如對本聲明有疑問，可在項目的 GitHub 頁面提出：github.com/dicksonlee875/jeuksou。"],
@@ -535,18 +640,32 @@ DEALS.forEach((d, i) => {
     if (d.daysLeft < 0 && d.status !== "avoid") d.eff = "expired";
   }
   d.dead = d.eff === "expired" || d.eff === "avoid";
+  // Which list a code sits in: ready, card (card only), unt (untested, or not checked for 30 days) or dead.
+  d.k = d.dead ? "dead" : d.stale || d.eff === "unconfirmed" ? "unt" : d.eff === "restricted" ? "card" : "ready";
   d.order = i;
 });
+const BY_SITE = {};
+for (const d of DEALS) (BY_SITE[d.site] = BY_SITE[d.site] || []).push(d);
 
 const store = {
   get(k, f) { try { const v = localStorage.getItem(k); return v == null ? f : JSON.parse(v); } catch { return f; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 let marks = store.get("pcw-marks", {});
+/* Shared Worked / Didn't work counts: { id: [yes, no, lastYesDay] } for the last 30 days.
+   Starts from the copy saved at build time, then the live counts replace it (see loadVotes). */
+let VOTES = DATA.votes || {};
+let marks0 = Object.assign({}, marks);          // your own marks at the moment the counts were read
+const workedN = id => Math.max((+(VOTES[id] || [])[0] || 0) + (marks[id] === "yes") - (marks0[id] === "yes"), marks[id] === "yes" ? 1 : 0);
 const REGIONS = DATA.regions || {};
-const state = Object.assign({ cat: "all", region: "world", dead: false, view: "wallet", open: null }, store.get("zsm-view", {}));
-if (state.region !== "all" && !REGIONS[state.region]) state.region = "world";
+/* state.mode: "ready" or "unt" (the Ready / Untested switch). state.dead: Show expired (the switch is in Settings). */
+const state = Object.assign({ cat: "all", region: "hk", mode: "ready", dead: false, view: "wallet", open: null }, store.get("zsm-view", {}));
+if (state.region !== "all" && !REGIONS[state.region]) state.region = REGIONS.hk ? "hk" : "world";
+if (state.mode !== "unt") state.mode = "ready";
 state.q = "";
+// Open card only, never saved: the Ready / Card only switch, the untested switch and how many it shows, the code just copied.
+Object.assign(state, { seg: null, unt: state.mode === "unt", untN: 10, copied: null });
+const moreOpen = new Set();                     // deals whose "+N" extra codes are showing
 if (state.cat !== "all" && !CATS.includes(state.cat)) state.cat = "all";
 if (!["saved", "perks", "settings"].includes(state.view)) state.view = "wallet";
 const PERKS = DATA.perks || { cards: [] };
@@ -574,20 +693,25 @@ const L = () => T[lang];
 const tx = (o, f) => lang === "en" ? o[f] : (o[f + "_" + (lang === "hans" ? "sc" : "zh")] || o[f + "_zh"] || o[f]);
 const catName = c => L().cats[c] || c;
 const fmt = d => new Date(d + "T00:00:00").toLocaleDateString(L().locale, { day: "numeric", month: "short", year: "numeric" });
+const fmtS = d => new Date(d + "T00:00:00").toLocaleDateString(L().locale, { day: "numeric", month: "short" });   // "28 Nov"
+const ICON = {
+  check: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+  copy: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></svg>',
+  share: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>',
+  x: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>',
+  chev: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>',
+};
 
 // A code's categories: the ones its text names (worked out at build time), else the one it was saved with.
 const inCat = (d, c) => (d._cats || [d.cat]).includes(c);
 
+// Does a code match the words in the search field?
 function matches(d) {
-    if (state.region === "all" && state.cat !== "all" && !inCat(d, state.cat)) return false;
-  if (state.q) {
-    const hay = [SITES[d.site].name, d.cat, catName(d.cat), d.title, d.desc, d.cond, tx(d, "title"), tx(d, "desc"), tx(d, "cond"), d.big, ...(d.codes || [])].join(" ").toLowerCase();
-    return state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
-  }
-  return true;
+  const hay = [SITES[d.site].name, d.cat, catName(d.cat), d.title, d.desc, d.cond, d.card, tx(d, "title"), tx(d, "desc"), tx(d, "cond"), d.big, ...(d.codes || [])].join(" ").toLowerCase();
+  return state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
 }
 // Ready codes first, then ones with a known discount over plain "New", then saved order.
-const sortDeals = list => list.sort((a, b) => RANK[a.eff] - RANK[b.eff] || (marks[a.id] === "no") - (marks[b.id] === "no") || (a.big === "New") - (b.big === "New") || a.order - b.order);
+const sortDeals = list => list.sort((a, b) => RANK[a.eff] - RANK[b.eff] || !!a.stale - !!b.stale || (marks[a.id] === "no") - (marks[b.id] === "no") || (a.big === "New") - (b.big === "New") || a.order - b.order);
 
 /* ---------- Static text ---------- */
 function renderText() {
@@ -600,6 +724,7 @@ function renderText() {
   $("#version").textContent = VERSION;
   $("#set-note").textContent = L().setNote(fmt(DATA.updated));
   $("#darkMode").checked = theme() === "dark";
+  $("#showDead").checked = state.dead;
 }
 
 /* ---------- Light / dark ---------- */
@@ -616,24 +741,36 @@ function renderStats() {
   const badge = $("#saved-badge"); badge.hidden = !worked; badge.textContent = worked;
 }
 
-// "Best right now": the top ready-to-use code among the sites on screen, by the region's ranking.
-function renderHero() {
-  const t = L();
-  const order = state.region === "all" ? null : regionSites(state.cat);
-  const pool = DEALS.filter(d => d.eff === "active" && d.codes && (order ? order.includes(d.site) : true) && (state.cat === "all" || inCat(d, state.cat)));
-  pool.sort((a, b) => (order ? order.indexOf(a.site) - order.indexOf(b.site) : 0) || a.order - b.order);
-  const d = pool[0], el = $("#hero");
-  el.hidden = !d || state.q !== "";
-  if (!d) return;
-  el.innerHTML = `<div class="hero-top"><span>${t.best} · ${esc(SITES[d.site].name)}</span><span>${d.expires ? t.ends(fmt(d.expires)) : ""}</span></div>
-    <div class="hero-big">${esc(tx(d, "big"))}</div>
-    <div class="hero-row"><span class="hero-code">${esc(d.codes[0])}</span><button class="hero-copy" data-code="${esc(d.codes[0])}"><span class="cp">${t.copy}</span></button></div>`;
-}
-
 // Sites a region ranks in one category (or all its categories), best first.
 const regionSites = c => { const r = REGIONS[state.region]; return c === "all" ? [...new Set(Object.values(r).flat())] : r[c] || []; };
 const regionCats = () => Object.keys(REGIONS[state.region]);
+const big = d => tx(d, "big");
 
+// The search field opens from the round button. While words are typed, the welcome line and switches step aside.
+function renderSearch() {
+  const open = !!state.search || state.q !== "";
+  $("#searchbar").hidden = !open;
+  $("#searchBtn").setAttribute("aria-expanded", open);
+  $("#hello").hidden = $("#filters").hidden = state.q !== "";
+  $("#hello").textContent = L().hello(state.region, L().regions[state.region]);
+}
+
+// "Best right now": the top Ready code for the region (and category), by the region's ranking.
+function renderHero() {
+  const t = L(), el = $("#hero");
+  const order = state.region === "all" ? null : regionSites(state.cat);
+  const pool = DEALS.filter(d => d.k === "ready" && d.codes && d.codes.length && marks[d.id] !== "no" && (!order || order.includes(d.site)) && (state.cat === "all" || inCat(d, state.cat)));
+  pool.sort((a, b) => (order ? order.indexOf(a.site) - order.indexOf(b.site) : 0) || (a.big === "New") - (b.big === "New") || a.order - b.order);
+  const d = pool[0];
+  el.hidden = !d || state.q !== "";
+  if (!d) return;
+  const what = [SITES[d.site].name, tx(d, "title")].filter(Boolean).join(" · ");
+  el.innerHTML = `<div class="hero-top"><span>${t.best}</span><span class="chk">${d.checked ? t.checked(fmtS(d.checked)) : ""}</span></div>
+    <div class="hero-mid"><div class="hero-big">${esc(big(d))}</div><div class="hero-what">${esc(what)}</div></div>
+    <div class="hero-row"><span class="hero-code">${esc(d.codes[0])}</span><button class="hero-copy" data-code="${esc(d.codes[0])}" aria-label="${t.copy} ${esc(d.codes[0])}"><span class="cp">${t.copy}</span></button></div>`;
+}
+
+// The region sheet, the Ready / Untested switch and the category switch.
 function renderCats() {
   const t = L();
   const regBtn = r => {
@@ -647,16 +784,17 @@ function renderCats() {
     + `<div class="reg-h"></div>` + regBtn("all");
   $("#regionName").textContent = t.regions[state.region];
   $("#regionBtn").setAttribute("aria-label", `${t.regionL}: ${t.regions[state.region]}`);
-  const live = DEALS.filter(d => !d.dead);
   const inRegion = state.region !== "all";
-  $("#cats").innerHTML = ["all", ...(inRegion ? regionCats() : CATS)].map(c => {
-    const n = inRegion ? regionSites(c).length     // in a region the tabs count sites, not codes
-      : c === "all" ? live.length : live.filter(d => inCat(d, c)).length;
-    return `<button class="tab" data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${c === "all" ? L().all : esc(catName(c))}<span class="n">${n}</span></button>`;
-  }).join("");
-  $("#showDead").checked = state.dead;
+  const mine = inRegion ? new Set(regionSites("all")) : null;
+  const count = k => DEALS.filter(d => d.k === k && (!mine || mine.has(d.site))).length;
+  $("#modes").innerHTML =
+    `<button data-mode="ready" aria-pressed="${state.mode === "ready"}"><i class="dot" aria-hidden="true"></i>${t.ready}<span class="n">${count("ready")}</span></button>` +
+    `<button data-mode="unt" aria-pressed="${state.mode === "unt"}">${t.untested}<span class="n">${count("unt")}</span></button>`;
+  $("#cats").innerHTML = ["all", ...(inRegion ? regionCats() : CATS)].map(c =>
+    `<button data-cat="${esc(c)}" aria-pressed="${state.cat === c}">${c === "all" ? t.all : esc(catName(c))}</button>`).join("");
 }
 
+// The older, taller code box. Only the Saved tab still uses it.
 function dealHtml(d, withSite) {
   const t = L();
   const tags = [`<span class="tag t-${d.eff}">${t.status[d.eff]}</span>`];
@@ -684,72 +822,136 @@ function dealHtml(d, withSite) {
   </article>`;
 }
 
-function renderStack() {
-  if (state.region !== "all") return renderRegion();
-  const t = L();
-  const groups = {};
-  for (const d of DEALS) if (matches(d)) (groups[d.site] = groups[d.site] || []).push(d);
-  // Sites with ready-to-use codes first, then by how many live codes they have.
-  // Sites with no deals yet still get a card, so every site in the wallet can be found.
-  const q = state.q.toLowerCase();
-  for (const k of Object.keys(SITES)) {
-    if (groups[k]) continue;
-    const inCat = state.cat === "all" || (SITES[k].cats || []).includes(state.cat);
-    if (inCat && (!q || SITES[k].name.toLowerCase().includes(q))) groups[k] = [];
-  }
-  const sites = Object.keys(groups).map(k => {
-    const live = sortDeals(groups[k].filter(d => !d.dead));
-    return { k, all: groups[k], live, top: live[0] || null, ready: live.filter(d => d.eff === "active").length };
-  }).filter(s => s.live.length || state.dead || !s.all.length)
-    .sort((a, b) => (b.ready > 0) - (a.ready > 0) || b.live.length - a.live.length || SITES[a.k].name.localeCompare(SITES[b.k].name));
-  $("#site-line").textContent = t.siteLine(sites.length);
-  if (!sites.length) { $("#stack").innerHTML = `<p class="empty">${esc(t.nothing(state.q))}</p>`; return; }
-  $("#stack").innerHTML = sites.map(s => cardHtml(s, s.k, sites.length === 1)).join("");
+
+/* ---------- One short row per code (the open card) ---------- */
+// "HK$1,500 min" and "Up to HK$350", read from the English description when it states them plainly.
+const AMT = "((?:HK\\$|US\\$|NT\\$|S\\$|A\\$|RMB|[$£€¥])\\s?\\d(?:[\\d,]*\\d)?(?:\\.\\d+)?)";
+const MIN_RE = new RegExp("(?:over|above|min(?:imum)?(?: spend)?(?: of)?|spend(?:ing)?)\\s+" + AMT, "gi");
+const CAP_RE = new RegExp("(?:max(?:imum)?(?: discount)?(?: of)?|capped at|up to)\\s+" + AMT, "i");
+function conds(d) {
+  const t = L(), s = (d.desc || "") + " " + (d.cond || ""), out = [];
+  const mins = [...s.matchAll(MIN_RE)];
+  if (mins.length === 1 && !/no min/i.test(s)) out.push(t.minSpend(mins[0][1]));
+  const cap = s.match(CAP_RE);
+  if (cap && !d.big.includes(cap[1])) out.push(t.upTo(cap[1]));
+  return out;
 }
 
-// One region: each category's top sites in rank order. With "All" picked, one section per category.
-function renderRegion() {
-  const t = L();
-  const q = state.q.toLowerCase();
+function rowHtml(d, kind) {
+  const t = L(), codes = d.codes || [], dead = d.dead;
+  const on = !dead && !!state.copied && state.copied.id === d.id;
+  const v = big(d), title = tx(d, "title");
+  const cp = c => {
+    const done = on && state.copied.code === c;
+    return `<button class="cpb${done ? " done" : ""}" data-copy="${esc(c)}" data-id="${esc(d.id)}" aria-label="${done ? t.copied : t.copy} ${esc(c)}">${done ? ICON.check + t.copied : ICON.copy + t.copy}</button>`;
+  };
+  // Second line: the card it needs, whether it is tested, then the short conditions.
+  const bits = [], short = conds(d);
+  if (d.card) bits.push(`<span class="who">${esc(d.card)}</span>`);
+  if (kind === "unt") bits.push(`<span class="st">${d.stale ? t.tryIt : t.untested}</span>`);
+  short.forEach(c => bits.push(`<span>${esc(c)}</span>`));
+  if (d.expires) bits.push(`<span>${dead ? t.ended(fmtS(d.expires)) : d.daysLeft === 0 ? t.endsToday : t.ends(fmtS(d.expires))}</span>`);
+  if (d.found === "auto" && d.firstSeen && !dead) bits.push(`<span>${t.foundOn(fmtS(d.firstSeen))}</span>`);
+  if (d.claim && d.src && !dead) bits.push(`<a href="${esc(d.src)}" target="_blank" rel="noopener">${t.claim} ↗</a>`);
+  const text = tx(d, "desc") || tx(d, "cond");
+  if (d.found !== "auto" && !short.length && text && !dead) bits.push(`<span class="d">${esc(text)}</span>`);
+
+  const extra = codes.length - 1, more = moreOpen.has(d.id) && !dead;
+  let mid, act = "<span></span>";
+  if (codes.length) {
+    mid = `<span class="mono"><span>${esc(codes[0])}</span>${extra > 0 && !dead ? `<button class="plus" data-more="${esc(d.id)}" aria-expanded="${more}" aria-label="${t.moreCodes(extra)}">+${extra}</button>` : ""}</span>${title ? `<span class="sub t">${esc(title)}</span>` : ""}`;
+    if (!dead) act = cp(codes[0]);
+  } else {
+    mid = `<b class="t">${esc(title)}</b>`;
+    if (d.src && !dead) act = `<a class="cpb lnk" href="${esc(d.src)}" target="_blank" rel="noopener">${t.openOffer} ↗</a>`;
+  }
+  let html = `<div class="rw${on ? " on" : ""}"><span class="v${v.length > 8 ? " s" : v.length > 6 ? " m" : ""}">${esc(v)}</span><span class="mid">${mid}</span>${act}${bits.length ? `<span class="sub cn">${bits.join("")}</span>` : ""}</div>`;
+  if (more) html += codes.slice(1).map(c => `<div class="rw rx${on ? " on" : ""}"><span class="v"></span><span class="mid"><span class="mono"><span>${esc(c)}</span></span></span>${cp(c)}</div>`).join("");
+  // After Copy: when it was checked, how many people it worked for, and the two vote buttons.
+  if (on) {
+    const n = workedN(d.id), m = marks[d.id];
+    const when = d.checked ? t.checked(fmtS(d.checked)) : d.firstSeen ? t.foundOn(fmtS(d.firstSeen)) : "";
+    html += `<div class="xp"><div class="m"><span>${when}</span><b class="${n ? "" : "none"}">${n ? t.workedFor(n) : t.noVotes}</b></div>
+      <div class="vote" role="group"><button class="yes" data-mark="${esc(d.id)}" data-v="yes" aria-pressed="${m === "yes"}">${ICON.check}${t.worked}</button><button class="no" data-mark="${esc(d.id)}" data-v="no" aria-pressed="${m === "no"}">${ICON.x}${t.didnt}</button></div></div>`;
+  }
+  return html;
+}
+const listHtml = (list, kind) => `<div class="list ${kind}">${list.map(d => rowHtml(d, kind)).join("")}</div>`;
+
+/* ---------- The stack of site cards ---------- */
+// One site's codes, split into the lists the card shows. c = only this category; hit = only codes that pass.
+function pick(k, c, key, hit) {
+  const all = (BY_SITE[k] || []).filter(d => (!c || inCat(d, c)) && (!hit || hit(d)));
+  const live = sortDeals(all.filter(d => !d.dead));
+  const of = kind => live.filter(d => d.k === kind);
+  return { k, key, all, ready: of("ready"), card: of("card"), unt: of("unt"), dead: sortDeals(all.filter(d => d.dead)) };
+}
+// What the wallet shows: a search result, every site, or a region's sites one category at a time.
+function sections() {
+  const byReady = (a, b) => b.ready.length - a.ready.length || b.card.length - a.card.length || b.unt.length - a.unt.length || SITES[a.k].name.localeCompare(SITES[b.k].name);
+  if (state.q) {
+    const q = state.q.toLowerCase();
+    const cards = Object.keys(SITES).map(k => SITES[k].name.toLowerCase().includes(q) ? pick(k, null, k) : pick(k, null, k, matches))
+      .filter(s => s.all.length || SITES[s.k].name.toLowerCase().includes(q));
+    return [{ cat: null, cards: cards.sort(byReady) }];
+  }
+  // Ready view: sites with a Ready or Card only code. Untested view: sites with something to try.
+  const want = s => state.mode === "unt" ? s.unt.length : s.ready.length + s.card.length;
+  if (state.region === "all") {
+    const c = state.cat === "all" ? null : state.cat;
+    const cards = Object.keys(SITES).map(k => pick(k, c, k)).filter(want).sort(byReady);
+    return [{ cat: c, cards }];
+  }
   const cats = state.cat === "all" ? regionCats() : [state.cat];
-  let html = "", shown = new Set();
-  for (const c of cats) {
-    const cards = regionSites(c).map((k, i) => {
-      const all = DEALS.filter(d => d.site === k && inCat(d, c) && (!q || matches(d)));
-      if (q && !all.length && !SITES[k].name.toLowerCase().includes(q)) return null;
-      const live = sortDeals(all.filter(d => !d.dead));
-      return { k, all, live, top: live[0] || null, rank: i + 1, cat: c };
-    }).filter(Boolean);
-    if (!cards.length) continue;
-    cards.forEach(s => shown.add(s.k));
-    const key = s => cats.length > 1 ? c + "|" + s.k : s.k;
-    if (cats.length > 1) html += `<h2 class="sec-h">${esc(catName(c))}<span>${t.top(cards.length)}</span></h2>`;
-    html += cards.map(s => cardHtml(s, key(s), false)).join("");
-  }
-  $("#site-line").textContent = t.regionLine(t.regions[state.region], shown.size);
-  $("#stack").innerHTML = html || `<p class="empty">${esc(t.nothing(state.q))}</p>`;
+  return cats.map(c => ({ cat: c, cards: regionSites(c).map(k => pick(k, c, cats.length > 1 ? c + "|" + k : k)).filter(want) }));
 }
 
-function cardHtml(s, key, forceOpen) {
-    const t = L();
-    const open = state.open === key || forceOpen;
-    const cats = s.cat ? catName(s.cat) : [...new Set((s.all.length ? s.all.map(d => d.cat) : SITES[s.k].cats || []).map(catName))].join(" · ");
-    let body = "";
-    if (open) {
-      const dead = sortDeals(s.all.filter(d => d.dead));
-      body = `<div class="wcard-body">
-        <div class="site-tip"><b>${t.how}</b> ${esc(tx(SITES[s.k], "note"))}</div>
-        ${s.live.map(d => dealHtml(d)).join("")}
-        ${state.dead && dead.length ? `<div class="dead-h">${t.deadH}</div>${dead.map(d => dealHtml(d)).join("")}` : ""}
-        ${!s.all.length ? `<p class="empty">${t.noYet}</p>` : !s.live.length && !state.dead ? `<p class="empty">${t.noLive}</p>` : ""}
-      </div>`;
-    }
-    return `<div class="wcard ${open ? "open" : ""}" style="${cardStyle(s.k)}">
-      <button class="wcard-h" data-site="${esc(key)}" aria-expanded="${open}">
-        <span class="wcard-name">${s.rank ? `<span class="wcard-rank">#${s.rank}</span>` : ""}${esc(SITES[s.k].name)}</span>
-        <span class="wcard-right"><span class="wcard-best">${s.top ? esc(tx(s.top, "big")) : "—"}</span><br><span class="wcard-count">${t.code(s.live.length)}</span></span>
-        <span class="wcard-cats">${esc(cats)}</span>
-      </button>${body}</div>`;
+function renderStack() {
+  const t = L(), unt = state.mode === "unt" && !state.q;
+  const secs = sections().filter(x => x.cards.length);
+  const n = secs.reduce((a, x) => a + x.cards.length, 0);
+  if (!n) { $("#stack").innerHTML = `<p class="empty">${esc(state.q ? t.nothing(state.q) : unt ? t.noUnt : t.noReady)}</p>`; return; }
+  $("#stack").innerHTML = secs.map(x => {
+    const sum = f => x.cards.reduce((a, s) => a + s[f].length, 0);
+    const cnt = unt ? t.nTry(sum("unt")) : sum("ready") ? t.nReady(sum("ready")) : t.nCard(sum("card"));
+    const head = state.q ? "" : `<h2 class="sec-h">${esc(x.cat ? catName(x.cat) : t.regions.all)}<span>${cnt}</span></h2>`;
+    return head + x.cards.map(s => cardHtml(s, n === 1)).join("");
+  }).join("");
+}
+
+function cardHtml(s, forceOpen) {
+  const t = L(), site = SITES[s.k], open = state.open === s.key || forceOpen;
+  const unt = state.mode === "unt" && !state.q;
+  const top = unt ? s.unt[0] : s.ready[0] || s.card[0] || s.unt[0];
+  const cnt = unt || !(s.ready.length + s.card.length) ? (s.unt.length ? t.nTry(s.unt.length) : "") : s.ready.length ? t.nReady(s.ready.length) : t.nCard(s.card.length);
+  const v = top ? big(top) : "—";
+  const sub = host(site.url) || (site.cats || []).map(catName).join(" · ");
+  return `<div class="wcard ${open ? "open" : ""}" style="${cardStyle(s.k)}">
+    <button class="wcard-h" data-site="${esc(s.key)}" aria-expanded="${open}">
+      <span class="wcard-name">${esc(site.name)}</span><span class="wcard-best${/\d/.test(v) ? "" : " word"}">${esc(v)}</span>
+      <span class="wcard-sub">${esc(sub)}</span><span class="wcard-cnt">${cnt}</span>
+    </button>${open ? bodyHtml(s) : ""}</div>`;
+}
+
+// The open card: link and Share, the Ready / Card only switch, the rows, the untested switch, How it works.
+function bodyHtml(s) {
+  const t = L(), site = SITES[s.k];
+  const seg = state.seg === "card" && s.card.length ? "card" : s.ready.length ? "ready" : s.card.length ? "card" : null;
+  let h = `<div class="go">${site.url ? `<a href="${esc(site.url)}" target="_blank" rel="noopener">${esc(t.goTo(site.name))} ↗ <small>${esc(host(site.url))}</small></a>` : ""}<button class="share" data-share="${esc(s.k)}">${ICON.share}${t.share}</button></div>`;
+  if (s.card.length) h += `<div class="seg" role="group" aria-label="${t.modeL}">` + [["ready", t.ready, s.ready.length], ["card", t.cardOnly, s.card.length]].map(([k, l, n]) =>
+    `<button data-seg="${k}" aria-pressed="${seg === k}" ${n ? "" : "disabled"}>${l}<span class="n">${n}</span></button>`).join("") + `</div>`;
+  if (seg) h += listHtml(s[seg], seg);
+  if (s.unt.length) {
+    const show = !seg || state.unt, shown = s.unt.slice(0, state.untN), left = s.unt.length - shown.length;
+    if (seg) h += `<button class="tg" data-toggle="unt" aria-pressed="${show}"><span class="num">${t.showUnt(s.unt.length)}</span><span class="tr"></span></button>`;
+    if (show) h += `<div class="untbox">${listHtml(shown, "unt")}${left > 0 ? `<button class="more" data-untmore="1">${t.moreN(left)}</button>` : ""}</div>`;
+  }
+  const dead = state.dead ? s.dead.slice(0, 10) : [];
+  if (dead.length) h += `<div class="dead-h">${t.deadH}</div>` + listHtml(dead, "dead");
+  if (!seg && !s.unt.length && !dead.length) h += `<p class="empty">${t.noYet}</p>`;
+  const note = tx(site, "note");
+  if (note) h += `<details class="how"${state.how ? " open" : ""}><summary>${ICON.chev}${t.howS}</summary><p>${esc(note)}</p></details>`;
+  return `<div class="wcard-body">${h}</div>`;
 }
 
 /* ---------- Saved ---------- */
@@ -764,7 +966,7 @@ function renderSaved() {
     (soon.length ? `<div class="saved-list">${soon.map(d => dealHtml(d, true)).join("")}</div>` : `<p class="empty" style="padding:20px 0">${t.weekE}</p>`);
 }
 
-const saveView = () => store.set("zsm-view", { cat: state.cat, region: state.region, dead: state.dead, view: state.view, open: state.open, card: state.card, pseg: state.pseg, place: state.place, prog: state.prog, tier: state.tier });
+const saveView = () => store.set("zsm-view", { cat: state.cat, region: state.region, mode: state.mode, dead: state.dead, view: state.view, open: state.open, card: state.card, pseg: state.pseg, place: state.place, prog: state.prog, tier: state.tier });
 
 /* ---------- Card perks ---------- */
 const PERK_ICONS = {
@@ -854,7 +1056,7 @@ function render() {
   $("#view-settings").hidden = state.view !== "settings";
   // Perks don't change by region, so the region switch steps aside there.
   $("#regionBtn").hidden = state.view === "perks";
-  renderText(); renderStats(); renderCats(); renderHero(); renderStack(); renderSaved(); renderPerks(); renderPage();
+  renderText(); renderStats(); renderSearch(); renderCats(); renderHero(); renderStack(); renderSaved(); renderPerks(); renderPage();
   saveView();
 }
 
@@ -902,12 +1104,42 @@ function closePSheet() {
 $("#sheetBg").addEventListener("click", () => { closeSheet(); closePSheet(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") { closeSheet(); closePSheet(); } });
 
+/* ---------- Shared Worked / Didn't work votes ---------- */
+// Both calls fail quietly: the page works the same without the vote service.
+const online = /^https?:$/.test(location.protocol);
+function loadVotes() {
+  if (!online) return;
+  fetch("/api/votes").then(r => r.ok ? r.json() : null).then(j => {
+    if (!j || !j.v || typeof j.v !== "object") return;
+    VOTES = j.v; marks0 = Object.assign({}, marks);
+    if (state.copied) keepFocus(renderStack);
+  }).catch(() => {});
+}
+function sendVote(id, v) {
+  if (!online) return;
+  try { fetch("/api/vote", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, v }), keepalive: true }).catch(() => {}); } catch {}
+}
+
 /* ---------- Events ---------- */
-document.addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
+// Drawing a list again replaces its buttons. Put the focus back on the one that was used, so it never jumps to the top.
+function keepFocus(fn) {
+  const a = document.activeElement, root = a && a.closest && a.closest("section");
+  const data = root ? [...a.attributes].filter(x => x.name.startsWith("data-")) : [];
+  fn();
+  if (!data.length || a.isConnected) return;
+  const n = root.querySelector(a.tagName + data.map(x => `[${x.name}="${CSS.escape(x.value)}"]`).join(""));
+  if (n) n.focus({ preventScroll: true });
+}
+const resetOpen = () => { Object.assign(state, { seg: null, unt: state.mode === "unt", untN: 10, copied: null }); moreOpen.clear(); };
+const closeSearch = () => { state.search = false; state.q = $("#q").value = ""; renderSearch(); renderHero(); renderStack(); $("#searchBtn").focus(); };
+
+document.addEventListener("click", e => { const b = e.target.closest("button"); if (b) keepFocus(() => onTap(b)); });
+function onTap(b) {
   const t = L();
   if (b.id === "regionBtn") openSheet();
   else if (b.id === "placeBtn") openPSheet();
+  else if (b.id === "searchClose" || (b.id === "searchBtn" && !$("#searchbar").hidden)) closeSearch();
+  else if (b.id === "searchBtn") { state.search = true; state.view = "wallet"; render(); $("#q").focus(); }
   else if (b.dataset.place) { state.place = b.dataset.place; closePSheet(); renderPerks(); saveView(); }
   else if (b.dataset.lang) { lang = b.dataset.lang; store.set("zsm-lang", lang); render(); }
   else if (b.dataset.view) { state.view = b.dataset.view; state.page = null; render(); window.scrollTo({ top: 0 }); }
@@ -916,37 +1148,68 @@ document.addEventListener("click", e => {
   else if (b.dataset.prog) { state.prog[state.pseg] = b.dataset.prog; renderPerks(); saveView(); }
   else if (b.dataset.tier) { state.tier[state.prog[state.pseg]] = +b.dataset.tier; renderPerks(); saveView(); }
   else if (b.dataset.page) { state.page = b.dataset.page === "back" ? null : b.dataset.page; renderPage(); window.scrollTo({ top: 0 }); }
-  else if (b.dataset.cat) { state.cat = b.dataset.cat; state.open = null; render(); b.scrollIntoView({ block: "nearest", inline: "nearest" }); }
+  else if (b.dataset.mode) { state.mode = b.dataset.mode; state.open = null; resetOpen(); render(); }
+  else if (b.dataset.cat) {
+    state.cat = b.dataset.cat; state.open = null; resetOpen(); render();
+    const n = $(`#cats [aria-pressed="true"]`); if (n) n.scrollIntoView({ block: "nearest", inline: "nearest" });
+  }
   else if (b.dataset.region) {
-    state.region = b.dataset.region; state.open = null;
+    state.region = b.dataset.region; state.open = null; resetOpen();
     closeSheet();
     if (state.cat !== "all" && !(state.region === "all" ? CATS : regionCats()).includes(state.cat)) state.cat = "all";
     render();
   }
   else if (b.dataset.site) {
-    state.open = state.open === b.dataset.site ? null : b.dataset.site;
+    state.open = state.open === b.dataset.site ? null : b.dataset.site; resetOpen();
     renderStack(); saveView();
-    if (state.open) { const el = document.querySelector(`[data-site="${state.open}"]`); el && el.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+    const el = state.open && document.querySelector(`[data-site="${CSS.escape(state.open)}"]`);
+    if (el) el.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+  else if (b.dataset.seg) { state.seg = b.dataset.seg; renderStack(); }
+  else if (b.dataset.toggle === "unt") { state.unt = b.getAttribute("aria-pressed") !== "true"; state.untN = 10; renderStack(); }
+  else if (b.dataset.untmore) { state.untN += 20; renderStack(); }
+  else if (b.dataset.more) { moreOpen.has(b.dataset.more) ? moreOpen.delete(b.dataset.more) : moreOpen.add(b.dataset.more); renderStack(); }
+  else if (b.dataset.copy) {
+    // A row's Copy button: the row then opens to show when it was checked and the vote buttons.
+    const code = b.dataset.copy, id = b.dataset.id, row = b.closest(".rw");
+    const ok = () => { state.copied = { id, code }; toast(t.copiedT(code)); keepFocus(renderStack); };
+    const no = () => { selectText(row.querySelector(".mono span")); toast(t.selectT, "warn"); };
+    try { navigator.clipboard.writeText(code).then(ok, no); } catch { no(); }
   }
   else if (b.dataset.code) {
     const code = b.dataset.code;
-    const done = () => { b.classList.add("done"); b.querySelector(".cp").textContent = t.copied; toast(t.copiedT(code)); setTimeout(() => { b.classList.remove("done"); b.querySelector(".cp").textContent = L().copy; }, 1600); };
+    const done = () => { b.classList.add("done"); b.querySelector(".cp").textContent = t.copied; toast(t.copiedT(code)); setTimeout(() => { b.classList.remove("done"); if (b.querySelector(".cp")) b.querySelector(".cp").textContent = L().copy; }, 1600); };
     try { navigator.clipboard.writeText(code).then(done, () => { selectText(b); toast(t.selectT, "warn"); }); }
     catch { selectText(b); toast(t.selectT, "warn"); }
   }
+  else if (b.dataset.share) {
+    const k = b.dataset.share, url = location.origin + location.pathname + "#" + k;
+    const copyLink = () => { try { navigator.clipboard.writeText(url).then(() => toast(t.linkT), () => toast(url, "warn")); } catch { toast(url, "warn"); } };
+    if (navigator.share) navigator.share({ title: SITES[k].name + " · Jeuksou", url }).catch(() => {}); else copyLink();
+  }
   else if (b.dataset.mark) {
+    // Your own mark stays on this phone (it fills Saved); the same tap is also counted for everyone.
     const id = b.dataset.mark, v = b.dataset.v;
     if (marks[id] === v) delete marks[id]; else marks[id] = v;
     store.set("pcw-marks", marks);
+    sendVote(id, marks[id] || "clear");
     renderStats(); renderStack(); renderSaved();
     toast(marks[id] ? (v === "yes" ? t.wT : t.nT) : t.cT, marks[id] === "no" ? "warn" : "ok");
   }
-});
-$("#q").addEventListener("input", e => { state.q = e.target.value.trim(); renderHero(); renderStack(); });
+}
+$("#q").addEventListener("input", e => { state.q = e.target.value.trim(); renderSearch(); renderHero(); renderStack(); });
+$("#q").addEventListener("keydown", e => { if (e.key === "Escape") closeSearch(); });
 $("#darkMode").addEventListener("change", e => setTheme(e.target.checked ? "dark" : "light"));
-$("#showDead").addEventListener("change", e => { state.dead = e.target.checked; render(); });
+$("#showDead").addEventListener("change", e => { state.dead = e.target.checked; renderStack(); saveView(); });
+// Remember whether "How it works" is open while the card is drawn again.
+document.addEventListener("toggle", e => { if (e.target.classList && e.target.classList.contains("how")) state.how = e.target.open; }, true);
+
+// A shared link (…/#klook) opens that site's card.
+const linked = decodeURIComponent(location.hash.slice(1));
+if (SITES[linked]) { state.view = "wallet"; state.search = true; state.q = $("#q").value = SITES[linked].name; state.open = linked; }
 
 render();
+loadVotes();
 </script>
 </body>
 </html>
