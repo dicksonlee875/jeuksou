@@ -132,10 +132,10 @@ button, input, select { font: inherit; color: inherit; }
 /* ---------- welcome line, best right now ---------- */
 .hello:focus { outline: none; }
 .hello { margin: 18px 2px 0; font-size: 22px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; }
-.hero { margin-top: 14px; background: #2b59ff; color: #fff; border-radius: 20px; padding: 16px 18px 18px; display: grid; gap: 12px; }
+.hero { margin-top: 14px; background: #2b59ff; color: #fff; border-radius: 20px; padding: 16px 18px 18px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .hero-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; }
 .hero-top .chk { font-weight: 600; white-space: nowrap; }
-.hero-mid { display: grid; gap: 4px; }
+.hero-mid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .hero-big { font-size: clamp(36px, 10vw, 44px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
 .hero-what { font-size: 15px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hero-row { display: flex; align-items: center; height: 48px; border-radius: 12px; background: rgba(8,18,74,.34); padding: 0 8px 0 14px; }
@@ -192,14 +192,13 @@ button, input, select { font: inherit; color: inherit; }
 .wcard-best.word { font-size: 17px; letter-spacing: -0.01em; line-height: 1.4; }
 .wcard-sub { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .wcard-cnt { font-size: 12.5px; font-weight: 700; text-align: right; white-space: nowrap; }
-.wcard-body { background: var(--panel); color: var(--ink); padding: 4px 12px 12px; display: grid; gap: 12px; }
+.wcard-body { background: var(--panel); color: var(--ink); padding: 4px 12px 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 
 /* ---------- open card: link, switch, one short row per code ---------- */
 .ico { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
 .go { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 0 4px; }
-.go a { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 6px; min-height: 44px; min-width: 0; color: var(--accent); font-weight: 700; font-size: 14.5px; text-decoration: none; }
-.go a small { color: var(--muted); font-weight: 600; font-size: 13px; }
-.go .share { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; color: var(--ink-2); font-size: 14px; font-weight: 700; background: none; border: 0; min-height: 44px; min-width: 44px; padding: 0 2px; cursor: pointer; white-space: nowrap; }
+.go a { display: flex; align-items: center; flex: 1 1 auto; min-height: 44px; min-width: 0; color: var(--accent); font-weight: 700; font-size: 14.5px; line-height: 1.3; text-decoration: none; }
+.go .share { flex: none; display: inline-flex; align-items: center; gap: 6px; margin-left: auto; color: var(--ink-2); font-size: 14px; font-weight: 700; background: none; border: 0; min-height: 44px; min-width: 44px; padding: 0 2px; cursor: pointer; white-space: nowrap; }
 .wcard-body .seg button { height: 40px; }
 .wcard-body .seg button::before { inset: -2px 0; }
 .list { background: var(--panel-2); border-radius: 16px; overflow: hidden; }
@@ -214,6 +213,9 @@ button, input, select { font: inherit; color: inherit; }
 .rw .mono { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font: 600 14px/1.35 var(--mono); letter-spacing: .04em; overflow-wrap: anywhere; }
 .rw .mono > span { min-width: 0; }
 @media (min-width: 400px) { .rw .mono { font-size: 15px; } }
+@media (max-width: 389px) { .rw { column-gap: 8px; } }
+.rw .mono.lc { font-size: 12.5px; letter-spacing: 0; }
+.rw .mono.xl { font-size: 12px; letter-spacing: -0.02em; }
 .rw .plus { position: relative; flex: none; padding: 1px 7px; border: 0; border-radius: 999px; background: var(--well); color: var(--ink-2); font: 800 12px/1.5 var(--font); letter-spacing: 0; vertical-align: 1px; cursor: pointer; }
 .rw .plus::before { content: ""; position: absolute; inset: -12px -10px; }
 .rw .plus[aria-expanded="true"] { background: var(--ink); color: var(--bg); }
@@ -221,7 +223,6 @@ button, input, select { font: inherit; color: inherit; }
 .rw .sub.t { color: var(--ink-2); font-weight: 700; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .rw .mid b.t { display: block; font-size: 14.5px; font-weight: 800; line-height: 1.3; }
 .rw .cn { grid-column: 2 / -1; display: flex; flex-wrap: wrap; column-gap: 10px; margin-top: 0; }
-.rw .cn .d { flex-basis: 100%; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .rw .cn .who { color: var(--info); font-weight: 800; }
 .rw .cn .st { color: var(--ink-2); font-weight: 800; }
 .rw .cn a { position: relative; color: var(--accent); font-weight: 800; text-decoration: none; }
@@ -250,12 +251,6 @@ button, input, select { font: inherit; color: inherit; }
 .cpb.lnk, .unt .cpb.lnk { border-color: transparent; color: var(--accent); }
 .list.dead .mono { color: var(--muted); text-decoration: line-through; }
 .more { display: block; width: 100%; min-height: 44px; border: 0; background: none; color: var(--accent); font-size: 14.5px; font-weight: 700; cursor: pointer; }
-.how summary { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 4px; color: var(--muted); font-size: 13.5px; font-weight: 700; cursor: pointer; list-style: none; width: max-content; max-width: 100%; }
-.how summary::-webkit-details-marker { display: none; }
-.how summary .ico { width: 15px; height: 15px; transition: transform .2s; }
-.how[open] summary .ico { transform: rotate(90deg); }
-.how p { margin: 0 4px 4px; font-size: 13.5px; color: var(--ink-2); }
-
 /* ---------- saved list ---------- */
 .dead-h { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 4px 4px 0; }
 .empty { text-align: center; color: var(--muted); padding: 40px 12px; }
@@ -336,10 +331,10 @@ button.row:focus-visible { outline-offset: -3px; border-radius: 20px; }
 @supports (width: 1cqw) { .cmp.wide table { width: calc(108px + var(--n) * (100cqw - 108px) / 3); } }
 @container (min-width: 560px) { .cmp.wide table { width: 100%; } .cmp .swipe { display: none; } }
 .cmp col.l { width: 108px; }
-.cmp th, .cmp td { padding: 12px 2px; text-align: center; vertical-align: middle; font-size: 13px; font-weight: 800; line-height: 1.25; border-top: 1px solid var(--line); scroll-snap-align: start; }
+.cmp th, .cmp td { padding: 12px 4px; text-align: center; vertical-align: middle; font-size: 13px; font-weight: 800; line-height: 1.25; border-top: 1px solid var(--line); scroll-snap-align: start; }
 .cmp :is(th, td) { word-break: keep-all; }
 .cmp.wide .th b { font-size: 12px; }
-.cmp thead th { border-top: 0; padding: 14px 2px 10px; vertical-align: top; }
+.cmp thead th { border-top: 0; padding: 14px 4px 10px; vertical-align: top; }
 .cmp .rl { position: sticky; left: 0; z-index: 1; background: var(--panel); text-align: left; padding: 12px 4px 12px 14px; font-size: 12.5px; font-weight: 700; line-height: 1.3; color: var(--ink); box-shadow: 1px 0 0 var(--line); scroll-snap-align: none; }
 .cmp thead .rl { vertical-align: bottom; font-size: 12px; color: var(--muted); white-space: nowrap; }
 .cmp .th i { display: block; width: 22px; height: 6px; border-radius: 3px; margin: 0 auto 7px; box-shadow: inset 0 0 0 1px rgba(127,127,127,.3); }
@@ -354,10 +349,10 @@ button.row:focus-visible { outline-offset: -3px; border-radius: 20px; }
 .lr + .lr { border-top: 1px solid var(--line); }
 .lr .ln { font-size: 15px; font-weight: 800; line-height: 1.3; }
 .lr .tag { margin-left: 6px; font-size: 13px; font-weight: 800; color: var(--info); }
-.lr .rt { grid-row: 1 / span 2; grid-column: 2; justify-self: end; text-align: right; font-variant-numeric: tabular-nums; }
+.lr .rt { grid-row: 1; grid-column: 2; justify-self: end; text-align: right; font-variant-numeric: tabular-nums; }
 .lr .rt b { display: block; font-size: 16px; font-weight: 800; color: var(--ok); }
 .lr .rt span { font-size: 12px; color: var(--muted); font-weight: 600; white-space: nowrap; }
-.lr .golink { grid-column: 1; }
+.lr .golink { grid-column: 1 / -1; }
 .lr.one { grid-template-columns: minmax(0, 1fr); }
 .lhead { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px 0; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 /* Share sheet */
@@ -396,7 +391,7 @@ button.row:focus-visible { outline-offset: -3px; border-radius: 20px; }
 .toast.out { animation: fade .2s ease-in forwards; }
 @keyframes slide { from { opacity: 0; transform: translateY(10px); } }
 @keyframes fade { to { opacity: 0; transform: translateY(10px); } }
-@media (prefers-reduced-motion: reduce) { .toast, .toast.out, .sheet, .sheet-bg { animation: none; } .wcard, .tr, .tr::after, .how summary .ico { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .toast, .toast.out, .sheet, .sheet-bg { animation: none; } .wcard, .tr, .tr::after { transition: none; } }
 
 @media (min-width: 720px) {
   .app { padding-top: 32px; }
@@ -404,6 +399,25 @@ button.row:focus-visible { outline-offset: -3px; border-radius: 20px; }
   .wcard-name { font-size: 21px; }
   .wcard-body { padding: 6px 16px 16px; }
   .rw { grid-template-columns: 96px minmax(0, 1fr) 86px; }
+}
+/* Very narrow screens, such as a phone zoomed to 200%: rows fold instead of running off the side. */
+@media (max-width: 300px) {
+  .hdr, .hdr-r, .hero-top, .pctx, .go { flex-wrap: wrap; }
+  .hdr-r { justify-content: flex-end; }
+  .hero-top .chk { white-space: normal; }
+  .seg:not(.segscroll .seg) { grid-auto-flow: row; border-radius: 22px; }
+  .wcard-h { grid-template-columns: minmax(0, 1fr); }
+  .wcard-name, .wcard-sub { white-space: normal; overflow-wrap: anywhere; }
+  .wcard-best, .wcard-cnt { text-align: left; }
+  .wcard.open { background-size: 100% 140px !important; }
+  .rw { grid-template-columns: minmax(0, 1fr); row-gap: 6px; }
+  .rw .v { grid-row: auto; }
+  .rw .cn { grid-column: auto; }
+  .rw > span:empty { display: none; }
+  .cpb { justify-self: start; }
+  .vote { grid-template-columns: minmax(0, 1fr); }
+  .vote button { white-space: normal; }
+  .xp .m { flex-wrap: wrap; }
 }
 html[lang^="zh"] body { font-family: "Manrope", var(--hk); }
 html[lang="zh-Hans"] body { font-family: "Manrope", var(--sc); }
@@ -570,7 +584,7 @@ const T = {
     checked: d => `Checked ${d}`, goTo: n => `Go to ${n}`, share: "Share", linkT: "Link copied",
     workedFor: n => `Worked for ${n}`, noVotes: "No votes yet",
     showUnt: n => `Show ${n} untested ${n === 1 ? "code" : "codes"}`, moreN: n => `Show ${n} more`, moreCodes: n => `${n} more ${n === 1 ? "code" : "codes"}`,
-    minSpend: s => `${s} min`, upTo: s => `Up to ${s}`, howS: "How it works", openOffer: "Open", claim: "Claim first",
+    minSpend: s => `${s} min`, upTo: s => `Up to ${s}`, openOffer: "Open", claim: "Claim first",
     noReady: "No ready codes here yet.", noUnt: "Nothing to try here.",
     all: "All", live: "live codes", sites: "sites", soon: "ending soon",
     regions: { world: "Worldwide", hk: "Hong Kong", jp: "Japan", kr: "Korea", tw: "Taiwan", sg: "Singapore", uk: "UK", eu: "Europe", us: "US", all: "All sites" },
@@ -581,9 +595,9 @@ const T = {
     noCode: "No code needed", auto: "Auto-found", foundOn: d => `Found ${d}`, endsToday: "Ends today", daysLeft: n => `${n} ${n === 1 ? "day" : "days"} left`,
     copy: "Copy", copied: "Copied", copiedT: c => `Copied ${c}`, selectT: "Code selected. Press Ctrl+C or Cmd+C to copy.",
     open: "Open offer ↗", until: d => `Until ${d}`, ended: d => `Ended ${d}`, noEnd: "No end date", source: "Source",
-    worked: "Worked", didnt: "Didn't work", wT: "Saved as worked", nT: "Marked as didn't work", cT: "Note cleared",
+    worked: "Worked", didnt: "Didn't work", wT: "Saved as worked", nT: "Marked as didn't work", cT: "Mark removed",
     soonL: "Ending soon", workedE: "Tap Worked on a code to keep it here.", weekE: "Nothing ends this week.",
-    navL: "Main", close: "Close", shareApp: "Share Jeuksou", copyLink: "Copy link",
+    navL: "Main", close: "Close", qr: "QR code", shareApp: "Share Jeuksou", copyLink: "Copy link",
     wIos: "Share, then Add to Home Screen", wTap: "Tap a card to see its codes.", install: "Add to Home Screen",
     theme: "Theme", thAuto: "Auto", thLight: "Light", thDark: "Dark", fixes: "Corrections and takedowns", fixGo: "Tell us",
     settings: "Settings", language: "Language", terms: "Terms & Conditions", privacy: "Privacy Statement", version: "Version",
@@ -603,7 +617,7 @@ const T = {
     privacyBody: [
       ["No account, no tracking", "Jeuksou has no sign-up and doesn't collect your name, email or payment details. It has no ads and no analytics."],
       ["What stays on your phone", "Your language, theme, region, and the codes you mark Worked or Didn't work are saved in this browser's local storage. Clearing your browser data removes them."],
-      ["Worked / Didn't work taps", "When you tap Worked or Didn't work, the tap is counted anonymously so everyone can see how many people a code worked for. There is no account and your IP address is not stored. A scrambled value that changes every day keeps it to one vote per phone per day."],
+      ["Worked / Didn't work taps", "When you tap Worked or Didn't work, the tap is counted anonymously so everyone can see how many people a code worked for. There is no account and your IP address is not stored. A scrambled value that can't be turned back into your address keeps it to one vote per phone."],
       ["Hosting", "The app is hosted on Cloudflare Pages. Like any website, it receives your IP address and browser details when the page loads, under its own privacy policy."],
       ["Links to other sites", "When you open an offer, that site's own privacy policy applies."],
       ["Corrections, takedowns and questions", "Raise them on the project's GitHub page: github.com/dicksonlee875/jeuksou/issues."],
@@ -620,7 +634,7 @@ const T = {
     checked: d => `${d}已查`, goTo: n => `前往 ${n}`, share: "分享", linkT: "已複製連結",
     workedFor: n => `${n} 人有效`, noVotes: "未有人回報",
     showUnt: n => `顯示 ${n} 個未測試優惠碼`, moreN: n => `再顯示 ${n} 個`, moreCodes: n => `另外 ${n} 個優惠碼`,
-    minSpend: s => `滿 ${s}`, upTo: s => `最多減 ${s}`, howS: "使用方法", openOffer: "打開", claim: "先領取",
+    minSpend: s => `滿 ${s}`, upTo: s => `最多減 ${s}`, openOffer: "打開", claim: "先領取",
     noReady: "這裡暫時未有即用優惠碼。", noUnt: "這裡暫時沒有可試的優惠碼。",
     all: "全部", live: "個有效優惠碼", sites: "個網站", soon: "個快將結束",
     regions: { world: "全球", hk: "香港", jp: "日本", kr: "韓國", tw: "台灣", sg: "新加坡", uk: "英國", eu: "歐洲", us: "美國", all: "所有網站" },
@@ -631,9 +645,9 @@ const T = {
     noCode: "毋須優惠碼", auto: "自動找到", foundOn: d => `${d} 找到`, endsToday: "今日結束", daysLeft: n => `尚餘 ${n} 日`,
     copy: "複製", copied: "已複製", copiedT: c => `已複製 ${c}`, selectT: "已選取優惠碼，按 Ctrl+C 或 Cmd+C 複製。",
     open: "打開優惠 ↗", until: d => `至 ${d}`, ended: d => `已於 ${d} 結束`, noEnd: "沒有結束日期", source: "來源",
-    worked: "有效", didnt: "無效", wT: "已儲存為有效", nT: "已標記為無效", cT: "已清除標記",
+    worked: "有效", didnt: "無效", wT: "已儲存為有效", nT: "已標記為無效", cT: "已取消標記",
     soonL: "快將結束", workedE: "在優惠碼按「有效」，就會留在這裡。", weekE: "本星期沒有優惠結束。",
-    navL: "主選單", close: "關閉", shareApp: "分享著數碼", copyLink: "複製連結",
+    navL: "主選單", close: "關閉", qr: "QR 碼", shareApp: "分享著數碼", copyLink: "複製連結",
     wIos: "按「分享」，再選「加至主畫面」", wTap: "點一張卡，看它的優惠碼。", install: "加至主畫面",
     theme: "外觀", thAuto: "自動", thLight: "淺色", thDark: "深色", fixes: "更正及下架", fixGo: "告訴我們",
     settings: "設定", language: "語言", terms: "條款及細則", privacy: "私隱聲明", version: "版本",
@@ -653,7 +667,7 @@ const T = {
     privacyBody: [
       ["毋須帳戶，不作追蹤", "著數碼毋須登記，不會收集你的姓名、電郵或付款資料，亦沒有廣告及分析工具。"],
       ["只儲存在你的手機", "你的語言、外觀、地區設定，以及你標記為「有效」或「無效」的優惠碼，儲存在此瀏覽器的本機儲存空間。清除瀏覽器資料即會刪除。"],
-      ["「有效」及「無效」回報", "你按「有效」或「無效」時，該次回報會以不記名方式計算，讓所有人看到優惠碼對多少人有效。毋須帳戶，亦不會儲存你的 IP 地址；只會用一個每日更換的打亂數值，令每部手機每日只計一次。"],
+      ["「有效」及「無效」回報", "你按「有效」或「無效」時，該次回報會以不記名方式計算，讓所有人看到優惠碼對多少人有效。毋須帳戶，亦不會儲存你的 IP 地址；只會用一個無法還原成地址的打亂數值，令每部手機只計一次。"],
       ["寄存", "本應用程式寄存於 Cloudflare Pages。與任何網站一樣，該服務在載入頁面時會收到你的 IP 地址及瀏覽器資料，並受其私隱政策約束。"],
       ["其他網站連結", "打開優惠後，該網站的私隱政策適用。"],
       ["更正、下架及查詢", "請到項目的 GitHub 頁面提出：github.com/dicksonlee875/jeuksou/issues。"],
@@ -765,6 +779,7 @@ function renderText() {
   document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
   document.querySelectorAll("[data-theme-set]").forEach(b => b.setAttribute("aria-pressed", b.dataset.themeSet === themePref()));
   $("#deadBtn").setAttribute("aria-pressed", !!state.dead);
+  const qr = $(".qr"); if (qr) qr.setAttribute("aria-label", `${L().qr}: jeuksou.pages.dev`);
   $("#version").textContent = VERSION + (DATA.updated ? " · " + fmtS(DATA.updated) : "");
   renderOffline();
 }
@@ -811,6 +826,15 @@ function renderStats() {
 const regionSites = c => { const r = REGIONS[state.region]; return c === "all" ? [...new Set(Object.values(r).flat())] : r[c] || []; };
 const regionCats = () => Object.keys(REGIONS[state.region]);
 const big = d => tx(d, "big");
+// The line of words beside a code. Left out when it only repeats the code, or when an auto-found
+// code's words are in the other language (they come straight from the page it was found on).
+const HAN = /[\u3400-\u9fff]/;
+function titleOf(d) {
+  const s = (tx(d, "title") || "").trim();
+  if (!d.codes || !d.codes.length) return s;
+  if (d.codes.includes(s)) return "";
+  return d.found === "auto" && HAN.test(s) !== (lang !== "en") ? "" : s;
+}
 
 // The search field opens from the round button. While words are typed, the welcome line and switches step aside.
 function renderSearch() {
@@ -830,7 +854,7 @@ function renderHero() {
   const d = pool[0];
   el.hidden = !d || state.q !== "";
   if (!d) return;
-  const what = [SITES[d.site].name, tx(d, "title")].filter(Boolean).join(" · ");
+  const what = [SITES[d.site].name, titleOf(d)].filter(Boolean).join(" · ");
   el.innerHTML = `<div class="hero-top"><span>${t.best}</span><span class="chk">${d.checked ? t.checked(fmtS(d.checked)) : ""}</span></div>
     <div class="hero-mid"><div class="hero-big">${esc(big(d))}</div><div class="hero-what">${esc(what)}</div></div>
     <div class="hero-row"><span class="hero-code">${esc(d.codes[0])}</span><button class="hero-copy" data-code="${esc(d.codes[0])}" aria-label="${t.copy} ${esc(d.codes[0])}"><span class="cp">${t.copy}</span></button></div>`;
@@ -877,7 +901,9 @@ function conds(d) {
 function rowHtml(d, kind) {
   const t = L(), codes = d.codes || [], dead = d.dead;
   const on = !dead && !!state.copied && state.copied.id === d.id;
-  const v = big(d), title = tx(d, "title");
+  const v = big(d), title = titleOf(d);
+  // A long code gets smaller letters so it stays on one line.
+  const mono = c => `<span class="mono${c.length > 14 ? " xl" : c.length > 11 ? " lc" : ""}">`;
   const cp = c => {
     const done = on && state.copied.code === c;
     return `<button class="cpb${done ? " done" : ""}" data-copy="${esc(c)}" data-id="${esc(d.id)}" aria-label="${done ? t.copied : t.copy} ${esc(c)}">${done ? ICON.check + t.copied : ICON.copy + t.copy}</button>`;
@@ -890,20 +916,18 @@ function rowHtml(d, kind) {
   if (d.expires) bits.push(`<span>${dead ? t.ended(fmtS(d.expires)) : d.daysLeft === 0 ? t.endsToday : t.ends(fmtS(d.expires))}</span>`);
   if (d.found === "auto" && d.firstSeen && !dead) bits.push(`<span>${t.foundOn(fmtS(d.firstSeen))}</span>`);
   if (d.claim && d.src && !dead) bits.push(`<a href="${esc(d.src)}" target="_blank" rel="noopener">${t.claim} ↗</a>`);
-  const text = tx(d, "desc") || tx(d, "cond");
-  if (d.found !== "auto" && !short.length && text && !dead) bits.push(`<span class="d">${esc(text)}</span>`);
 
   const extra = codes.length - 1, more = moreOpen.has(d.id) && !dead;
   let mid, act = "<span></span>";
   if (codes.length) {
-    mid = `<span class="mono"><span>${esc(codes[0])}</span>${extra > 0 && !dead ? `<button class="plus" data-more="${esc(d.id)}" aria-expanded="${more}" aria-label="${t.moreCodes(extra)}">+${extra}</button>` : ""}</span>${title ? `<span class="sub t">${esc(title)}</span>` : ""}`;
+    mid = `${mono(codes[0])}<span>${esc(codes[0])}</span>${extra > 0 && !dead ? `<button class="plus" data-more="${esc(d.id)}" aria-expanded="${more}" aria-label="${t.moreCodes(extra)}">+${extra}</button>` : ""}</span>${title ? `<span class="sub t">${esc(title)}</span>` : ""}`;
     if (!dead) act = cp(codes[0]);
   } else {
     mid = `<b class="t">${esc(title)}</b>`;
     if (d.src && !dead) act = `<a class="cpb lnk" href="${esc(d.src)}" target="_blank" rel="noopener">${t.openOffer} ↗</a>`;
   }
   let html = `<div class="rw${on ? " on" : ""}"><span class="v${v.length > 8 ? " s" : v.length > 6 ? " m" : ""}">${esc(v)}</span><span class="mid">${mid}</span>${act}${bits.length ? `<span class="sub cn">${bits.join("")}</span>` : ""}</div>`;
-  if (more) html += codes.slice(1).map(c => `<div class="rw rx${on ? " on" : ""}"><span class="v"></span><span class="mid"><span class="mono"><span>${esc(c)}</span></span></span>${cp(c)}</div>`).join("");
+  if (more) html += codes.slice(1).map(c => `<div class="rw rx${on ? " on" : ""}"><span class="v"></span><span class="mid">${mono(c)}<span>${esc(c)}</span></span></span>${cp(c)}</div>`).join("");
   // After Copy: when it was checked, how many people it worked for, and the two vote buttons.
   if (on) {
     const n = workedN(d.id), m = marks[d.id];
@@ -970,11 +994,11 @@ function cardHtml(s, forceOpen) {
     </button>${open ? bodyHtml(s) : ""}</div>`;
 }
 
-// The open card: link and Share, the Ready / Card only switch, the rows, the untested switch, How it works.
+// The open card: link and Share, the Ready / Card only switch, the rows, the untested switch.
 function bodyHtml(s) {
   const t = L(), site = SITES[s.k];
   const seg = state.seg === "card" && s.card.length ? "card" : s.ready.length ? "ready" : s.card.length ? "card" : null;
-  let h = `<div class="go">${site.url ? `<a href="${esc(site.url)}" target="_blank" rel="noopener">${esc(t.goTo(site.name))} ↗ <small>${esc(host(site.url))}</small></a>` : ""}<button class="share" data-share="${esc(s.k)}">${ICON.share}${t.share}</button></div>`;
+  let h = `<div class="go">${site.url ? `<a href="${esc(site.url)}" target="_blank" rel="noopener">${esc(t.goTo(site.name))} ↗</a>` : ""}<button class="share" data-share="${esc(s.k)}">${ICON.share}${t.share}</button></div>`;
   if (s.card.length) h += `<div class="seg" role="group" aria-label="${t.modeL}">` + [["ready", t.ready, s.ready.length], ["card", t.cardOnly, s.card.length]].map(([k, l, n]) =>
     `<button data-seg="${k}" aria-pressed="${seg === k}" ${n ? "" : "disabled"}>${l}<span class="n">${n}</span></button>`).join("") + `</div>`;
   if (seg) h += listHtml(s[seg], seg);
@@ -986,15 +1010,13 @@ function bodyHtml(s) {
   const dead = state.dead ? s.dead.slice(0, 10) : [];
   if (dead.length) h += `<div class="dead-h">${t.deadH}</div>` + listHtml(dead, "dead");
   if (!seg && !s.unt.length && !dead.length) h += `<p class="empty">${t.noYet}</p>`;
-  const note = tx(site, "note");
-  if (note) h += `<details class="how"${state.how ? " open" : ""}><summary>${ICON.chev}${t.howS}</summary><p>${esc(note)}</p></details>`;
   return `<div class="wcard-body">${h}</div>`;
 }
 
 /* ---------- Saved ---------- */
 // One row per code: brand square, code, when it was checked and how many people it worked for. A tap copies the code.
 function savedRow(d, soon) {
-  const t = L(), s = SITES[d.site], code = (d.codes || [])[0], title = tx(d, "title"), n = workedN(d.id), v = big(d);
+  const t = L(), s = SITES[d.site], code = (d.codes || [])[0], title = titleOf(d), n = workedN(d.id), v = big(d);
   const when = d.checked ? t.checked(fmtS(d.checked)) : d.firstSeen ? t.foundOn(fmtS(d.firstSeen)) : "";
   const meta = soon ? `<span class="warn">${d.daysLeft === 0 ? t.endsToday : t.ends(fmtS(d.expires))}</span>`
     : (when ? `<span>${when}</span>` : "") + (n ? `<span class="ok">${ICON.check}${t.workedFor(n)}</span>` : "");
@@ -1107,9 +1129,10 @@ const TOAST_ICONS = { ok: '<path d="M20 6 9 17l-5-5"/>', warn: '<path d="M12 9v4
 function toast(msg, level = "ok") {
   const el = document.createElement("div");
   el.className = "toast " + level;
-  el.innerHTML = `<svg viewBox="0 0 24 24">${TOAST_ICONS[level]}</svg><div>${esc(msg)}</div>`;
-  const box = $("#toasts"); box.appendChild(el);
-  while (box.children.length > 3) box.firstElementChild.remove();
+  el.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${TOAST_ICONS[level]}</svg><div>${esc(msg)}</div>`;
+  const box = $("#toasts");
+  while (box.firstElementChild) box.firstElementChild.remove();     // one at a time
+  box.appendChild(el);
   setTimeout(() => { el.classList.add("out"); setTimeout(() => el.remove(), 220); }, 2600);
 }
 function selectText(el) { const r = document.createRange(); r.selectNodeContents(el.firstChild); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
@@ -1196,7 +1219,13 @@ function onTap(b) {
   else if (b.dataset.card) { state.card = b.dataset.card; renderPerks(); saveView(); }
   else if (b.dataset.pseg) { state.pseg = b.dataset.pseg; renderPerks(); saveView(); }
   else if (b.dataset.prog) { state.prog[state.pseg] = b.dataset.prog; renderPerks(); saveView(); }
-  else if (b.dataset.page) { state.page = b.dataset.page === "back" ? null : b.dataset.page; renderPage(); window.scrollTo({ top: 0 }); }
+  else if (b.dataset.page) {
+    // Opening a page puts the focus on its back button; going back puts it on the row that opened the page.
+    const from = state.page;
+    state.page = b.dataset.page === "back" ? null : b.dataset.page; renderPage(); window.scrollTo({ top: 0 });
+    const to = state.page ? $("#set-page .back") : $(`#set-main [data-page="${from}"]`);
+    if (to) to.focus({ preventScroll: true });
+  }
   else if (b.dataset.mode) { state.mode = b.dataset.mode; state.open = null; resetOpen(); render(); }
   else if (b.dataset.cat) {
     state.cat = b.dataset.cat; state.open = null; resetOpen(); render();
@@ -1216,7 +1245,13 @@ function onTap(b) {
   }
   else if (b.dataset.seg) { state.seg = b.dataset.seg; renderStack(); }
   else if (b.dataset.toggle === "unt") { state.unt = b.getAttribute("aria-pressed") !== "true"; state.untN = 10; renderStack(); }
-  else if (b.dataset.untmore) { state.untN += 20; renderStack(); }
+  else if (b.dataset.untmore) {
+    // The focus goes to the first code that just appeared (it stays on "Show more" while that is still there).
+    const was = state.untN; state.untN += 20; renderStack();
+    const row = document.querySelectorAll(".wcard.open .list.unt > .rw:not(.rx)")[was];
+    const to = (row && row.querySelector(".cpb")) || $(".wcard.open .wcard-h");
+    if (to) to.focus({ preventScroll: true });
+  }
   else if (b.dataset.more) { moreOpen.has(b.dataset.more) ? moreOpen.delete(b.dataset.more) : moreOpen.add(b.dataset.more); renderStack(); }
   else if (b.dataset.copy) {
     // A row's Copy button: the row then opens to show when it was checked and the vote buttons.
@@ -1227,7 +1262,8 @@ function onTap(b) {
   }
   else if (b.dataset.code) {
     const code = b.dataset.code;
-    const done = () => { b.classList.add("done"); b.querySelector(".cp").textContent = t.copied; toast(t.copiedT(code)); setTimeout(() => { b.classList.remove("done"); if (b.querySelector(".cp")) b.querySelector(".cp").textContent = L().copy; }, 1600); };
+    const say = w => { b.querySelector(".cp").textContent = w; b.setAttribute("aria-label", w + " " + code); };
+    const done = () => { b.classList.add("done"); say(t.copied); toast(t.copiedT(code)); setTimeout(() => { b.classList.remove("done"); if (b.querySelector(".cp")) say(L().copy); }, 1600); };
     try { navigator.clipboard.writeText(code).then(done, () => { selectText(b); toast(t.selectT, "warn"); }); }
     catch { selectText(b); toast(t.selectT, "warn"); }
   }
@@ -1247,12 +1283,11 @@ function onTap(b) {
 }
 $("#q").addEventListener("input", e => { state.q = e.target.value.trim(); renderSearch(); renderWelcome(); renderHero(); renderStack(); });
 $("#q").addEventListener("keydown", e => { if (e.key === "Escape") closeSearch(); });
-// Remember whether "How it works" is open while the card is drawn again.
-document.addEventListener("toggle", e => { if (e.target.classList && e.target.classList.contains("how")) state.how = e.target.open; }, true);
 
 // A shared link (…/#klook) opens that site's card.
-const linked = decodeURIComponent(location.hash.slice(1));
-if (SITES[linked]) { state.view = "wallet"; state.search = true; state.q = $("#q").value = SITES[linked].name; state.open = linked; }
+let linked = "";
+try { linked = decodeURIComponent(location.hash.slice(1)); } catch {}
+if (Object.hasOwn(SITES, linked)) { state.view = "wallet"; state.search = true; state.q = $("#q").value = SITES[linked].name; state.open = linked; }
 
 render();
 loadVotes();

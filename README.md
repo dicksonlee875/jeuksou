@@ -10,7 +10,7 @@ A Python script that reads public promo-code pages every few days, adds any new 
 4. **Build.** `build.py` reads the Worked / Didn't work votes from the live site, puts everything into `template.html` and writes `public/index.html` and `public/ids.json`. It also draws the QR code for the Share sheet and copies the link-preview picture to `public/og.png`.
 5. **Publish.** GitHub runs steps 1 to 4 every 3 days and saves the result. Cloudflare Pages publishes it.
 
-Safety stops: the run goes red, and the live page stays as it was, when the tests fail, when more than a quarter of the pages don't load, or when the built page looks broken (a missing marker in `template.html`, fewer than 100 live deals, or a page under 150 KB).
+Safety stops: the run goes red, and the live page stays as it was, when the tests fail, when more than a quarter of the pages that loaded before don't load (pages that have never loaded are listed as "remove these" and don't count), or when the built page looks broken (a missing marker in `template.html`, fewer than 100 live deals, or a page under 150 KB).
 
 ```
 sources.json        the pages to read (add or remove pages here)
@@ -34,6 +34,7 @@ You need Python 3.9 or newer.
 ```
 pip install -r requirements.txt
 python -m pytest -q      # check the code works (takes a second)
+node --test tests-js/*.test.js   # check the vote service (needs Node 20 or newer; optional)
 python scraper.py        # read the pages and update the codes
 python build.py          # write public/index.html
 ```
@@ -119,12 +120,14 @@ Run `crontab -e` and add this line, changing the path to where you put this fold
 - New codes go in as **Untested** (`unconfirmed`) with an **Auto-found** tag. If the text names a bank, card, wallet or membership (HSBC, Citi, PayMe, Mastercard…), the code goes in as **Card only** (`restricted`) with that name in `card`.
 - Their description is the original text from the page, so a Chinese page gives a Chinese description in every language. Coupon-site stats ("shoppers tried it at checkout") are never used as the description.
 - Codes already in the wallet are never rewritten. The scraper only notes the date it last saw them and every page that lists them (`sources`).
+- An end date read from a page is dropped again when the page no longer shows it, and the code comes back.
 - Any code past its end date becomes **Expired**. An auto-found code that no page has listed for 21 days becomes Expired too, unless its page failed to load.
 
 ## Checked dates and votes
 
 - When you have tried a code yourself, add `"checked": "2026-12-01"` (the day you tried it) to its block in `data/deals.json`. A hand-entered Ready or Card only deal with no `checked` date in the last 30 days is shown as **Worth a try** until you check it again.
-- At each build, an Untested code with 2 or more "Worked" votes and no "Didn't work" votes is shown as **Ready**. A Ready or Card only code with 2 or more "Didn't work" votes, and more of them than "Worked", is shown as **Untested**. Votes never change `data/deals.json`. If the votes can't be read, the page is built without them.
+- At each build, an Untested code with 2 or more "Worked" votes and no "Didn't work" votes is shown as **Ready**. A Ready or Card only code with 2 or more "Didn't work" votes, and more of them than "Worked", is shown as **Untested**. A **Worth a try** deal with 2 or more "Worked" votes in the last 30 days and no "Didn't work" votes is shown as Ready again. Votes never change `data/deals.json`. If the votes can't be read, the page is built without them.
+- Votes count people, not taps: a phone that taps again replaces its earlier vote. The vote service needs a secret called `VOTE_SALT`: in the Cloudflare dashboard open the Pages project, then Settings, Variables and Secrets, and add `VOTE_SALT` (type Secret) with any long random text, for both Production and Preview. Without it, taps are not counted.
 
 ## Fixing things by hand
 

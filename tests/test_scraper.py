@@ -20,6 +20,11 @@ D = dt.date
     ("有效期：2027年1月15日", D(2027, 1, 15)),
     ("截止日期 31/12/2026", D(2026, 12, 31)),
     ("Book 1 Oct 2026 - 28 Feb 2027", D(2027, 2, 28)),
+    ("Book by 31 Dec 2026", D(2026, 12, 31)),
+    ("Stay from 1 Dec 2026 to 31 Jan 2027", D(2027, 1, 31)),
+    ("有效期 1/12/2026-5/1/2027", D(2027, 1, 5)),          # a range with no spaces
+    ("Valid 1/11/2026-1/12/2026", D(2026, 12, 1)),
+    ("優惠期：1/10/2026-5/1/2027", D(2027, 1, 5)),
 ])
 def test_end_words_make_an_end_date(text, want):
     assert scraper.pick_expiry(text) == want
@@ -33,6 +38,14 @@ def test_end_words_make_an_end_date(text, want):
     "發佈於 2026年11月20日",
     "12 Dec 2026",                       # a bare date says nothing about the end
     "Sale starts 5 Dec 2026",
+    "Posted by John on 1 Dec 2026",
+    "Updated by admin 30 Nov 2026",
+    "Written by Amy, 30 Nov 2026",
+    "Up to 10% off 30/11/2026",
+    "Added to site 3 Nov 2026",
+    "get up to 10% off hotels. Added 30/11/2026",
+    "valid from 1 Dec 2026",
+    "Verified 30 Nov 2026",
 ])
 def test_posted_and_bare_dates_are_not_end_dates(text):
     assert scraper.pick_expiry(text) is None
@@ -222,6 +235,36 @@ def test_codes_from_pages_no_longer_read_are_retired_and_it_can_run_twice():
     assert keep["status"] == "unconfirmed" and hand["status"] == "unconfirmed"
 
 
+def test_date_added_column_is_not_an_end_date():
+    html = ("<table><tr><th>Code</th><th>Offer</th><th>Date added</th></tr>"
+            "<tr><td>SAVE10NOW</td><td>10% off hotels in Hong Kong</td><td>30/11/2026</td></tr></table>")
+    assert scraper.extract(html, PAGE_A)["SAVE10NOW"]["expires"] is None
+
+
+def test_a_posting_date_never_expires_a_code():
+    data = base(); data["deals"] = [auto("SAVE10NOW", firstSeen="2026-11-01", lastSeen="2026-11-28")]
+    html = "<p>Use promo code SAVE10NOW for 10% off hotels</p><p>Posted by Amy on 30 Nov 2026</p>"
+    scraper.merge(data, [(PAGE_A, scraper.extract(html, PAGE_A))], loaded={PAGE_A["url"]})
+    assert data["deals"][0]["status"] == "unconfirmed" and data["deals"][0]["expires"] is None
+
+
+def test_code_comes_back_when_the_page_drops_the_date_that_expired_it():
+    data = base(); data["deals"] = [auto("OLD1A", lastSeen="2026-11-28")]
+    scraper.merge(data, [(PAGE_A, hit("OLD1A", expires=D(2026, 11, 30)))], loaded={PAGE_A["url"]})
+    old = data["deals"][0]
+    assert old["status"] == "expired" and old["expires"] == "2026-11-30" and old["expiresFrom"] == "auto"
+    scraper.merge(data, [(PAGE_A, hit("OLD1A"))], loaded={PAGE_A["url"]})
+    assert old["status"] == "unconfirmed" and old["expires"] is None and "expiresFrom" not in old
+
+
+def test_page_date_is_kept_when_another_page_of_the_code_did_not_load():
+    data = base()
+    data["deals"] = [auto("OLD1A", lastSeen="2026-11-28", expires="2026-12-31", expiresFrom="auto",
+                          sources=[{"url": PAGE_A["url"], "official": False}, {"url": PAGE_B["url"], "official": True}])]
+    scraper.merge(data, [(PAGE_A, hit("OLD1A"))], loaded={PAGE_A["url"]})
+    assert data["deals"][0]["expires"] == "2026-12-31"
+
+
 # ---------- run report ----------
 def test_run_fails_when_more_than_a_quarter_of_pages_fail():
     assert scraper.too_many_failed(3, 10) and scraper.too_many_failed(26, 100)
@@ -250,6 +293,56 @@ def test_main_exits_non_zero_and_reports_each_page(monkeypatch, tmp_path, capsys
     assert saved["pageLog"]["https://p0.example/"]["error"] == "HTTP 503"
     assert saved["pageLog"]["https://p2.example/"]["ok"] == "2026-12-01"
     assert saved["deals"][0]["codes"] == ["NEW26H"] and saved["deals"][0]["expires"] == "2026-12-31"
+
+
+def run_main(monkeypatch, tmp_path, data, pages, fetch, argv=()):
+    import json
+    (tmp_path / "deals.json").write_text(json.dumps(data), encoding="utf-8")
+    (tmp_path / "sources.json").write_text(json.dumps({"pages": pages}), encoding="utf-8")
+    monkeypatch.setattr(scraper, "DATA", tmp_path / "deals.json")
+    monkeypatch.setattr(scraper, "SOURCES", tmp_path / "sources.json")
+    monkeypatch.setattr(scraper.time, "sleep", lambda s: None)
+    monkeypatch.setattr(scraper, "fetch", fetch)
+    code = scraper.main(list(argv))
+    return code, json.loads((tmp_path / "deals.json").read_text(encoding="utf-8"))
+
+
+def test_main_runs_the_real_sources_list_end_to_end(monkeypatch, tmp_path):
+    """Every page in sources.json, with the network replaced by one saved line of text."""
+    import json
+    data = json.loads(scraper.DATA.read_text(encoding="utf-8"))
+    pages = json.loads(scraper.SOURCES.read_text(encoding="utf-8"))["pages"]
+    assert any("_other" in p.get("sites", {}) for p in pages)
+    code, saved = run_main(monkeypatch, tmp_path, data, pages, lambda url: "<p>Royal Caribbean promo code SEA26NOW 10% off</p>")
+    assert code == 0 and "_other" not in saved["sites"]
+    assert saved["sites"]["expedia"]["checked"] == "2026-12-01"
+
+
+def test_pages_that_never_loaded_do_not_count_as_an_outage(monkeypatch, tmp_path, capsys):
+    data = base()
+    pages = [{"url": f"https://p{i}.example/", "site": "trip", "cat": "Hotels"} for i in range(4)]
+    data["pageLog"] = {"https://p2.example/": {"ok": "2026-11-28", "codes": 1}, "https://p3.example/": {"ok": "2026-11-28", "codes": 1},
+                       "https://p0.example/": {"error": "HTTP 403"}}
+
+    def fetch(url):
+        if "p0" in url or "p1" in url:
+            raise RuntimeError("HTTP 403")
+        return "<p>Use promo code NEW26H for 8% off hotels until 31 Dec 2026</p>"
+    code, _ = run_main(monkeypatch, tmp_path, data, pages, fetch)
+    out = capsys.readouterr().out
+    assert code == 0 and "never loaded" in out and "https://p0.example/" in out
+
+
+def test_a_page_that_used_to_load_counts_as_an_outage(monkeypatch, tmp_path):
+    data = base()
+    pages = [{"url": f"https://p{i}.example/", "site": "trip", "cat": "Hotels"} for i in range(4)]
+    data["pageLog"] = {p["url"]: {"ok": "2026-11-28", "codes": 1} for p in pages}
+
+    def fetch(url):
+        if "p0" in url or "p1" in url:
+            raise RuntimeError("HTTP 503")
+        return "<p>Use promo code NEW26H for 8% off hotels until 31 Dec 2026</p>"
+    assert run_main(monkeypatch, tmp_path, data, pages, fetch)[0] == 1
 
 
 # ---------- triage ----------

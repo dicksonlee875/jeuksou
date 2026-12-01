@@ -6,6 +6,7 @@ const PAGE = "./";
 const SHELL = [PAGE, "manifest.webmanifest", "fonts/manrope-latin.woff2", "fonts/ibm-plex-mono-600-latin.woff2",
   "icons/icon-32.png", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 const HOME = new URL(PAGE, location).pathname;
+const WAIT = 3000;     // milliseconds to wait for a new page before showing the saved one
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE)
@@ -22,15 +23,17 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request, url = new URL(req.url);
   if (req.method !== "GET" || url.origin !== location.origin || url.pathname.startsWith("/api/")) return;
-  // The page: show the saved copy at once, and fetch a new one for the next open.
+  // The page: the newest one from the network. The saved copy steps in when the phone is offline,
+  // the site is down, or the network takes longer than WAIT.
   if (req.mode === "navigate") {
     if (url.pathname !== HOME && url.pathname !== HOME + "index.html") return;
     e.respondWith(caches.open(CACHE).then(async c => {
       const saved = await c.match(PAGE);
       const fresh = fetch(PAGE, { cache: "no-cache" }).then(r => { if (r.ok) c.put(PAGE, r.clone()); return r; });
       if (!saved) return fresh;
-      e.waitUntil(fresh.catch(() => {}));
-      return saved;
+      e.waitUntil(fresh.catch(() => {}));           // a slow answer is still saved for the next open
+      const slow = new Promise(done => setTimeout(done, WAIT, saved));
+      return Promise.race([fresh.then(r => r.ok ? r : saved, () => saved), slow]);
     }));
     return;
   }

@@ -27,7 +27,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Check the code still works
         run: python -m pytest -q
-      - name: Scrape promo pages        # goes red when more than a quarter of the pages fail to load
+      - name: Check the vote service still works
+        run: node --test tests-js/*.test.js
+      - name: Scrape promo pages        # goes red when more than a quarter of the pages that loaded before fail
         run: python scraper.py
       - name: Build wallet page         # goes red when the page or the data looks broken
         run: python build.py

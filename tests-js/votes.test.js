@@ -11,7 +11,7 @@ const hkDay = (off = 0) => new Date(Date.now() + 8 * 3600e3 + off * 86400e3).toI
 let env;
 beforeEach(() => {
   _resetIdsCache();
-  env = { DB: new FakeD1(), ASSETS: fakeAssets(IDS) };
+  env = { DB: new FakeD1(), ASSETS: fakeAssets(IDS), VOTE_SALT: 'test-secret' };
 });
 
 function post(body, { ip = '1.2.3.4', headers = {}, raw } = {}) {
@@ -104,6 +104,52 @@ test('clear removes the vote', async () => {
   assert.equal((await post({ id: IDS[0], v: 'clear' })).status, 200); // clearing nothing is fine
 });
 
+test('the same device on two days is one vote: the latest', async () => {
+  await post({ id: IDS[0], v: 'yes' });
+  env.DB.rows[0].day = hkDay(-1);                    // as if that tap was yesterday
+  await post({ id: IDS[0], v: 'yes' });
+  assert.deepEqual((await (await get()).json()).v[IDS[0]], [1, 0, hkDay()]);
+  assert.equal(env.DB.rows.length, 1);
+  env.DB.rows[0].day = hkDay(-1);
+  await post({ id: IDS[0], v: 'no' });
+  assert.deepEqual((await (await get()).json()).v[IDS[0]], [0, 1, null]);
+});
+
+test('clear on a later day removes the earlier vote', async () => {
+  await post({ id: IDS[0], v: 'yes' });
+  env.DB.rows[0].day = hkDay(-2);
+  await post({ id: IDS[0], v: 'clear' });
+  assert.equal(env.DB.rows.length, 0);
+});
+
+test('addresses in one IPv6 /64 are one device', async () => {
+  await post({ id: IDS[0], v: 'no' }, { ip: '2001:db8:1:2:aaaa::1' });
+  await post({ id: IDS[0], v: 'no' }, { ip: '2001:db8:1:2::beef' });
+  await post({ id: IDS[0], v: 'no' }, { ip: '2001:db8:1:3::beef' });
+  assert.deepEqual((await (await get()).json()).v[IDS[0]], [0, 2, null]);
+});
+
+test('old rows from one voter on several days count once', async () => {
+  env.DB.rows.push(
+    { id: 'a:1', day: hkDay(-3), voter: 'v1', v: -1 },
+    { id: 'a:1', day: hkDay(-2), voter: 'v1', v: -1 },
+    { id: 'a:1', day: hkDay(-1), voter: 'v1', v: 1 },
+  );
+  assert.deepEqual((await (await get()).json()).v['a:1'], [1, 0, hkDay(-1)]);
+});
+
+test('no secret salt means no votes are taken, and the voter value depends on it', async () => {
+  delete env.VOTE_SALT;
+  const res = await post({ id: IDS[0], v: 'yes' });
+  assert.equal(res.status, 503);
+  assert.equal(env.DB.rows.length, 0);
+  env.VOTE_SALT = 'one';
+  await post({ id: IDS[0], v: 'yes' });
+  env.VOTE_SALT = 'two';
+  await post({ id: IDS[0], v: 'yes' });
+  assert.equal(new Set(env.DB.rows.map((r) => r.voter)).size, 2);
+});
+
 test('different devices count separately', async () => {
   await post({ id: IDS[0], v: 'yes' }, { ip: '1.1.1.1' });
   await post({ id: IDS[0], v: 'yes' }, { ip: '2.2.2.2' });
@@ -157,7 +203,7 @@ test('GET with no votes gives an empty map', async () => {
 });
 
 test('missing DB gives 503', async () => {
-  env = { ASSETS: fakeAssets(IDS) };
+  env = { ASSETS: fakeAssets(IDS), VOTE_SALT: 'test-secret' };
   for (const res of [await post({ id: IDS[0], v: 'yes' }), await get()]) {
     assert.equal(res.status, 503);
     assertJson(res);

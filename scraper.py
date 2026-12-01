@@ -91,7 +91,8 @@ MONTHS = {m: i for i, m in enumerate(
 MONTH_RX = "|".join(MONTHS)
 # (pattern, how to read it). "dmy" is a numeric date that could be day-first or month-first.
 DATE_PATTERNS = [
-    (re.compile(r"(20\d\d)[-/.](\d{1,2})[-/.](\d{1,2})"), lambda m: (m[1], m[2], m[3])),
+    # Year first. It must not start inside a day-first date ("1/12/2026-5/1/2027" is two dates).
+    (re.compile(r"(?<![\d/.-])(20\d\d)[-/.](\d{1,2})[-/.](\d{1,2})(?![/\d])"), lambda m: (m[1], m[2], m[3])),
     (re.compile(r"(20\d\d)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日"), lambda m: (m[1], m[2], m[3])),
     (re.compile(r"(\d{1,2})/(\d{1,2})/(20\d\d)"), "dmy"),
     (re.compile(r"(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s+(20\d\d)"), lambda m: (m[3], m[2], m[1])),
@@ -99,14 +100,19 @@ DATE_PATTERNS = [
     (re.compile(r"(?<![\d年])(\d{1,2})\s*月\s*(\d{1,2})\s*日"), lambda m: (None, m[1], m[2])),  # 10月31日, no year
 ]
 # A date only counts as an end date when one of these sits just before it...
-END_WORDS = re.compile(r"until|till|through|expir|\bends?\b|\bending\b|valid|\bbefore\b|deadline|\bby\b|\bto\b|"
+# Bare "by" and "to" are not here: "Posted by Amy on 30 Nov" and "up to 10% off" are not about an end.
+END_WORDS = re.compile(r"until|till|through|expir|\bends?\b|\bending\b|valid|\bbefore\b|deadline|"
+                       r"\b(?:book|use|redeem|travel|stay|order|apply|purchase|pay|buy)\s+by\b|"
                        r"至|截止|到期|有效|期限|為止|止於", re.I)
 # ...or just after it ("31/12 前", "12月31日止")...
 END_AFTER = re.compile(r"\s*(或之前|之前|前|為止|止|截止|到期)")
 # ...or when it closes a range ("1 Oct - 31 Dec 2026").
-RANGE_BEFORE = re.compile(r"(?:\d|日|" + MONTH_RX + r")[a-z]*\.?\s*[-–—~〜]\s*$", re.I)
-# The day a page was written is never an end date.
-POSTED = re.compile(r"post|updat|publish|modified|written|更新|發佈|發布|刊登|發表|出版", re.I)
+RANGE_BEFORE = re.compile(r"(?:\d|日|" + MONTH_RX + r")[a-z]*\.?\s*(?:[-–—~〜]|\s(?:to|till)\s)\s*$", re.I)
+# The day a page was written, or a code was added or tested, is never an end date.
+POSTED = re.compile(r"post|updat|publish|modified|written|\badded\b|verified|\bchecked\b|\btested\b|"
+                    r"更新|發佈|發布|刊登|發表|出版|新增", re.I)
+# Nor is the day an offer starts ("valid from 1 Dec", "由 12月1日").
+START_BEFORE = re.compile(r"(?:\bfrom|\bstarts?|\bstarting|\bbegins?|\bsince|由|自)\s*(?:on\s+)?[:：]?\s*$", re.I)
 
 
 def to_date(y, mo, d):
@@ -148,7 +154,9 @@ def find_dates(text, day_first=True):
             before = text[max(0, m.start() - 25):m.start()]
             ends = [e.start() for e in END_WORDS.finditer(before)]
             posted = [e.end() for e in POSTED.finditer(before)]
-            if posted and not (ends and ends[-1] >= posted[-1]):
+            if START_BEFORE.search(before):
+                is_end = False                    # "valid from 1 Dec 2026"
+            elif posted and not (ends and ends[-1] >= posted[-1]):
                 is_end = False                    # "Updated 1 Dec 2026"
             else:
                 is_end = bool(ends or RANGE_BEFORE.search(before) or END_AFTER.match(text[m.end():m.end() + 6]))
@@ -240,6 +248,8 @@ def pick_big(text):
 # Table headings that say what a column holds.
 HEAD_CODE = re.compile(r"code|coupon|voucher|優惠碼|折扣碼|代碼|促銷碼|序號", re.I)
 HEAD_END = re.compile(r"expir|valid|until|deadline|period|\bends?\b|\bdates?\b|有效|到期|截止|期限|優惠期|預訂期|日期", re.I)
+# ...unless the column is about when the code was posted or when the offer starts ("Date added").
+HEAD_NOT_END = re.compile(POSTED.pattern + r"|start|開始|起始", re.I)
 HEAD_CARD = re.compile(r"card|bank|payment|wallet|信用卡|銀行|付款|支付|適用卡", re.I)
 # A code shown in brackets, e.g. 【VISAHK8】, on a line about an offer.
 OFFER_WORDS = re.compile(r"優惠|折|減|off\b|%|save|discount", re.I)
@@ -296,7 +306,8 @@ def read_row(row, tok, day_first):
     cells, heads = row["cells"], row["heads"]
     role = lambda i, rx: bool(heads) and rx.search(heads[i]) is not None
     in_code_col = any(role(i, HEAD_CODE) and tok in c for i, c in enumerate(cells))
-    end_cells = [c for i, c in enumerate(cells) if role(i, HEAD_END) and not role(i, HEAD_CODE)]
+    end_cells = [c for i, c in enumerate(cells)
+                 if role(i, HEAD_END) and not role(i, HEAD_CODE) and not role(i, HEAD_NOT_END)]
     card_cells = [c for i, c in enumerate(cells) if role(i, HEAD_CARD) and not role(i, HEAD_CODE)]
     offer = [c for i, c in enumerate(cells)
              if c and c not in end_cells and c not in card_cells
@@ -521,6 +532,8 @@ def merge(data, found_by_page, loaded=None):
         for c in d.get("codes") or []:
             known[(d["site"], c)] = d
     added, seen = [], set()
+    fetched = {page["url"] for page, found in found_by_page}
+    dated = set()                                 # codes a page gave an end date for on this run
     # The same code on pages about different shops is the blog's own promotion, not the shop's.
     shops_per_code = {}
     for page, found in found_by_page:
@@ -555,12 +568,14 @@ def merge(data, found_by_page, loaded=None):
                 seen.add(id(d))
                 add_source(d, page)
                 if d.get("found") == "auto":
+                    if exp:
+                        dated.add(id(d))
                     # Take the page's end date when the code has none or the page now shows a later one.
                     # A date before the day the code was first seen is a misread, not an end date.
                     if exp and exp >= d.get("firstSeen", today) and exp > (d.get("expires") or ""):
                         if d["status"] == "expired" and d.get("expires") and exp >= today and not d.get("retired"):
                             d["status"] = "unconfirmed"       # the shop extended a code that had run out
-                        d["expires"] = exp
+                        d["expires"], d["expiresFrom"] = exp, "auto"
                     revive(d, today)
                     if f.get("card") and not d.get("card") and d["status"] == "unconfirmed":
                         d["status"], d["card"] = "restricted", f["card"]
@@ -584,6 +599,8 @@ def merge(data, found_by_page, loaded=None):
                 "sources": [{"url": page["url"], "official": bool(page.get("official"))}],
                 "found": "auto", "firstSeen": today, "lastSeen": today,
             }
+            if exp:
+                d["expiresFrom"] = "auto"
             if card:
                 d["card"] = card
             if f.get("claim"):
@@ -594,6 +611,15 @@ def merge(data, found_by_page, loaded=None):
             known[key] = d
             groups[gkey] = d
             added.append(d)
+    # An end date read from a page goes away when every page of the code loaded and none shows a date
+    # any more: it was a misread (a posting date), or the shop took the limit off. The code comes back.
+    for d in deals:
+        if d.get("expiresFrom") == "auto" and id(d) in seen and id(d) not in dated \
+                and all(s["url"] in fetched for s in deal_sources(d)):
+            d["expires"] = None
+            del d["expiresFrom"]
+            if d["status"] == "expired" and not d.get("retired"):
+                d["status"] = "restricted" if d.get("card") else "unconfirmed"
     tidy_auto(deals)
     # Expire by date, and retire auto codes nobody has listed for a while.
     expired = 0
@@ -659,6 +685,9 @@ def main(argv=None):
 
     results, ok_sites, failed, loaded = [], set(), [], set()
     log = data.get("pageLog", {})                 # per page: the last day it loaded, or why it didn't
+    # Pages that have loaded before. Only these count toward "too many failed": a page that is always
+    # blocked is a page to remove, not an outage. On the very first run every page counts.
+    worked = {p["url"] for p in pages if log.get(p["url"], {}).get("ok")} or {p["url"] for p in pages}
     if args.file:
         page = {"url": "file://" + args.file, "site": args.site, "cat": "Shopping", "region": args.region}
         found = extract(Path(args.file).read_text(encoding="utf-8", errors="replace"), page)
@@ -681,7 +710,8 @@ def main(argv=None):
             entry.update(ok=TODAY.isoformat(), codes=len(found))
             if found:                             # a page that loads but shows nothing may be a blocked or empty shell
                 loaded.add(page["url"])
-            ok_sites.update([page["site"]] if page.get("site") else page["sites"].keys())
+            # A key that starts with "_" means "ignore this shop": it is not a site.
+            ok_sites.update([page["site"]] if page.get("site") else [k for k in page["sites"] if not k.startswith("_")])
             print(f"  {'✓' if found else '?'} {page['url']}  {len(found)} codes")
             time.sleep(1.5)                       # be polite
         data["pageLog"] = {p["url"]: log[p["url"]] for p in pages}
@@ -703,6 +733,11 @@ def main(argv=None):
         print("\nPages that did not load (their codes are left as they were):")
         for url, why in failed:
             print(f"  ✗ {url}  ({why})")
+    never = [(url, why) for url, why in failed if url not in worked]
+    if never:
+        print("\nPages that have never loaded (remove these from sources.json if this keeps happening):")
+        for url, why in never:
+            print(f"  ✗ {url}  ({why})")
     if empty and not args.file:
         print("\nPages that loaded but showed no codes (open them in a browser to check):")
         for url in empty:
@@ -712,8 +747,9 @@ def main(argv=None):
         return 0
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\nSaved {DATA.name}")
-    if too_many_failed(len(failed), total):
-        print(f"\nFAILED: {len(failed)} of {total} pages did not load, more than the {MAX_FAILED:.0%} allowed. "
+    down = sum(url in worked for url, why in failed)
+    if not args.file and too_many_failed(down, len(worked)):
+        print(f"\nFAILED: {down} of the {len(worked)} pages that loaded before did not load, more than the {MAX_FAILED:.0%} allowed. "
               "Check the list above; if it's a network problem, run again later.")
         return 1
     return 0

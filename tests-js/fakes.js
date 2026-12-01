@@ -19,8 +19,12 @@ export class FakeD1 {
 
   exec(s, a) {
     const same = (r, id, day, voter) => r.id === id && r.day === day && r.voter === voter;
-    if (s.startsWith('DELETE FROM votes WHERE id = ? AND day = ? AND voter = ?')) {
-      this.rows = this.rows.filter((r) => !same(r, a[0], a[1], a[2]));
+    if (s === 'DELETE FROM votes WHERE id = ? AND voter = ?') {
+      this.rows = this.rows.filter((r) => !(r.id === a[0] && r.voter === a[1]));
+      return [];
+    }
+    if (s === 'DELETE FROM votes WHERE id = ? AND voter = ? AND day < ?') {
+      this.rows = this.rows.filter((r) => !(r.id === a[0] && r.voter === a[1] && r.day < a[2]));
       return [];
     }
     if (s.startsWith('SELECT v FROM votes WHERE id = ? AND day = ? AND voter = ?')) {
@@ -36,9 +40,17 @@ export class FakeD1 {
       return [];
     }
     if (s.startsWith('SELECT id, SUM(v = 1)')) {
-      const out = new Map();
+      if (!s.includes('FROM (SELECT id, voter, v, MAX(day) AS day FROM votes WHERE day >= ? GROUP BY id, voter) GROUP BY id')) {
+        throw new Error('FakeD1 does not know this SQL: ' + s);
+      }
+      const latest = new Map();                     // each voter's newest row per deal
       for (const r of this.rows) {
         if (r.day < a[0]) continue;
+        const k = r.id + '\n' + r.voter, old = latest.get(k);
+        if (!old || r.day > old.day) latest.set(k, r);
+      }
+      const out = new Map();
+      for (const r of latest.values()) {
         const o = out.get(r.id) || { id: r.id, yes: 0, no: 0, last_yes: null };
         if (r.v === 1) { o.yes++; if (!o.last_yes || r.day > o.last_yes) o.last_yes = r.day; }
         if (r.v === -1) o.no++;

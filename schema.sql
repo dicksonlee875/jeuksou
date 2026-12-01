@@ -1,6 +1,7 @@
 -- D1 database "jeuksou-votes" (binding DB). Already applied; kept here for the record.
--- One row = one device's vote on one deal on one day. v is 1 (worked) or -1 (did not work).
--- voter is a short salted hash that changes every day; no IP address is stored.
+-- One row = one device's vote on one deal, with the day it was cast. v is 1 (worked) or -1 (did not work).
+-- A new vote replaces the device's earlier one. voter is a short hash of the IP address and a secret
+-- salt (VOTE_SALT, kept in the Cloudflare dashboard); no IP address is stored.
 CREATE TABLE IF NOT EXISTS votes (
   id    TEXT NOT NULL,
   day   TEXT NOT NULL,

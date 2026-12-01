@@ -1,8 +1,9 @@
 // POST /api/vote with JSON {"id": "<deal id>", "v": "yes" | "no" | "clear"} -> {"ok": true}
-// One vote per deal per device per day. Nothing typed by a person is ever stored:
-// the id must be one of the site's own deal ids, and v is stored as 1 or -1.
+// One vote per deal per device: a new tap replaces that device's earlier one. Nothing typed by a person
+// is ever stored: the id must be one of the site's own deal ids, and v is stored as 1 or -1.
+// The device is a short hash of the IP address and a secret salt (VOTE_SALT, set in the Cloudflare
+// dashboard, never in this repository), so the stored value cannot be turned back into an address.
 
-const SALT = 'jeuksou-votes-v1';
 const MAX_BODY = 1024;          // bytes
 const MAX_VOTES_PER_DAY = 30;   // per device
 const IDS_TTL = 5 * 60 * 1000;  // how long the list of deal ids is remembered
@@ -23,8 +24,17 @@ function hkDay(now = Date.now()) {
   return new Date(now + 8 * 3600e3).toISOString().slice(0, 10);
 }
 
-async function voterHash(ip, day) {
-  const bytes = new TextEncoder().encode(ip + '|' + day + '|' + SALT);
+// An IPv6 home or phone line owns a whole /64 block, so only the first four groups count.
+function network(ip) {
+  if (!ip.includes(':')) return ip;
+  const [head, tail = ''] = ip.toLowerCase().split('::');
+  const a = head ? head.split(':') : [], b = tail ? tail.split(':') : [];
+  const groups = ip.includes('::') ? [...a, ...Array(Math.max(0, 8 - a.length - b.length)).fill('0'), ...b] : a;
+  return groups.slice(0, 4).map((g) => g.replace(/^0+(?=.)/, '')).join(':');
+}
+
+async function voterHash(ip, salt) {
+  const bytes = new TextEncoder().encode(network(ip) + '|' + salt);
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
   return [...digest].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 16);
 }
@@ -48,7 +58,7 @@ async function knownIds(env, request) {
 export function _resetIdsCache() { idsCache = { at: 0, ids: null }; } // for tests
 
 export async function onRequestPost({ request, env }) {
-  if (!env.DB) return fail(503);
+  if (!env.DB || !env.VOTE_SALT) return fail(503);
 
   // Same-origin only.
   const origin = request.headers.get('Origin');
@@ -75,11 +85,10 @@ export async function onRequestPost({ request, env }) {
   if (!ids.has(id)) return fail(400);
 
   const day = hkDay();
-  const voter = await voterHash(request.headers.get('CF-Connecting-IP') || '', day);
+  const voter = await voterHash(request.headers.get('CF-Connecting-IP') || '', String(env.VOTE_SALT));
 
   if (v === 'clear') {
-    await env.DB.prepare('DELETE FROM votes WHERE id = ? AND day = ? AND voter = ?')
-      .bind(id, day, voter).run();
+    await env.DB.prepare('DELETE FROM votes WHERE id = ? AND voter = ?').bind(id, voter).run();
     return json({ ok: true });
   }
 
@@ -92,6 +101,8 @@ export async function onRequestPost({ request, env }) {
     if ((row ? row.n : 0) >= MAX_VOTES_PER_DAY) return fail(429);
   }
 
+  // This device's vote from an earlier day is replaced, not added to.
+  await env.DB.prepare('DELETE FROM votes WHERE id = ? AND voter = ? AND day < ?').bind(id, voter, day).run();
   await env.DB.prepare(
     'INSERT INTO votes (id, day, voter, v) VALUES (?, ?, ?, ?) ' +
     'ON CONFLICT (id, day, voter) DO UPDATE SET v = excluded.v'

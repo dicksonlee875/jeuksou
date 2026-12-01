@@ -1,5 +1,5 @@
 // GET /api/votes -> {"v": {"<deal id>": [yes, no, "YYYY-MM-DD" of the latest yes or null]}}
-// Counts votes from the last 30 days.
+// Counts people, not taps: each device's latest vote on a deal in the last 30 days.
 
 const HEADERS = {
   'Content-Type': 'application/json; charset=utf-8',
@@ -18,9 +18,11 @@ function hkDay(offsetDays = 0, now = Date.now()) {
 export async function onRequestGet({ env }) {
   if (!env.DB) return json({ ok: false }, 503);
   const { results } = await env.DB.prepare(
+    // In SQLite, v here comes from the same row as MAX(day): the device's latest vote.
     'SELECT id, SUM(v = 1) AS yes, SUM(v = -1) AS no, ' +
     'MAX(CASE WHEN v = 1 THEN day END) AS last_yes ' +
-    'FROM votes WHERE day >= ? GROUP BY id'
+    'FROM (SELECT id, voter, v, MAX(day) AS day FROM votes WHERE day >= ? GROUP BY id, voter) ' +
+    'GROUP BY id'
   ).bind(hkDay(-29)).all();
   const v = {};
   for (const r of results || []) v[r.id] = [r.yes || 0, r.no || 0, r.last_yes || null];
