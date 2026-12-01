@@ -3,20 +3,31 @@
 
     python build.py                 # writes public/index.html
     python build.py --out wallet.html
+    python build.py --no-votes      # skip reading the Worked / Didn't work votes
 
 The page is one self-contained HTML file (English / 繁體 / 简体). Open it
 in a browser, or host the public/ folder anywhere (GitHub Pages, Netlify...).
 简体 text is converted from 繁體 with OpenCC, so you only maintain two languages.
+
+The build stops with an error, and leaves the old page in place, when something looks
+badly wrong: a data marker missing from template.html, fewer than MIN_LIVE live deals,
+or a page smaller than MIN_KB.
 """
 import argparse
+import datetime as dt
 import json
 import re
 import shutil
 from pathlib import Path
 
+import requests
 from opencc import OpenCC
 
 ROOT = Path(__file__).resolve().parent
+VOTES_URL = "https://jeuksou.pages.dev/api/votes"
+MIN_LIVE = 100            # fewer live deals than this means the data is broken
+MIN_KB = 150              # a smaller page than this means the build is broken
+STALE_DAYS = 30           # a hand-checked deal needs a fresh "checked" date this often
 _hk2s = OpenCC("hk2s").convert
 # Mainland wording OpenCC doesn't change on its own. Add more pairs here if you spot them.
 PHRASES = {"程式": "程序", "帐户": "账户", "结帐": "结账", "菲林相机": "胶片相机", "电邮": "电子邮件", "拣选": "挑选", "连系": "联系"}
@@ -81,42 +92,113 @@ def add_simplified(data):
                     o[f + "_sc"] = t2s(o[f + "_zh"])
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default=ROOT / "data" / "deals.json")
-    ap.add_argument("--out", default=ROOT / "public" / "index.html")
-    ap.add_argument("--keep-avoid", action="store_true", help='also show "avoid" entries (corporate numbers, fake codes)')
-    args = ap.parse_args()
+def deal_id(d):
+    """The same id the page computes: site + ":" + codes joined with "|", or the title when there are no codes."""
+    return d["site"] + ":" + ("|".join(d["codes"]) if d.get("codes") is not None else d["title"])
 
-    data = json.loads(Path(args.data).read_text(encoding="utf-8"))
+
+def fetch_votes(url=VOTES_URL):
+    """The Worked / Didn't work counts from the live site. Any problem means "no votes"; the build carries on."""
+    try:
+        r = requests.get(url, timeout=10)
+        r.raise_for_status()
+        return r.json()
+    except (requests.RequestException, ValueError) as e:
+        print(f"No votes this time ({type(e).__name__}); building without them.")
+        return {}
+
+
+def clean_votes(raw, ids):
+    """Keep only well-formed [yes, no, lastYesDay] entries for deals we know. Anyone can post votes,
+    so nothing from the vote service goes into the page unchecked."""
+    v = raw.get("v") if isinstance(raw, dict) else None
+    good = {}
+    for key, val in (v.items() if isinstance(v, dict) else []):
+        if key not in ids or not isinstance(val, list) or len(val) != 3:
+            continue
+        yes, no, day = val
+        if all(type(n) is int and n >= 0 for n in (yes, no)) and \
+                (day is None or (isinstance(day, str) and re.fullmatch(r"\d{4}-\d\d-\d\d", day))):
+            good[key] = [yes, no, day]
+    return good
+
+
+def apply_votes(data, votes):
+    """Untested + 2 people say it worked and nobody says it didn't -> Ready, checked on the last "worked" day.
+    Ready or Card only + 2 or more say it didn't work, and they outnumber "worked" -> Untested."""
+    for d in data["deals"]:
+        yes, no, day = votes.get(deal_id(d), (0, 0, None))
+        if d["status"] == "unconfirmed" and yes >= 2 and no == 0 and day:
+            d["status"], d["checked"] = "active", day
+        elif d["status"] in ("active", "restricted") and no >= 2 and no > yes:
+            d["status"] = "unconfirmed"
+
+
+def add_stale(data, today):
+    """Hand-entered Ready / Card only deals nobody has confirmed in STALE_DAYS get "stale": true.
+    The page then shows them as Untested ("Worth a try")."""
+    limit = (dt.date.fromisoformat(today) - dt.timedelta(days=STALE_DAYS)).isoformat()
+    for d in data["deals"]:
+        if d["status"] in ("active", "restricted") and d.get("found", "manual") == "manual" \
+                and (d.get("checked") or "") < limit:
+            d["stale"] = True
+
+
+def fill(html, marker, text, what):
+    if marker not in html:
+        raise SystemExit(f"BUILD FAILED: template.html has no {marker} marker ({what}). The page was not changed.")
+    return html.replace(marker, text, 1)
+
+
+def build(data_path, out, template=ROOT / "template.html", votes=None, keep_avoid=False,
+          today=None, min_live=MIN_LIVE, min_kb=MIN_KB):
+    today = today or dt.date.today().isoformat()
+    data = json.loads(Path(data_path).read_text(encoding="utf-8"))
+    data.pop("pageLog", None)                     # the scraper's own notes, not for the page
     # "avoid" entries are notes to yourself (fake codes, company-only rate numbers).
     # They stay in deals.json so the scraper won't re-add them, but the public page leaves them out.
-    if not args.keep_avoid:
+    if not keep_avoid:
         data["deals"] = [d for d in data["deals"] if d["status"] != "avoid"]
+    for d in data["deals"]:                       # the scraper's undo notes, not for the page
+        d.pop("prevStatus", None)
+    data["votes"] = clean_votes(votes, {deal_id(d) for d in data["deals"]})
+    apply_votes(data, data["votes"])
+    add_stale(data, today)
+    ids = [deal_id(d) for d in data["deals"] if d["status"] != "expired"]
+    live = sum(d["status"] not in ("expired", "avoid") for d in data["deals"])
+    if live < min_live:
+        raise SystemExit(f"BUILD FAILED: only {live} live deals (expected at least {min_live}). "
+                         "data/deals.json looks damaged. The page was not changed.")
     # Card perks for the Perks tab, kept by hand in data/perks.json.
-    perks = ROOT / "data" / "perks.json"
-    if perks.exists():
-        data["perks"] = json.loads(perks.read_text(encoding="utf-8"))
-        data["perks"].pop("_help", None)
-    progs = ROOT / "data" / "programs.json"
-    if progs.exists():
-        data["programs"] = json.loads(progs.read_text(encoding="utf-8"))
-        data["programs"].pop("_help", None)
+    for name in ("perks", "programs"):
+        extra = Path(data_path).parent / f"{name}.json"
+        if extra.exists():
+            data[name] = json.loads(extra.read_text(encoding="utf-8"))
+            data[name].pop("_help", None)
     add_simplified(data)
     add_cats(data)
-    html = (ROOT / "template.html").read_text(encoding="utf-8")
+    html = Path(template).read_text(encoding="utf-8")
 
     # Interface words: copy the 繁體 block and convert it to 简体.
-    hant = re.search(r"/\*HANT\*/(.*?)/\*END_HANT\*/", html, re.S).group(1)
-    html = html.replace("/*__HANS__*/{}", t2s(hant), 1)
+    hant = re.search(r"/\*HANT\*/(.*?)/\*END_HANT\*/", html, re.S)
+    if not hant:
+        raise SystemExit("BUILD FAILED: template.html has no /*HANT*/ ... /*END_HANT*/ block (the 繁體 words). "
+                         "The page was not changed.")
+    html = fill(html, "/*__HANS__*/{}", t2s(hant.group(1)), "where the 简体 words go")
 
     # "</" inside a JSON string would close the <script> tag early.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    html = html.replace("/*__DATA__*/null", payload, 1)
+    html = fill(html, "/*__DATA__*/null", payload, "where the deals go")
+    kb = len(html.encode("utf-8")) // 1024
+    if kb < min_kb:
+        raise SystemExit(f"BUILD FAILED: the page came out at {kb} KB (expected at least {min_kb} KB). "
+                         "The page was not changed.")
 
-    out = Path(args.out)
+    out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
+    # Ids of every deal that is not expired, for the vote service to check votes against.
+    (out.parent / "ids.json").write_text(json.dumps(ids, ensure_ascii=False), encoding="utf-8")
     # Home-screen icon and app name for "Add to Home Screen".
     shutil.copytree(ROOT / "icons", out.parent / "icons", dirs_exist_ok=True)
     manifest = {
@@ -125,8 +207,19 @@ def main():
         "icons": [{"src": f"icons/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": "any maskable"} for n in (192, 512)],
     }
     (out.parent / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
-    live = sum(d["status"] not in ("expired", "avoid") for d in data["deals"])
-    print(f"Built {out} ({len(data['deals'])} deals, {live} not expired, {len(html) // 1024} KB)")
+    stale = sum(bool(d.get("stale")) for d in data["deals"])
+    print(f"Built {out} ({len(data['deals'])} deals, {live} not expired, {stale} need re-checking, "
+          f"{len(data['votes'])} with votes, {kb} KB)")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data", default=ROOT / "data" / "deals.json")
+    ap.add_argument("--out", default=ROOT / "public" / "index.html")
+    ap.add_argument("--keep-avoid", action="store_true", help='also show "avoid" entries (corporate numbers, fake codes)')
+    ap.add_argument("--no-votes", action="store_true", help="don't read the votes from the live site")
+    args = ap.parse_args()
+    build(args.data, args.out, votes={} if args.no_votes else fetch_votes(), keep_avoid=args.keep_avoid)
 
 
 if __name__ == "__main__":

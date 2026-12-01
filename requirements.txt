@@ -1,3 +1,5 @@
-requests>=2.31
-beautifulsoup4>=4.12
-opencc-python-reimplemented>=0.1.7
+# Exact versions, so an update on GitHub behaves the same as on your computer.
+requests==2.34.2
+beautifulsoup4==4.15.0
+opencc-python-reimplemented==0.1.7
+pytest==9.1.1

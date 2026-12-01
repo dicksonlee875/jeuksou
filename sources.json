@@ -1,25 +1,19 @@
 {
-  "_help": "Pages the scraper reads. 'site' = one site per page. 'sites' = a page that lists several shops: each key is a site, each value is words that name it on the page. 'cat' is the category new codes get. Add a page by copying a block. Site keys must exist in data/deals.json -> sites.",
+  "_help": "Pages the scraper reads. 'site' = one site per page. 'sites' = a page that lists several shops: each key is a site, each value is words that name it on the page (a key that starts with _ means: ignore that shop's codes). 'cat' is the category new codes get. Optional: 'official': true for the shop's or bank's own page, and 'region' (hk, sg, uk, eu, us, jp, kr, tw) for where the page is written for; 'us' pages read 05/01/2027 as 1 May, every other page reads it as 5 January. 'card': the card every code on the page needs (a bank's own page). Add a page by copying a block. Site keys must exist in data/deals.json -> sites. Codes from a page you delete here are marked expired on the next run.",
   "pages": [
     {
       "url": "https://hk.trip.com/guide/en/trip.com-promo-code-hk.html",
       "site": "trip",
-      "cat": "Hotels"
+      "cat": "Hotels",
+      "official": true,
+      "region": "hk"
     },
     {
-      "url": "https://www.travelclassroom.net/2016/12/klook.html",
-      "site": "klook",
-      "cat": "Activities"
-    },
-    {
-      "url": "https://www.travelclassroom.net/eng/hotelscom-coupon.html",
-      "site": "hotelscom",
-      "cat": "Hotels"
-    },
-    {
-      "url": "https://www.travelclassroom.net/eng/agoda-discount-code.html",
-      "site": "agoda",
-      "cat": "Hotels"
+      "url": "https://hk.trip.com/blog/trip-com-promo-code/",
+      "site": "trip",
+      "cat": "Hotels",
+      "region": "hk",
+      "official": true
     },
     {
       "url": "https://www.hk01.com/article/930574",
@@ -29,7 +23,8 @@
     {
       "url": "https://www.sicilybycar.it/en/promo/sbcpalermofc",
       "site": "sbc",
-      "cat": "Car rental"
+      "cat": "Car rental",
+      "official": true
     },
     {
       "url": "https://dealhack.com/coupons/kiwicom",
@@ -220,11 +215,6 @@
       "cat": "Food & rides"
     },
     {
-      "url": "https://dealhack.com/coupons/doordash",
-      "site": "doordash",
-      "cat": "Food & rides"
-    },
-    {
       "url": "https://dealhack.com/coupons/getyourguide",
       "site": "getyourguide",
       "cat": "Activities"
@@ -281,8 +271,15 @@
         ],
         "hotelscom": [
           "hotels.com"
+        ],
+        "_other": [
+          "royal caribbean",
+          "皇家加勒比"
         ]
-      }
+      },
+      "official": true,
+      "region": "hk",
+      "card": "HSBC"
     },
     {
       "url": "https://dealhack.com/coupons/priceline",
@@ -340,49 +337,9 @@
       "cat": "Shopping"
     },
     {
-      "url": "https://dealhack.com/coupons/walmart",
-      "site": "walmart",
-      "cat": "Shopping"
-    },
-    {
-      "url": "https://dealhack.com/coupons/target",
-      "site": "target",
-      "cat": "Shopping"
-    },
-    {
-      "url": "https://dealhack.com/coupons/best-buy",
-      "site": "bestbuy",
-      "cat": "Shopping"
-    },
-    {
-      "url": "https://dealhack.com/coupons/macys",
-      "site": "macys",
-      "cat": "Shopping"
-    },
-    {
       "url": "https://dealhack.com/coupons/just-eat",
       "site": "justeat",
       "cat": "Food & rides"
-    },
-    {
-      "url": "https://dealhack.com/coupons/grubhub",
-      "site": "grubhub",
-      "cat": "Food & rides"
-    },
-    {
-      "url": "https://dealhack.com/coupons/instacart",
-      "site": "instacart",
-      "cat": "Food & rides"
-    },
-    {
-      "url": "https://dealhack.com/coupons/stubhub",
-      "site": "stubhub",
-      "cat": "Activities"
-    },
-    {
-      "url": "https://dealhack.com/coupons/seatgeek",
-      "site": "seatgeek",
-      "cat": "Activities"
     },
     {
       "url": "https://dealhack.com/coupons/ca.hotels.com",
@@ -408,6 +365,166 @@
       "url": "https://dealhack.com/coupons/yesstyle",
       "site": "yesstyle",
       "cat": "Shopping"
+    },
+    {
+      "url": "https://www.expedia.com.hk/lp/b/coupons",
+      "site": "expedia",
+      "cat": "Hotels",
+      "region": "hk",
+      "official": true
+    },
+    {
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-travel-special/travel-offers/offers/",
+      "sites": {
+        "trip": [
+          "trip.com"
+        ],
+        "cathay": [
+          "cathay",
+          "國泰"
+        ],
+        "hkexpress": [
+          "hk express",
+          "hkexpress",
+          "香港快運"
+        ],
+        "_other": [
+          "royal caribbean",
+          "皇家加勒比"
+        ]
+      },
+      "cat": "Flights",
+      "region": "hk",
+      "official": true,
+      "card": "HSBC"
+    },
+    {
+      "url": "https://www.americanexpress.com/hk/en/benefits/shopping/offers/travel/hotels-com.html",
+      "site": "hotelscom",
+      "cat": "Hotels",
+      "region": "hk",
+      "official": true,
+      "card": "Amex"
+    },
+    {
+      "url": "https://www.hk01.com/article/917518",
+      "sites": {
+        "trip": [
+          "trip.com"
+        ],
+        "agoda": [
+          "agoda"
+        ],
+        "klook": [
+          "klook"
+        ],
+        "booking": [
+          "booking.com"
+        ]
+      },
+      "cat": "Hotels",
+      "region": "hk"
+    },
+    {
+      "url": "https://www.hk01.com/article/919069",
+      "site": "trip",
+      "cat": "Hotels",
+      "region": "hk"
+    },
+    {
+      "url": "https://www.moneyhero.com.hk/zh/credit-card/blog/travel-promo-code",
+      "sites": {
+        "expedia": [
+          "expedia"
+        ],
+        "trip": [
+          "trip.com"
+        ],
+        "hotelscom": [
+          "hotels.com"
+        ]
+      },
+      "cat": "Hotels",
+      "region": "hk"
+    },
+    {
+      "url": "https://www.funliday.com/hk/coupons/trip",
+      "site": "trip",
+      "cat": "Hotels",
+      "region": "hk"
+    },
+    {
+      "url": "https://www.funliday.com/hk/coupons/klook",
+      "site": "klook",
+      "cat": "Activities",
+      "region": "hk"
+    },
+    {
+      "url": "https://www.funliday.com/hk/coupons/kkday",
+      "site": "kkday",
+      "cat": "Activities",
+      "region": "hk"
+    },
+    {
+      "url": "https://www.grab.com/sg/campaign/grab-promo-codes/",
+      "site": "grab",
+      "cat": "Food & rides",
+      "region": "sg",
+      "official": true
+    },
+    {
+      "url": "https://global.oliveyoung.com/event/planning?plndpNo=2964",
+      "site": "oliveyoung",
+      "cat": "Shopping",
+      "region": "kr",
+      "official": true
+    },
+    {
+      "url": "https://www.airalo.com/campaign/visitjapan15",
+      "site": "airalo",
+      "cat": "Travel extras",
+      "region": "jp",
+      "official": true
+    },
+    {
+      "url": "https://www.airalo.com/m/features/airalo-discounts-deals/",
+      "site": "airalo",
+      "cat": "Travel extras",
+      "region": "us",
+      "official": true
+    },
+    {
+      "url": "https://awardwallet.com/news/airalo-discount-code/",
+      "site": "airalo",
+      "cat": "Travel extras",
+      "region": "us"
+    },
+    {
+      "url": "https://www.omio.co.uk/offers",
+      "site": "omio",
+      "cat": "Travel extras",
+      "region": "eu",
+      "official": true
+    },
+    {
+      "url": "https://uk.trip.com/hot/articles/trip.com-promo-code.html",
+      "site": "trip",
+      "cat": "Hotels",
+      "region": "uk",
+      "official": true
+    },
+    {
+      "url": "https://www.moneysavingexpert.com/deals/trip",
+      "site": "trip",
+      "cat": "Travel extras",
+      "region": "uk"
+    },
+    {
+      "url": "https://www.amtrak.com/see-new-york-and-save-15-percent",
+      "site": "amtrak",
+      "cat": "Travel extras",
+      "region": "us",
+      "official": true
     }
   ]
 }
