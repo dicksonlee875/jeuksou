@@ -314,6 +314,7 @@ button.row:focus-visible { outline-offset: -3px; border-radius: 20px; }
 .pcat:not(:first-child) { border-top: 1px solid var(--line); }
 .prow { display: grid; gap: 3px; justify-items: start; padding: 10px 16px 13px; }
 .prow + .prow { border-top: 1px solid var(--line); }
+.prow .lv { font-size: 13.5px; color: var(--muted); line-height: 1.35; }
 .prow .ti { font-size: 15.5px; font-weight: 800; line-height: 1.3; }
 /* Plain outbound link: accent words, then the site in grey. Never a filled button. */
 .golink { position: relative; display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 6px; font-size: 13.5px; font-weight: 800; line-height: 20px; color: var(--accent); text-decoration: none; }
@@ -604,7 +605,7 @@ const T = {
     regionL: "Region", regionPick: "Choose a region", regGroups: ["Asia", "Europe & Americas"], nSites: n => `${n} sites`,
     best: "Best right now", ends: d => `Ends ${d}`,
     perks: "Perks", goPerk: "Go to offer", segCards: "Cards", segHotels: "Hotels", segAirlines: "Airlines",
-    tierGets: n => `${n} gets you`, linksH: "Links with", linkKind: { status: "Get status", move: "Move points", match: "Status match" }, nTiers: n => `${n} tiers`, visit: n => `Visit ${n}`, tierCol: "Tier", yes: "Yes", no: "No", getStatus: "Get status", moveOut: "Move points to", moveIn: "Move points in from", toCol: "Partner", fromCol: "From", rateCol: "60,000 pts", bothWays: "Both ways", allBen: "All benefits", movePts: "Move points", swipe: "Swipe", placeH: "Where is your card from?", placeL: "Card from", mapH: "Airline tier you need", airlineCol: "Airline", nPerks: n => `${n} ${n === 1 ? "perk" : "perks"}`,
+    tierGets: n => `${n} gets you`, linksH: "Links with", linkKind: { status: "Get status", move: "Move points", match: "Status match" }, nTiers: n => `${n} tiers`, visit: n => `Visit ${n}`, tierCol: "Tier", yes: "Yes", no: "No", getStatus: "Get status", moveOut: "Move points to", moveIn: "Move points in from", toCol: "Partner", fromCol: "From", rateCol: "60,000 pts", bothWays: "Both ways", allBen: "All benefits", movePts: "Move points", swipe: "Swipe", placeH: "Where is your card from?", placeL: "Card from", mapH: "Airline tier you need", loungeH: "Airport lounges by card", bankPage: "Bank page", airlineCol: "Airline", nPerks: n => `${n} ${n === 1 ? "perk" : "perks"}`,
     perkCats: { "Hotels": "Hotels", "Car rental": "Car rental", "Lounges": "Airport lounges", "Dining": "Dining", "Shopping": "Shopping", "Other": "Other perks" },
     termsBody: [
       ["What Jeuksou is", "Jeuksou is a free list of promo codes and deals found on public web pages. An automatic script reads those pages every 3 days, so a code can stop working before the next update."],
@@ -654,7 +655,7 @@ const T = {
     regionL: "地區", regionPick: "選擇地區", regGroups: ["亞洲", "歐美"], nSites: n => `${n} 個網站`,
     best: "現時最抵", ends: d => `${d}截止`,
     perks: "禮遇", goPerk: "前往優惠", segCards: "信用卡", segHotels: "酒店", segAirlines: "航空",
-    tierGets: n => `${n} 的禮遇`, linksH: "連繫", linkKind: { status: "取得會籍", move: "轉換積分", match: "會籍配對" }, nTiers: n => `${n} 個級別`, visit: n => `前往 ${n}`, tierCol: "級別", yes: "有", no: "沒有", getStatus: "取得會籍", moveOut: "積分可轉至", moveIn: "可轉入的積分", toCol: "夥伴", fromCol: "來自", rateCol: "60,000 積分", bothWays: "可雙向", allBen: "全部禮遇", movePts: "轉換積分", swipe: "向左滑", placeH: "你的卡在哪裡發行？", placeL: "發卡地區", mapH: "所需航空公司級別", airlineCol: "航空公司", nPerks: n => `${n} 項禮遇`,
+    tierGets: n => `${n} 的禮遇`, linksH: "連繫", linkKind: { status: "取得會籍", move: "轉換積分", match: "會籍配對" }, nTiers: n => `${n} 個級別`, visit: n => `前往 ${n}`, tierCol: "級別", yes: "有", no: "沒有", getStatus: "取得會籍", moveOut: "積分可轉至", moveIn: "可轉入的積分", toCol: "夥伴", fromCol: "來自", rateCol: "60,000 積分", bothWays: "可雙向", allBen: "全部禮遇", movePts: "轉換積分", swipe: "向左滑", placeH: "你的卡在哪裡發行？", placeL: "發卡地區", mapH: "所需航空公司級別", loungeH: "各信用卡的機場貴賓室", bankPage: "銀行網頁", airlineCol: "航空公司", nPerks: n => `${n} 項禮遇`,
     perkCats: { "Hotels": "酒店", "Car rental": "租車", "Lounges": "機場貴賓室", "Dining": "餐飲", "Shopping": "購物", "Other": "其他禮遇" },
     termsBody: [
       ["著數碼是甚麼", "著數碼是一個免費的優惠碼及優惠列表，資料來自公開網頁。自動程式每 3 日讀取這些網頁一次，因此優惠碼可能在下次更新前已失效。"],
@@ -1099,7 +1100,15 @@ function renderCardPerks() {
   const links = p => p.links ? `<span class="golinks">${p.links.map(l => goLink(l.url, l.name, false)).join("")}<span class="dom">${esc(host(p.links[0].url))}</span></span>` : p.url ? goLink(p.url, t.goPerk) : "";
   $("#perk-list").innerHTML = `<div class="pname"><h3>${esc(cardName(c))}</h3><span class="cnt">${t.nPerks(c.perks.length)}</span></div><div class="panel">`
     + order.map(cat => [cat, c.perks.filter(p => catOf(p) === cat)]).filter(x => x[1].length).map(([cat, ps]) =>
-      `<h4 class="pcat">${esc(t.perkCats[cat])}</h4>` + ps.map(p => `<div class="prow"><span class="ti">${esc(tx(p, "title"))}</span>${links(p)}</div>`).join("")).join("") + `</div>`;
+      `<h4 class="pcat">${esc(t.perkCats[cat])}</h4>` + ps.map(p => `<div class="prow"><span class="ti">${esc(tx(p, "title"))}</span>${links(p)}</div>`).join("")).join("") + `</div>`
+    + loungeList();
+}
+// Which Hong Kong credit cards give airport lounge visits, from each bank's own page. Shown for Hong Kong cards only.
+function loungeList() {
+  const t = L(), rows = state.place === "hk" && PERKS.lounges ? PERKS.lounges.cards : [];
+  if (!rows.length) return "";
+  return `<div class="pname"><h3>${t.loungeH}</h3><span class="cnt">${t.checked(fmtS(PERKS.lounges.checked))}</span></div><div class="panel">`
+    + rows.map(c => `<div class="prow"><span class="ti">${esc(tx(c, "card"))}</span><span class="lv">${esc(c.lounge)} · ${esc(tx(c, "visits"))}</span>${goLink(c.url, t.bankPage)}</div>`).join("") + `</div>`;
 }
 
 function render() {

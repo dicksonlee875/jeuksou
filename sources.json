@@ -525,6 +525,892 @@
       "cat": "Travel extras",
       "region": "us",
       "official": true
+    },
+    {
+      "url": "https://www.lalamove.com/zh-hk/lalamove-promo-code",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "lalamove",
+      "official": true
+    },
+    {
+      "url": "https://www.cathaypacific.com/cx/zh_HK/offers/current/202611_ubertaxi_airportoffer.html",
+      "cat": "Food & rides",
+      "region": "hk",
+      "sites": {
+        "uber": [
+          "Uber"
+        ],
+        "cathay": [
+          "Cathay Pacific"
+        ]
+      },
+      "official": true
+    },
+    {
+      "url": "https://www.uber.com/zh-HK/blog/dbs-x-uber-promotions",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "uber",
+      "official": true
+    },
+    {
+      "url": "https://www.uber.com/hk/en/blog/keepdoinghk-tnc/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "uber",
+      "official": true
+    },
+    {
+      "url": "https://daydayplay.hk/uber-promo-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "uber"
+    },
+    {
+      "url": "https://www.finance01.com/uber-promo-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "uber"
+    },
+    {
+      "url": "https://www.moneyhk101.com/lalamove-promo-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "lalamove"
+    },
+    {
+      "url": "https://www.moneyhero.com.hk/zh/credit-card/blog/uber-優惠碼-迎新-信用卡優惠",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "uber"
+    },
+    {
+      "url": "https://flyformiles.hk/113560/%E3%80%90uber%E5%84%AA%E6%83%A0%E3%80%91%E4%B8%AD%E7%A7%8B%E8%B3%9E%E6%9C%88%E6%9C%80%E5%95%B1%E7%94%A8%EF%BC%81%E5%84%AA%E6%83%A0%E7%A2%BC%EF%BC%9Akeepdoing%EF%BC%8C%E6%8B%8E%E9%AB%98%E9%81%94hk100",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "uber"
+    },
+    {
+      "url": "https://www.mrmiles.hk/lalamove-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "lalamove"
+    },
+    {
+      "url": "https://lifestyle.jengdim.com/smart-living/uber-promo-code-list/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "uber"
+    },
+    {
+      "url": "https://www.foodpanda.hk/zh/contents/deals?r=1",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "foodpanda",
+      "official": true
+    },
+    {
+      "url": "https://daydayplay.hk/foodpanda-promo-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "foodpanda"
+    },
+    {
+      "url": "https://daydayplay.hk/keeta-promo-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "keeta"
+    },
+    {
+      "url": "https://www.finance01.com/foodpanda-deal/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "foodpanda"
+    },
+    {
+      "url": "https://ufood.com.hk/restaurant/news/detail/20042195/Keeta%E5%84%AA%E6%83%A0%E7%A2%BC-%E6%96%B0%E7%94%A8%E6%88%B6%E5%84%AA%E6%83%A0%E7%A2%BC-%E5%A4%96%E8%B3%A3%E5%84%AA%E6%83%A0-%E6%8A%98%E6%89%A3%E7%A2%BC-%E5%84%AA%E6%83%A0%E5%88%B8",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "keeta"
+    },
+    {
+      "url": "https://ufood.com.hk/restaurant/news/detail/20039667/foodpanda%E5%84%AA%E6%83%A0%E7%A2%BC-%E6%96%B0%E7%94%A8%E6%88%B6%E5%84%AA%E6%83%A0%E7%A2%BC-%E5%A4%96%E8%B3%A3%E8%87%AA%E5%8F%96%E5%84%AA%E6%83%A0-%E5%A4%96%E9%80%81%E5%84%AA%E6%83%A0-%E6%96%B0%E9%A4%90%E5%BB%B3%E6%8A%98%E6%89%A3",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "foodpanda"
+    },
+    {
+      "url": "https://follow-your-coeur.com/keeta-promo-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "keeta"
+    },
+    {
+      "url": "https://miss-card.com/foodpanda-%e4%bf%a1%e7%94%a8%e5%8d%a1/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "foodpanda"
+    },
+    {
+      "url": "https://www.moneyhk101.com/openrice-promo-code/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "openrice"
+    },
+    {
+      "url": "https://www.openrice.com/info/booking/menu/code_tc2.html",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "openrice",
+      "official": true
+    },
+    {
+      "url": "https://www.openrice.com/info/travel/master_tc.html",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "openrice",
+      "official": true
+    },
+    {
+      "url": "https://mox.com/promotions/order-keeta-with-mox/",
+      "cat": "Food & rides",
+      "region": "hk",
+      "site": "keeta",
+      "official": true
+    },
+    {
+      "url": "https://flights.cathaypacific.com/zh_HK/offers/hsbc-offer.html",
+      "cat": "Flights",
+      "region": "hk",
+      "site": "cathay",
+      "official": true
+    },
+    {
+      "url": "https://flights.cathaypacific.com/zh_HK/offers/family-premium-pass.from-hong-kong.html",
+      "cat": "Flights",
+      "region": "hk",
+      "site": "cathay",
+      "official": true
+    },
+    {
+      "url": "https://flights.cathaypacific.com/zh_HK/offers/student-fare.html",
+      "cat": "Flights",
+      "region": "hk",
+      "site": "cathay",
+      "official": true
+    },
+    {
+      "url": "https://flights.cathaypacific.com/zh_HK/offers/domestic-helper-flight-offer.html",
+      "cat": "Flights",
+      "region": "hk",
+      "site": "cathay",
+      "official": true
+    },
+    {
+      "url": "https://www.hkexpress.com/Plan/Special-Offers/Promotions/hsbc_flashsale_20260910",
+      "cat": "Flights",
+      "region": "hk",
+      "site": "hkexpress",
+      "official": true
+    },
+    {
+      "url": "https://www.meethk.com/165711/",
+      "cat": "Flights",
+      "region": "hk",
+      "sites": {
+        "hkexpress": [
+          "HK Express"
+        ],
+        "cathay": [
+          "Cathay Pacific"
+        ],
+        "singapore": [
+          "Singapore Airlines"
+        ]
+      }
+    },
+    {
+      "url": "https://dealy.hk/shop/hk-express",
+      "cat": "Flights",
+      "region": "hk",
+      "site": "hkexpress"
+    },
+    {
+      "url": "https://dealy.hk/shop/cathay-pacific",
+      "cat": "Flights",
+      "region": "hk",
+      "site": "cathay"
+    },
+    {
+      "url": "https://dealy.hk/category/flights",
+      "cat": "Flights",
+      "region": "hk",
+      "sites": {
+        "cathay": [
+          "Cathay Pacific"
+        ],
+        "hkexpress": [
+          "HK Express"
+        ]
+      }
+    },
+    {
+      "url": "https://hk.trip.com/blog/機票信用卡/",
+      "cat": "Car rental",
+      "region": "hk",
+      "site": "trip",
+      "official": true
+    },
+    {
+      "url": "https://miss-card.com/%E4%BF%A1%E7%94%A8%E5%8D%A1%E6%A9%9F%E7%A5%A8%E5%84%AA%E6%83%A0/",
+      "cat": "Car rental",
+      "region": "hk",
+      "sites": {
+        "trip": [
+          "Trip.com"
+        ],
+        "expedia": [
+          "Expedia"
+        ]
+      }
+    },
+    {
+      "url": "https://www.skyscanner.com.hk/flights/advice/flight-deals-for-hong-kong-departures",
+      "cat": "Flights",
+      "region": "hk",
+      "sites": {
+        "cathay": [
+          "Cathay Pacific"
+        ],
+        "hkexpress": [
+          "HK Express"
+        ],
+        "skyscanner": [
+          "Skyscanner"
+        ]
+      }
+    },
+    {
+      "url": "https://hk.trip.com/blog/paymentsale/",
+      "cat": "Car rental",
+      "region": "hk",
+      "site": "trip",
+      "official": true
+    },
+    {
+      "url": "https://hk.trip.com/w/hsbc-premiermastercard-en",
+      "cat": "Car rental",
+      "region": "hk",
+      "site": "trip",
+      "official": true
+    },
+    {
+      "url": "https://zh.hotels.com/lp/b/mastercardyrohk",
+      "cat": "Hotels",
+      "region": "hk",
+      "site": "hotelscom",
+      "official": true
+    },
+    {
+      "url": "https://www.hoteldig.com/zh-hk/hotels-com-coupon-code-promotion-code/",
+      "cat": "Hotels",
+      "region": "hk",
+      "site": "hotelscom"
+    },
+    {
+      "url": "https://www.hoteldig.com/zh-hk/agoda-booking-hotels-coupon-code/",
+      "cat": "Hotels",
+      "region": "hk",
+      "sites": {
+        "hotelscom": [
+          "Hotels.com"
+        ],
+        "trip": [
+          "Trip.com"
+        ],
+        "agoda": [
+          "Agoda"
+        ],
+        "booking": [
+          "Booking.com"
+        ]
+      }
+    },
+    {
+      "url": "https://www.funliday.com/posts/agoda-coupon-list-2026/",
+      "cat": "Hotels",
+      "region": "hk",
+      "site": "agoda"
+    },
+    {
+      "url": "https://dealy.hk/shop/mannings",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "mannings"
+    },
+    {
+      "url": "https://dealy.hk/shop/strawberrynet-hk",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "strawberrynet"
+    },
+    {
+      "url": "https://dealy.hk/category/personal-care",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "mentholatum": [
+          "Mentholatum HK",
+          "曼秀雷敦"
+        ],
+        "elemis": [
+          "ELEMIS HK",
+          "ELEMIS 香港"
+        ],
+        "lookfantastic": [
+          "LOOKFANTASTIC HK",
+          "LOOKFANTASTIC 香港"
+        ],
+        "sephora": [
+          "Sephora HK",
+          "Sephora 香港"
+        ],
+        "watsons": [
+          "Watsons"
+        ],
+        "iherb": [
+          "iHerb"
+        ],
+        "myprotein": [
+          "Myprotein HK",
+          "Myprotein 香港"
+        ]
+      }
+    },
+    {
+      "url": "https://daydayplay.hk/strawberrynet-promo-code/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "strawberrynet"
+    },
+    {
+      "url": "https://www.bowtie.com.hk/gh/%E9%9B%9911-strawberrynet%E5%84%AA%E6%83%A0.md",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "strawberrynet"
+    },
+    {
+      "url": "https://www.hk01.com/食玩買/60257818/lookfantastic-hk攻略-promocode-最新優惠入手香水-美妝品",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "lookfantastic"
+    },
+    {
+      "url": "https://sephora.hk/terms",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "sephora",
+      "official": true
+    },
+    {
+      "url": "https://www.yohohongkong.com/promotion/990-友和YOHO-X-萬事達卡專享優惠",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "yoho",
+      "official": true
+    },
+    {
+      "url": "https://mentholatum.com.hk",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "mentholatum",
+      "official": true
+    },
+    {
+      "url": "https://www.esteelauder.com.hk/en-hk/vipweekrn",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "esteelauder",
+      "official": true
+    },
+    {
+      "url": "https://www.bobbibrown.com.hk/en-hk/privilege-offer",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "bobbibrown",
+      "official": true
+    },
+    {
+      "url": "https://www.myprotein.com.hk/c/about-us/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "myprotein",
+      "official": true
+    },
+    {
+      "url": "https://jetsostation.com/mannings-discount-20261128/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "mannings"
+    },
+    {
+      "url": "https://www.fortress.com.hk/zh-hk/promotion/double12",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "fortress",
+      "official": true
+    },
+    {
+      "url": "https://www.samsung.com/hk/apps/samsung-wallet/offers/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "samsung",
+      "official": true
+    },
+    {
+      "url": "https://www.samsung.com/hk/offer/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "samsung",
+      "official": true
+    },
+    {
+      "url": "https://jetsohubhk.com/samsung%E5%84%AA%E6%83%A0%E7%A2%BC/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "samsung"
+    },
+    {
+      "url": "https://gadgetmemo.com/samsung-%E5%84%AA%E6%83%A0%E7%A2%BC/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "samsung"
+    },
+    {
+      "url": "https://www.yohohongkong.com/zh-hk/promotion/3069",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "yoho",
+      "official": true
+    },
+    {
+      "url": "https://www.yohohongkong.com/en-us/promotion/2240-%E5%8F%8B%E5%92%8CYOHO-X-AlipayHK-%E5%84%AA%E6%83%A0",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "yoho",
+      "official": true
+    },
+    {
+      "url": "https://www.broadwaylifestyle.com/hk_tc/home",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "broadway",
+      "official": true
+    },
+    {
+      "url": "https://dealy.hk/shop/yoho",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "yoho": [
+          "YOHO",
+          "友和 YOHO"
+        ],
+        "broadway": [
+          "Broadway",
+          "百老滙"
+        ],
+        "wilson": [
+          "Wilson Communications",
+          "衛訊 Wilson"
+        ],
+        "samsung": [
+          "Samsung Hong Kong",
+          "Samsung 香港"
+        ],
+        "casetify": [
+          "CASETiFY"
+        ],
+        "fortress": [
+          "Fortress",
+          "豐澤"
+        ]
+      }
+    },
+    {
+      "url": "https://dealy.hk/category/home-appliances",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "fortress": [
+          "Fortress",
+          "豐澤"
+        ],
+        "wilson": [
+          "Wilson Communications",
+          "衛訊 Wilson"
+        ],
+        "broadway": [
+          "Broadway",
+          "百老滙"
+        ],
+        "yoho": [
+          "YOHO",
+          "友和 YOHO"
+        ],
+        "samsung": [
+          "Samsung Hong Kong",
+          "Samsung 香港"
+        ],
+        "dyson": [
+          "Dyson"
+        ]
+      }
+    },
+    {
+      "url": "https://zero-xpay.com/en/2026-%E5%93%81%E7%89%8C%E5%84%AA%E6%83%A0%E7%A2%BC-%E6%8A%98%E6%89%A3%E5%88%B8%EF%BD%9C%E5%8F%8B%E5%92%8Cyoho%E3%80%81zalora%E3%80%81%E8%98%87%E5%AF%A7suning%E3%80%81%E8%8F%AF%E7%82%BAhuawei%E3%80%816/",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "yoho": [
+          "YOHO",
+          "友和 YOHO"
+        ],
+        "zalora": [
+          "Zalora"
+        ],
+        "charleskeith": [
+          "Charles & Keith"
+        ]
+      }
+    },
+    {
+      "url": "https://www.moneyhk101.com/double11-fortress/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "fortress"
+    },
+    {
+      "url": "https://www.elecboy.com.hk/en",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "elecboy",
+      "official": true
+    },
+    {
+      "url": "https://dealy.hk/shop",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "stylevana": [
+          "Stylevana"
+        ],
+        "endclothing": [
+          "END. Clothing"
+        ],
+        "strawberrynet": [
+          "Strawberrynet",
+          "草莓網"
+        ],
+        "sephora": [
+          "Sephora HK",
+          "Sephora 香港"
+        ],
+        "lookfantastic": [
+          "LOOKFANTASTIC HK",
+          "LOOKFANTASTIC 香港"
+        ],
+        "casetify": [
+          "CASETiFY"
+        ],
+        "netaporter": [
+          "NET-A-PORTER"
+        ],
+        "myprotein": [
+          "Myprotein HK",
+          "Myprotein 香港"
+        ],
+        "catalog": [
+          "Catalog"
+        ],
+        "ugg": [
+          "UGG HK",
+          "UGG 香港"
+        ]
+      }
+    },
+    {
+      "url": "https://www.easyishare.com/blog/2024/shopping-discounts/stylevana-promo-code/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "stylevana"
+    },
+    {
+      "url": "https://www.bowtie.com.hk/gh/%E9%9B%9911-sephora%E5%84%AA%E6%83%A0.md",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "sephora"
+    },
+    {
+      "url": "https://www.bowtie.com.hk/gh/%E9%9B%9911-lookfantastic%E5%84%AA%E6%83%A0.md",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "lookfantastic"
+    },
+    {
+      "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/60411242/black-friday%E9%BB%91%E4%BA%942026-30-%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%BA%94%E5%84%AA%E6%83%A0-iherb-farfetch-ugg",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "iherb": [
+          "iHerb"
+        ],
+        "casetify": [
+          "CASETiFY"
+        ],
+        "currentbody": [
+          "CurrentBody HK",
+          "CurrentBody 香港"
+        ],
+        "catalog": [
+          "Catalog"
+        ],
+        "ugg": [
+          "UGG HK",
+          "UGG 香港"
+        ],
+        "lookfantastic": [
+          "LOOKFANTASTIC HK",
+          "LOOKFANTASTIC 香港"
+        ],
+        "watsons": [
+          "Watsons"
+        ]
+      }
+    },
+    {
+      "url": "https://www.moneyhk101.com/double11-sephora/",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "sephora": [
+          "Sephora HK",
+          "Sephora 香港"
+        ],
+        "iherb": [
+          "iHerb"
+        ]
+      }
+    },
+    {
+      "url": "https://www.shopback.com.hk/stylevana",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "stylevana"
+    },
+    {
+      "url": "https://unlockgames.org/deals/stylevana-hk",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "stylevana"
+    },
+    {
+      "url": "https://www.hk01.com/穿搭筆記/60389743/net-a-porter-網購-優惠低至3折-7大必買名牌手袋-太陽眼鏡-鞋",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "netaporter"
+    },
+    {
+      "url": "https://gocdkeys.com/discount-codes/eneba",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "eneba"
+    },
+    {
+      "url": "https://www.yohohongkong.com/zh-hk/post/1289",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "yoho",
+      "official": true
+    },
+    {
+      "url": "https://www.yohohongkong.com/zh-hk/promotion/990",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "yoho",
+      "official": true
+    },
+    {
+      "url": "https://www.yohohongkong.com/zh-hk/promotion/2240",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "yoho",
+      "official": true
+    },
+    {
+      "url": "https://www.hk01.com/%E9%A3%9F%E7%8E%A9%E8%B2%B7/921513/iherb-%E5%B1%88%E8%87%A3%E6%B0%8F-dyson%E7%B6%B2%E5%BA%97%E6%8A%98%E6%89%A32026-6%E6%9C%88%E5%84%AA%E6%83%A0-hk01%E7%8D%A8%E5%AE%B6%E5%84%AA%E6%83%A0%E7%A2%BC",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "iherb": [
+          "iHerb"
+        ],
+        "dyson": [
+          "Dyson"
+        ],
+        "casetify": [
+          "CASETiFY"
+        ],
+        "moretickets": [
+          "MoreTickets"
+        ],
+        "charleskeith": [
+          "Charles & Keith"
+        ],
+        "crocs": [
+          "Crocs"
+        ],
+        "pns": [
+          "PARKnSHOP"
+        ],
+        "watsons": [
+          "Watsons"
+        ]
+      }
+    },
+    {
+      "url": "https://www.lookfantastic.com/c/apac/hong-kong-view-all/",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "lookfantastic",
+      "official": true
+    },
+    {
+      "url": "https://www.bowtie.com.hk/gh/%E9%9B%9911-wechat-payhk%E5%84%AA%E6%83%A0.md",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "watsons": [
+          "Watsons"
+        ],
+        "mannings": [
+          "Mannings",
+          "萬寧"
+        ],
+        "kkday": [
+          "KKday"
+        ],
+        "taobao": [
+          "Taobao"
+        ]
+      }
+    },
+    {
+      "url": "https://www.bowtie.com.hk/blog/zh/%E7%86%B1%E9%96%80%E8%A9%B1%E9%A1%8C/black-friday-%E5%84%AA%E6%83%A0/",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "iherb": [
+          "iHerb"
+        ],
+        "watsons": [
+          "Watsons"
+        ],
+        "dyson": [
+          "Dyson"
+        ],
+        "casetify": [
+          "CASETiFY"
+        ],
+        "yoho": [
+          "YOHO",
+          "友和 YOHO"
+        ],
+        "samsung": [
+          "Samsung Hong Kong",
+          "Samsung 香港"
+        ],
+        "farfetch": [
+          "Farfetch"
+        ],
+        "amazon": [
+          "Amazon"
+        ]
+      }
+    },
+    {
+      "url": "https://www.bowtie.com.hk/gh/%E9%9B%9911-zalora%E5%84%AA%E6%83%A0.md",
+      "cat": "Shopping",
+      "region": "hk",
+      "site": "zalora"
+    },
+    {
+      "url": "https://www.samsung.com/hk_en/apps/samsung-wallet/offers/",
+      "cat": "Shopping",
+      "region": "hk",
+      "sites": {
+        "samsung": [
+          "Samsung Hong Kong",
+          "Samsung 香港"
+        ],
+        "bluecross": [
+          "Blue Cross Travel Insurance",
+          "藍十字旅遊保險"
+        ]
+      },
+      "official": true
+    },
+    {
+      "url": "https://nordvpn.com/zh-hk/coupon/",
+      "cat": "Travel extras",
+      "region": "hk",
+      "site": "nordvpn",
+      "official": true
+    },
+    {
+      "url": "https://esimdb.com/hong-kong/promo-codes",
+      "cat": "Travel extras",
+      "region": "hk",
+      "sites": {
+        "airalo": [
+          "Airalo"
+        ],
+        "saily": [
+          "Saily eSIM"
+        ],
+        "nomad": [
+          "Nomad eSIM"
+        ],
+        "ubigi": [
+          "Ubigi eSIM"
+        ],
+        "holafly": [
+          "Holafly"
+        ]
+      }
+    },
+    {
+      "url": "https://www.technovice.net/post/esim-coupon-codes",
+      "cat": "Travel extras",
+      "region": "hk",
+      "sites": {
+        "saily": [
+          "Saily eSIM"
+        ],
+        "nomad": [
+          "Nomad eSIM"
+        ],
+        "holafly": [
+          "Holafly"
+        ],
+        "ubigi": [
+          "Ubigi eSIM"
+        ],
+        "airalo": [
+          "Airalo"
+        ]
+      }
     }
   ]
 }

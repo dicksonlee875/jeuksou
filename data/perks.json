@@ -1024,5 +1024,235 @@
     }
    }
   }
- ]
+ ],
+ "lounges": {
+  "checked": "2026-12-01",
+  "cards": [
+   {
+    "bank": "American Express",
+    "card": "The Platinum Card",
+    "card_zh": "美國運通白金卡",
+    "lounge": "Priority Pass, Plaza Premium",
+    "visits": "No cap stated",
+    "visits_zh": "不設上限",
+    "url": "https://www.americanexpress.com/hk/en/benefits/the-platinum-card/priority-pass.html"
+   },
+   {
+    "bank": "American Express",
+    "card": "American Express Peninsula Platinum Card",
+    "card_zh": "美國運通半島白金卡",
+    "lounge": "Priority Pass, Plaza Premium",
+    "visits": "No cap stated",
+    "visits_zh": "不設上限",
+    "url": "https://www.americanexpress.com/hk/en/benefits/the-platinum-card/priority-pass.html"
+   },
+   {
+    "bank": "American Express",
+    "card": "Centurion Card",
+    "card_zh": "美國運通Centurion卡",
+    "lounge": "Plaza Premium",
+    "visits": "Unlimited",
+    "visits_zh": "無限次",
+    "url": "https://www.americanexpress.com/en-hk/travel/plaza-network/index.html"
+   },
+   {
+    "bank": "American Express",
+    "card": "American Express Explorer Credit Card",
+    "card_zh": "美國運通Explorer信用卡",
+    "lounge": "Plaza Premium",
+    "visits": "3 a year",
+    "visits_zh": "每年 3 次",
+    "url": "https://www.americanexpress.com/en-hk/travel/plaza-network/index.html"
+   },
+   {
+    "bank": "American Express",
+    "card": "American Express Charter Card",
+    "card_zh": "美國運通Charter卡",
+    "lounge": "Plaza Premium",
+    "visits": "2 a year",
+    "visits_zh": "每年 2 次",
+    "url": "https://www.americanexpress.com/en-hk/travel/plaza-network/index.html"
+   },
+   {
+    "bank": "American Express",
+    "card": "American Express Gold Business Card",
+    "card_zh": "美國運通商務金卡",
+    "lounge": "Plaza Premium",
+    "visits": "2 a year",
+    "visits_zh": "每年 2 次",
+    "url": "https://www.americanexpress.com/en-hk/travel/plaza-network/index.html"
+   },
+   {
+    "bank": "HSBC",
+    "card": "HSBC EveryMile Credit Card",
+    "card_zh": "滙豐EveryMile信用卡",
+    "lounge": "Plaza Premium",
+    "visits": "Up to 6 a year",
+    "visits_zh": "每年最多 6 次",
+    "url": "https://www.hsbc.com.hk/credit-cards/products/everymile/"
+   },
+   {
+    "bank": "HSBC",
+    "card": "HSBC Privé Credit Card",
+    "card_zh": "滙豐Privé信用卡",
+    "lounge": "Plaza Premium",
+    "visits": "No limit stated",
+    "visits_zh": "不設上限",
+    "url": "https://www.hsbc.com.hk/credit-cards/products/prive/open-unparalleled-worlds/offers/"
+   },
+   {
+    "bank": "Citi",
+    "card": "Citi Prestige Card",
+    "card_zh": "Citi Prestige信用卡",
+    "lounge": "Priority Pass",
+    "visits": "Unlimited",
+    "visits_zh": "無限次",
+    "url": "https://www1.citibank.com.hk/english/credit-cards/prestige-card"
+   },
+   {
+    "bank": "Citi",
+    "card": "Citi PremierMiles Card",
+    "card_zh": "Citi PremierMiles信用卡",
+    "lounge": "Plaza Premium",
+    "visits": "12 a calendar year",
+    "visits_zh": "每年 12 次",
+    "url": "https://www.citibank.com.hk/english/credit-cards/premiermiles-cards"
+   },
+   {
+    "bank": "Standard Chartered",
+    "card": "Standard Chartered Cathay Mastercard - Priority Banking",
+    "card_zh": "渣打國泰Mastercard - 優先理財",
+    "lounge": "Cathay Pacific lounges",
+    "visits": "4 passes a year",
+    "visits_zh": "每年 4 張",
+    "url": "https://www.sc.com/hk/credit-cards/cathay/"
+   },
+   {
+    "bank": "Standard Chartered",
+    "card": "Standard Chartered Cathay Mastercard - Priority Private",
+    "card_zh": "渣打國泰Mastercard - 優先私人理財",
+    "lounge": "Cathay Pacific lounges",
+    "visits": "10 passes a year",
+    "visits_zh": "每年 10 張",
+    "url": "https://www.sc.com/hk/credit-cards/cathay/"
+   },
+   {
+    "bank": "Standard Chartered",
+    "card": "Standard Chartered Visa Infinite Card",
+    "card_zh": "渣打Visa Infinite信用卡",
+    "lounge": "Priority Pass",
+    "visits": "No cap stated",
+    "visits_zh": "不設上限",
+    "url": "https://www.sc.com/hk/credit-cards/terms-and-conditions/prioritypass-use-condition/"
+   },
+   {
+    "bank": "Standard Chartered",
+    "card": "Standard Chartered Priority Banking Credit Card",
+    "card_zh": "渣打優先理財信用卡",
+    "lounge": "Priority Pass",
+    "visits": "No cap stated",
+    "visits_zh": "不設上限",
+    "url": "https://www.sc.com/hk/credit-cards/terms-and-conditions/prioritypass-use-condition/"
+   },
+   {
+    "bank": "Hang Seng",
+    "card": "Hang Seng Prestige World Mastercard",
+    "card_zh": "恒生優越理財World Mastercard",
+    "lounge": "DragonPass",
+    "visits": "Up to 8 a year",
+    "visits_zh": "每年最多 8 次",
+    "url": "https://www.hangseng.com/personal/cards/products/world-mastercard/"
+   },
+   {
+    "bank": "Bank of China (Hong Kong)",
+    "card": "BOC Cheers Visa Infinite Card",
+    "card_zh": "中銀Cheers Visa Infinite卡",
+    "lounge": "Plaza Premium",
+    "visits": "2 per quarter with spend",
+    "visits_zh": "每季 2 次",
+    "url": "https://www.bochk.com/dam/boccreditcard/cheerscard_618/chi/"
+   },
+   {
+    "bank": "BEA",
+    "card": "BEA CENTENNIAL World Elite Mastercard",
+    "card_zh": "東亞銀行CENTENNIAL World Elite Mastercard",
+    "lounge": "Mastercard Travel Pass",
+    "visits": "8 a calendar year",
+    "visits_zh": "每年 8 次",
+    "url": "https://www.hkbea.com/pdf/en/credit-card/world_elite/we_tnc_en.pdf"
+   },
+   {
+    "bank": "Dah Sing",
+    "card": "Dah Sing Private Banking Visa Infinite Credit Card",
+    "card_zh": "大新私人銀行Visa Infinite信用卡",
+    "lounge": "Priority Pass",
+    "visits": "Unlimited",
+    "visits_zh": "無限次",
+    "url": "https://www.dahsing.com/html/en/credit_card/card_products/generic/visa_infinite_priority_lounge.html"
+   },
+   {
+    "bank": "Dah Sing",
+    "card": "Dah Sing VIP Banking Visa Infinite Card",
+    "card_zh": "大新VIP銀行服務Visa Infinite卡",
+    "lounge": "Priority Pass",
+    "visits": "2 a year",
+    "visits_zh": "每年 2 次",
+    "url": "https://www.dahsing.com/html/en/credit_card/card_products/generic/visa_infinite_priority_lounge.html"
+   },
+   {
+    "bank": "Dah Sing",
+    "card": "Dah Sing Visa Infinite Credit Card",
+    "card_zh": "大新Visa Infinite信用卡",
+    "lounge": "Priority Pass",
+    "visits": "2 a year with spend",
+    "visits_zh": "每年 2 次",
+    "url": "https://www.dahsing.com/html/en/credit_card/card_products/generic/visa_infinite_priority_lounge.html"
+   },
+   {
+    "bank": "Dah Sing",
+    "card": "Dah Sing United MileagePlus World Mastercard",
+    "card_zh": "大新聯合航空World萬事達卡",
+    "lounge": "United Club",
+    "visits": "1 pass a quarter",
+    "visits_zh": "每季 1 張",
+    "url": "https://www.dahsing.com/html/en/credit_card/card_products/co_brand/mileage_plus_card.html"
+   },
+   {
+    "bank": "CCB (Asia)",
+    "card": "CCB (Asia) Visa Infinite Credit Card",
+    "card_zh": "建行(亞洲) Visa Infinite信用卡",
+    "lounge": "Priority Pass",
+    "visits": "No cap stated",
+    "visits_zh": "不設上限",
+    "url": "https://www.asia.ccb.com/hk/pp/faq.pdf"
+   },
+   {
+    "bank": "ICBC (Asia)",
+    "card": "ICBC Essence Card",
+    "card_zh": "工銀Essence信用卡",
+    "lounge": "DragonPass",
+    "visits": "Unlimited",
+    "visits_zh": "無限次",
+    "url": "https://www.icbcasia.com/hk/tc/private/icbc-essence-card/default.html"
+   },
+   {
+    "bank": "China CITIC Bank International",
+    "card": "CITICdiamond UnionPay Dual Currency Credit Card",
+    "card_zh": "中信銀行(國際)CITICdiamond銀聯雙幣信用卡",
+    "lounge": "Plaza Premium",
+    "visits": "2 a year",
+    "visits_zh": "每年 2 次",
+    "url": "https://www.cncbinternational.com/citicdiamond/tc/plazapremiumlounge_tnc.pdf"
+   },
+   {
+    "bank": "Shanghai Commercial Bank",
+    "card": "Shanghai Commercial Bank World Credit Card",
+    "card_zh": "上海商業銀行World信用卡",
+    "lounge": "LoungeKey",
+    "visits": "3 or more a year",
+    "visits_zh": "每年 3 次起",
+    "url": "https://www.shacombank.com.hk/eng/personal/cards/type/personal/images/loungekey.pdf"
+   }
+  ]
+ }
 }

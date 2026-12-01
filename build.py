@@ -134,6 +134,9 @@ def add_simplified(data):
             for f in ("scope", "title", "what"):
                 if o.get(f + "_zh"):
                     o[f + "_sc"] = t2s(o[f + "_zh"])
+    for c in data.get("perks", {}).get("lounges", {}).get("cards", []):
+        for f in ("card", "visits"):
+            c[f + "_sc"] = t2s(c[f + "_zh"])
     for g in data.get("programs", {}).get("programs", []):
         for r in [*g.get("rows", []), *g.get("map", [])]:
             if r.get("label_zh"):
