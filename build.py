@@ -198,7 +198,7 @@ def add_stale(data, today, votes=None):
         if d["status"] in ("active", "restricted") and yes >= 2 and no == 0 and day and day >= limit:
             d["checked"] = max(day, d.get("checked") or "")
         if d["status"] in ("active", "restricted") and d.get("found", "manual") == "manual" \
-                and (d.get("checked") or "") < limit:
+                and d.get("codes") and (d.get("checked") or "") < limit:   # tips and member rates have no code to go stale
             d["stale"] = True
 
 

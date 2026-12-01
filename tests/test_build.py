@@ -39,6 +39,13 @@ def test_stale_marks_hand_checked_deals_not_confirmed_in_30_days():
     assert stale == {"OLD", "NEVER", "CARD"}
 
 
+def test_tips_without_a_code_never_go_stale():
+    tip = deal("X", codes=None, title="Member rate"); tip["kind"] = "offer"
+    data = data_with(tip, deal("NEVER"))
+    build.add_stale(data, today="2026-12-01")
+    assert not data["deals"][0].get("stale") and data["deals"][1]["stale"]
+
+
 def test_votes_promote_and_demote():
     data = data_with(
         deal("UP", status="unconfirmed", found="auto"), deal("ONEYES", status="unconfirmed", found="auto"),
