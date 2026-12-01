@@ -1,0 +1,9 @@
+name = "jeuksou"
+pages_build_output_dir = "public"
+compatibility_date = "2026-06-01"
+
+# Top level, so it applies to both production and preview deployments.
+[[d1_databases]]
+binding = "DB"
+database_name = "jeuksou-votes"
+database_id = "1fc952df-21dd-4b1d-acac-36c2fb11f024"
