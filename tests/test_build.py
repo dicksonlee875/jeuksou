@@ -1,4 +1,5 @@
 import json
+import re
 
 import pytest
 
@@ -137,3 +138,66 @@ def test_share_qr_and_link_preview_files(tmp_path):
 def test_page_colours_match_the_template():
     css = (build.ROOT / "template.html").read_text(encoding="utf-8")
     assert f"--bg: {build.BG_LIGHT};" in css and f"--bg: {build.BG_DARK};" in css
+
+
+def test_old_expired_deals_are_left_out_of_the_page(tmp_path):
+    data = data_with(deal("NEW", status="expired", expires="2026-11-20"),
+                     deal("OLD", status="expired", expires="2026-10-01"),
+                     deal("GONE", status="expired", found="auto", lastSeen="2026-10-15"),
+                     deal("SEEN", status="expired", found="auto", lastSeen="2026-11-28"),
+                     deal("PAST", expires="2026-09-30", checked="2026-11-30"),
+                     deal("LIVE", expires="2027-01-31", checked="2026-11-30"))
+    out = run(tmp_path, data)
+    assert [d["codes"][0] for d in embedded(out)["deals"]] == ["NEW", "SEEN", "LIVE"]
+    assert len(json.loads((tmp_path / "deals.json").read_text(encoding="utf-8"))["deals"]) == 6
+
+
+def test_page_data_has_no_unused_fields(tmp_path):
+    data = data_with(deal("A1", checked="2026-11-30", title_zh="優惠", src="https://x", lastSeen="2026-12-01",
+                          retired="removed", prevStatus="active", sources=[{"url": "https://x", "official": True}]),
+                     deal("B2", status="expired", src="https://x", desc="Same", desc_zh="Same"))
+    a, b = embedded(run(tmp_path, data))["deals"]
+    assert not {"lastSeen", "retired", "prevStatus", "sources", "kind", "expires", "desc_zh"} & set(a)
+    assert (a["title"], a["title_zh"], a["title_sc"], a["src"]) == ("A1", "優惠", "优惠", "https://x")
+    assert "src" not in b and "desc_zh" not in b and b["desc"] == "Same"
+
+
+def test_build_writes_offline_script_and_keeps_other_files(tmp_path):
+    pub = tmp_path / "public"
+    (pub / "fonts").mkdir(parents=True)
+    for name in ("fonts/a.woff2", "_headers", "og.png"):
+        (pub / name).write_text("keep", encoding="utf-8")
+    data = data_with(deal("A1"))
+    data["updated"] = "2026-12-01"
+    out = run(tmp_path, data)
+    sw = (pub / "sw.js").read_text(encoding="utf-8")
+    assert "__VERSION__" not in sw and 'const VERSION = "2026-12-01-' in sw
+    assert (pub / "fonts" / "a.woff2").read_text(encoding="utf-8") == "keep"
+    assert (pub / "_headers").read_text(encoding="utf-8") == "keep"
+    assert (pub / "og.png").stat().st_size > 1000                     # the real picture, copied from icons/
+    first = sw
+    run(tmp_path, data_with(deal("A1"), deal("B2")) | {"updated": "2026-12-01"})
+    assert (pub / "sw.js").read_text(encoding="utf-8") != first        # a changed page gets a new cache
+    assert out.exists()
+
+
+def test_real_page_is_self_hosted_and_ready_for_offline(tmp_path):
+    """The real template and data: no outside fonts, and every file the offline script saves exists."""
+    out = tmp_path / "public" / "index.html"
+    build.build(build.ROOT / "data" / "deals.json", out, votes={}, today="2026-12-01")
+    html = out.read_text(encoding="utf-8")
+    assert "fonts.googleapis.com" not in html and "fonts.gstatic.com" not in html and "Google Fonts" not in html
+    assert 'serviceWorker.register("sw.js")' in html
+    sw = (tmp_path / "public" / "sw.js").read_text(encoding="utf-8")
+    assert re.search(r'const VERSION = "\d{4}-\d\d-\d\d-[0-9a-f]{8}";', sw)
+    ids = json.loads((tmp_path / "public" / "ids.json").read_text(encoding="utf-8"))
+    assert len(ids) >= build.MIN_LIVE and len(set(ids)) == len(ids) and all(isinstance(i, str) and ":" in i for i in ids)
+    shell = json.loads(re.search(r"const SHELL = (\[.*?\]);", sw, re.S).group(1).replace("PAGE", '"./"'))
+    public = build.ROOT / "public"
+    for path in shell[1:]:
+        assert (tmp_path / "public" / path).exists() or (public / path).exists(), path
+    for font in re.findall(r"url\((fonts/[^)]+)\)", html):
+        assert (public / font).exists() and font in shell, font
+    headers = (public / "_headers").read_text(encoding="utf-8")
+    assert "Content-Security-Policy" in headers and "/sw.js\n  Cache-Control: no-cache" in headers
+    assert (public / "fonts" / "LICENSE.txt").exists()

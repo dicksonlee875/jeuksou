@@ -154,3 +154,10 @@ Only fill in 繁體 (`_zh`) fields. `build.py` converts them to 简体 automatic
 ## The link-preview picture
 
 `icons/og.png` (1200 x 630) is the picture WhatsApp and other chat apps show beside a shared Jeuksou link. `build.py` copies it to `public/og.png` on every build. To change it, edit `icons/og.html`, open it in a browser window sized 1200 x 630, take a screenshot and save it as `icons/og.png`.
+
+## Speed and offline
+
+- **Fonts** are in `public/fonts/` (Manrope and IBM Plex Mono, Latin letters only). Chinese uses the phone's own font. Nothing is loaded from Google.
+- **Offline**: `sw.js` keeps a copy of the page, fonts and icons on the phone. With no connection the app opens from that copy and shows "Offline: showing codes from <date>". A new page arrives on the next open. `build.py` copies `sw.js` to `public/sw.js` and writes the version into it; edit the one in the main folder, not the copy.
+- **Lighter page**: codes that ended more than 30 days ago are left out of the page (they stay in `data/deals.json`), and so are fields the page never reads.
+- `public/_headers` tells Cloudflare Pages how long to keep files and sets the security headers. If you ever add something loaded from another website (a script, picture or font), add that website to the `Content-Security-Policy` line or the browser will block it.

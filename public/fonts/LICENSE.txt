@@ -1,0 +1,12 @@
+Fonts in this folder
+
+manrope-latin.woff2
+  Manrope (variable, Latin subset). Copyright 2018 The Manrope Project Authors
+  (https://github.com/sharanda/manrope).
+
+ibm-plex-mono-600-latin.woff2
+  IBM Plex Mono SemiBold (Latin subset). Copyright 2017 IBM Corp. with Reserved Font Name "Plex".
+
+Both fonts are licensed under the SIL Open Font License, Version 1.1.
+The full licence text is at https://openfontlicense.org/open-font-license-official-text/
+The files were downloaded unchanged from Google Fonts (fonts.gstatic.com).

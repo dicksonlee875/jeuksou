@@ -15,6 +15,7 @@ or a page smaller than MIN_KB.
 """
 import argparse
 import datetime as dt
+import hashlib
 import json
 import re
 import shutil
@@ -32,6 +33,9 @@ BG_LIGHT, BG_DARK = "#f2f3f6", "#0b0d12"
 MIN_LIVE = 100            # fewer live deals than this means the data is broken
 MIN_KB = 150              # a smaller page than this means the build is broken
 STALE_DAYS = 30           # a hand-checked deal needs a fresh "checked" date this often
+EXPIRED_DAYS = 30         # expired deals stay on the page (under "Show expired") this long
+# Deal fields the page never reads. They stay in data/deals.json but are not put in the page.
+NOT_FOR_PAGE = ("prevStatus", "lastSeen", "retired", "sources")
 _hk2s = OpenCC("hk2s").convert
 # Mainland wording OpenCC doesn't change on its own. Add more pairs here if you spot them.
 PHRASES = {"程式": "程序", "帐户": "账户", "结帐": "结账", "菲林相机": "胶片相机", "电邮": "电子邮件", "拣选": "挑选", "连系": "联系", "连结": "链接"}
@@ -148,6 +152,38 @@ def add_stale(data, today):
             d["stale"] = True
 
 
+def drop_old_expired(data, today):
+    """Leave out deals that ended more than EXPIRED_DAYS ago. They stay in data/deals.json.
+    "Ended" is the end date or the last day the scraper saw the code, whichever is earlier."""
+    limit = (dt.date.fromisoformat(today) - dt.timedelta(days=EXPIRED_DAYS)).isoformat()
+
+    def old(d):
+        ended = d["status"] == "expired" or (d.get("expires") or today) < today
+        days = [x for x in (d.get("expires"), d.get("lastSeen") or d.get("checked") or d.get("firstSeen")) if x]
+        return ended and bool(days) and min(days) < limit
+    data["deals"] = [d for d in data["deals"] if not old(d)]
+
+
+def slim(data):
+    """Make the page lighter: drop what it never reads, and text that only repeats another language
+    (the page falls back 简体 -> 繁體 -> English by itself)."""
+    for d in data["deals"]:
+        for f in NOT_FOR_PAGE:
+            d.pop(f, None)
+        if d.get("kind") == "code":               # the page assumes "code"
+            del d["kind"]
+        if d["status"] == "expired":              # expired deals show no link
+            d.pop("src", None)
+        for f in ("title", "desc", "cond", "big"):
+            if d.get(f + "_sc") == d.get(f + "_zh"):
+                d.pop(f + "_sc", None)
+            if d.get(f + "_zh") in ("", d.get(f)):
+                d.pop(f + "_zh", None)
+        for f in ("expires", "src", "card", "checked", "firstSeen"):
+            if d.get(f) is None:
+                d.pop(f, None)
+
+
 def qr_svg(url):
     """A QR code for the Share sheet, as a small inline picture (no image file, no outside service)."""
     q = qrcode.QRCode(border=0, error_correction=qrcode.constants.ERROR_CORRECT_M)
@@ -174,8 +210,7 @@ def build(data_path, out, template=ROOT / "template.html", votes=None, keep_avoi
     # They stay in deals.json so the scraper won't re-add them, but the public page leaves them out.
     if not keep_avoid:
         data["deals"] = [d for d in data["deals"] if d["status"] != "avoid"]
-    for d in data["deals"]:                       # the scraper's undo notes, not for the page
-        d.pop("prevStatus", None)
+    drop_old_expired(data, today)
     data["votes"] = clean_votes(votes, {deal_id(d) for d in data["deals"]})
     apply_votes(data, data["votes"])
     add_stale(data, today)
@@ -192,6 +227,7 @@ def build(data_path, out, template=ROOT / "template.html", votes=None, keep_avoi
             data[name].pop("_help", None)
     add_simplified(data)
     add_cats(data)
+    slim(data)
     html = Path(template).read_text(encoding="utf-8")
 
     # Interface words: copy the 繁體 block and convert it to 简体.
@@ -211,11 +247,19 @@ def build(data_path, out, template=ROOT / "template.html", votes=None, keep_avoi
         raise SystemExit(f"BUILD FAILED: the page came out at {kb} KB (expected at least {min_kb} KB). "
                          "The page was not changed.")
 
+    # Offline support: the cache is named after the data date and the page itself, so any new page refreshes it.
+    version = f"{data.get('updated') or today}-{hashlib.sha1(html.encode('utf-8')).hexdigest()[:8]}"
+    sw = (ROOT / "sw.js").read_text(encoding="utf-8")
+    if "__VERSION__" not in sw:
+        raise SystemExit("BUILD FAILED: sw.js has no __VERSION__ marker. The page was not changed.")
+    sw = sw.replace("__VERSION__", version)
+
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
     # Ids of every deal that is not expired, for the vote service to check votes against.
     (out.parent / "ids.json").write_text(json.dumps(ids, ensure_ascii=False), encoding="utf-8")
+    (out.parent / "sw.js").write_text(sw, encoding="utf-8")
     # Home-screen icon and app name for "Add to Home Screen".
     shutil.copytree(ROOT / "icons", out.parent / "icons", dirs_exist_ok=True, ignore=shutil.ignore_patterns("og.*"))
     # The picture chat apps show beside a shared link. Made once from icons/og.html (see README).
