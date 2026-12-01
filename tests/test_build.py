@@ -119,3 +119,21 @@ def test_build_fails_when_the_page_is_too_small(tmp_path):
     with pytest.raises(SystemExit) as e:
         run(tmp_path, data_with(deal("A1")), min_kb=150)
     assert "KB" in str(e.value) and not (tmp_path / "public" / "index.html").exists()
+
+
+def test_share_qr_and_link_preview_files(tmp_path):
+    out = run(tmp_path, data_with(deal("A1")), template=TEMPLATE + '<div class="qrbox"><!--__QR__--></div>')
+    page = out.read_text(encoding="utf-8")
+    assert "<!--__QR__-->" not in page and '<svg class="qr" viewBox="0 0 25 25"' in page
+    assert "https://jeuksou.pages.dev" in page                     # what the QR code says, for screen readers
+    pub = tmp_path / "public"
+    assert (pub / "og.png").read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"  # the link-preview picture is always there
+    assert not (pub / "icons" / "og.png").exists() and (pub / "icons" / "icon-192.png").exists()
+    manifest = json.loads((pub / "manifest.webmanifest").read_text(encoding="utf-8"))
+    assert manifest["theme_color"] == manifest["background_color"] == "#f2f3f6"
+    assert manifest["color_scheme_dark"] == {"background_color": "#0b0d12", "theme_color": "#0b0d12"}
+
+
+def test_page_colours_match_the_template():
+    css = (build.ROOT / "template.html").read_text(encoding="utf-8")
+    assert f"--bg: {build.BG_LIGHT};" in css and f"--bg: {build.BG_DARK};" in css

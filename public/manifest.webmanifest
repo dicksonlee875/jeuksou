@@ -3,9 +3,14 @@
  "short_name": "Jeuksou",
  "start_url": "./",
  "scope": "./",
+ "description": "Promo codes that work in Hong Kong",
  "display": "standalone",
- "background_color": "#0a0a0c",
- "theme_color": "#0a0a0c",
+ "background_color": "#f2f3f6",
+ "theme_color": "#f2f3f6",
+ "color_scheme_dark": {
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12"
+ },
  "icons": [
   {
    "src": "icons/icon-192.png",

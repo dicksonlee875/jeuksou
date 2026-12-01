@@ -2,4 +2,5 @@
 requests==2.34.2
 beautifulsoup4==4.15.0
 opencc-python-reimplemented==0.1.7
+qrcode==8.2
 pytest==9.1.1

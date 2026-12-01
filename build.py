@@ -20,17 +20,21 @@ import re
 import shutil
 from pathlib import Path
 
+import qrcode
 import requests
 from opencc import OpenCC
 
 ROOT = Path(__file__).resolve().parent
-VOTES_URL = "https://jeuksou.pages.dev/api/votes"
+SITE_URL = "https://jeuksou.pages.dev"
+VOTES_URL = SITE_URL + "/api/votes"
+# Page and status-bar colours. Keep them the same as --bg in template.html (light, dark).
+BG_LIGHT, BG_DARK = "#f2f3f6", "#0b0d12"
 MIN_LIVE = 100            # fewer live deals than this means the data is broken
 MIN_KB = 150              # a smaller page than this means the build is broken
 STALE_DAYS = 30           # a hand-checked deal needs a fresh "checked" date this often
 _hk2s = OpenCC("hk2s").convert
 # Mainland wording OpenCC doesn't change on its own. Add more pairs here if you spot them.
-PHRASES = {"程式": "程序", "帐户": "账户", "结帐": "结账", "菲林相机": "胶片相机", "电邮": "电子邮件", "拣选": "挑选", "连系": "联系"}
+PHRASES = {"程式": "程序", "帐户": "账户", "结帐": "结账", "菲林相机": "胶片相机", "电邮": "电子邮件", "拣选": "挑选", "连系": "联系", "连结": "链接"}
 
 
 def t2s(text):
@@ -144,6 +148,17 @@ def add_stale(data, today):
             d["stale"] = True
 
 
+def qr_svg(url):
+    """A QR code for the Share sheet, as a small inline picture (no image file, no outside service)."""
+    q = qrcode.QRCode(border=0, error_correction=qrcode.constants.ERROR_CORRECT_M)
+    q.add_data(url)
+    q.make(fit=True)
+    rows = q.get_matrix()
+    path = "".join(f"M{x} {y}h1v1h-1z" for y, row in enumerate(rows) for x, on in enumerate(row) if on)
+    return (f'<svg class="qr" viewBox="0 0 {len(rows)} {len(rows)}" role="img" aria-label="QR code: {url}" '
+            f'shape-rendering="crispEdges"><path d="{path}"/></svg>')
+
+
 def fill(html, marker, text, what):
     if marker not in html:
         raise SystemExit(f"BUILD FAILED: template.html has no {marker} marker ({what}). The page was not changed.")
@@ -189,6 +204,8 @@ def build(data_path, out, template=ROOT / "template.html", votes=None, keep_avoi
     # "</" inside a JSON string would close the <script> tag early.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = fill(html, "/*__DATA__*/null", payload, "where the deals go")
+    if "<!--__QR__-->" in html:                   # the Share sheet's QR code
+        html = html.replace("<!--__QR__-->", qr_svg(SITE_URL), 1)
     kb = len(html.encode("utf-8")) // 1024
     if kb < min_kb:
         raise SystemExit(f"BUILD FAILED: the page came out at {kb} KB (expected at least {min_kb} KB). "
@@ -200,10 +217,15 @@ def build(data_path, out, template=ROOT / "template.html", votes=None, keep_avoi
     # Ids of every deal that is not expired, for the vote service to check votes against.
     (out.parent / "ids.json").write_text(json.dumps(ids, ensure_ascii=False), encoding="utf-8")
     # Home-screen icon and app name for "Add to Home Screen".
-    shutil.copytree(ROOT / "icons", out.parent / "icons", dirs_exist_ok=True)
+    shutil.copytree(ROOT / "icons", out.parent / "icons", dirs_exist_ok=True, ignore=shutil.ignore_patterns("og.*"))
+    # The picture chat apps show beside a shared link. Made once from icons/og.html (see README).
+    shutil.copyfile(ROOT / "icons" / "og.png", out.parent / "og.png")
     manifest = {
         "name": "Jeuksou 著數碼", "short_name": "Jeuksou", "start_url": "./", "scope": "./",
-        "display": "standalone", "background_color": "#0a0a0c", "theme_color": "#0a0a0c",
+        "description": "Promo codes that work in Hong Kong",
+        "display": "standalone", "background_color": BG_LIGHT, "theme_color": BG_LIGHT,
+        # Phones that know this key use the dark colours in dark mode; the others ignore it.
+        "color_scheme_dark": {"background_color": BG_DARK, "theme_color": BG_DARK},
         "icons": [{"src": f"icons/icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": "any maskable"} for n in (192, 512)],
     }
     (out.parent / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")

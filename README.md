@@ -7,7 +7,7 @@ A Python script that reads public promo-code pages every few days, adds any new 
 1. **Read.** `scraper.py` opens each page in `sources.json` and looks for codes, the discount, the end date and the card a code needs.
 2. **Merge.** New codes are added to `data/deals.json`. Codes you typed in by hand are never rewritten.
 3. **Expire.** A code past its end date becomes Expired. An auto-found code no page has listed for 21 days becomes Expired too, but only if its page loaded on that run. If a page lists it again, it comes back.
-4. **Build.** `build.py` reads the Worked / Didn't work votes from the live site, puts everything into `template.html` and writes `public/index.html` and `public/ids.json`.
+4. **Build.** `build.py` reads the Worked / Didn't work votes from the live site, puts everything into `template.html` and writes `public/index.html` and `public/ids.json`. It also draws the QR code for the Share sheet and copies the link-preview picture to `public/og.png`.
 5. **Publish.** GitHub runs steps 1 to 4 every 3 days and saves the result. Cloudflare Pages publishes it.
 
 Safety stops: the run goes red, and the live page stays as it was, when the tests fail, when more than a quarter of the pages don't load, or when the built page looks broken (a missing marker in `template.html`, fewer than 100 live deals, or a page under 150 KB).
@@ -22,7 +22,7 @@ build.py            turns data/deals.json into public/index.html (the wallet pag
 tests/              checks for both scripts, with small saved sample pages in tests/fixtures/
 requirements.txt    the Python packages it needs, with exact versions
 template.html       the page design (style, layout, the three languages)
-icons/              the home-screen app icon
+icons/              the home-screen app icon, and the link-preview picture (og.png, made from og.html)
 update.sh / .bat    runs both scripts in one go
 .github/workflows/  runs everything on GitHub every 3 days and publishes the page
 ```
@@ -150,3 +150,7 @@ Only fill in 繁體 (`_zh`) fields. `build.py` converts them to 简体 automatic
 - Source pages change their layout over time. If a page that used to give codes starts giving 0, open it in a browser and check that the codes are still in the page text.
 - The dealhack.com pages for Europcar, Avis, Hertz, Expedia and Hotels.com in `sources.json` follow the same URL pattern as the working ones, but they weren't checked. Remove any that keep failing.
 - The pages added in December 2026 (Trip.com HK, Expedia HK, HSBC, Amex, HK01, MoneyHero, Funliday, Grab, Olive Young, Airalo, Omio, Trip.com UK, MoneySavingExpert, Amtrak) were picked by reading them, but the scraper has not fetched them yet. After the first run, check the log: remove any that fail or show 0 codes.
+
+## The link-preview picture
+
+`icons/og.png` (1200 x 630) is the picture WhatsApp and other chat apps show beside a shared Jeuksou link. `build.py` copies it to `public/og.png` on every build. To change it, edit `icons/og.html`, open it in a browser window sized 1200 x 630, take a screenshot and save it as `icons/og.png`.
