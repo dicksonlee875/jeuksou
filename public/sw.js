@@ -1,6 +1,6 @@
 /* Jeuksou offline support. build.py copies this file to public/sw.js and fills in the version,
    so every new page gets a fresh cache. Requests to /api/ are never cached. */
-const VERSION = "2026-12-07-4ded1fc6";
+const VERSION = "2026-12-10-4f82534c";
 const CACHE = "jeuksou-" + VERSION;
 const PAGE = "./";
 const SHELL = [PAGE, "manifest.webmanifest", "fonts/manrope-latin.woff2", "fonts/ibm-plex-mono-600-latin.woff2",
